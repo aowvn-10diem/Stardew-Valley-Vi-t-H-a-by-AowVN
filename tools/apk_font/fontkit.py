@@ -6,7 +6,7 @@ class Glyph:
     __slots__=('ch','cw','chh','cx','cy','img','kern')
 def load(rawpath):
     f=F.parse_font(open(rawpath,'rb').read())
-    atlas=F.dxt_decode(f['tex'],f['w'],f['h'],f['fmt'])
+    atlas=Image.frombytes('RGBA',(f['w'],f['h']),f['tex']) if f['fmt']==0 else F.dxt_decode(f['tex'],f['w'],f['h'],f['fmt'])
     G={}
     for i,c in enumerate(f['chars']):
         x,y,w,h=f['glyphs'][i];cx,cy,cw,ch=f['crops'][i]
