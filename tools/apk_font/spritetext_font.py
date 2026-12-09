@@ -80,9 +80,13 @@ def compose(cells,pal,ch):
     else: xtop=y0
     def left(shape,sh=0): return int(round(cx-len(shape[0])/2.0))+sh
     if 'horn' in mods:
-        if x1>=7: c.shift(-1,0);x1-=1;cx-=1
-        c.put(['.12','122','2..'],x1-2,xtop-2)
+        # moc gan vao vai tren ben phai, nho len 2 dong tren than chu
+        if x1>=7 and x0>0: c.shift(-1,0);x0-=1;x1-=1;cx-=1
+        elif x1>=8:  # chu rong het o (U): bo 1 cot giua de co cho moc
+            n=Image.new('RGBA',(8,16),(0,0,0,0));n.paste(c.im.crop((0,0,3,16)),(0,0));n.paste(c.im.crop((4,0,8,16)),(3,0));c.im=n;x1-=1;cx-=0.5
+        c.put(['..12','.122','.2..'],x1-2,xtop-2)
     top=xtop-1  # dong ngay tren than chu (de 1 dong trong)
+    if 'horn' in mods: top=xtop-2
     mod=[m for m in mods if m in('circ','breve')]
     if mod:
         s=MK[mod[0]];y=top-len(s)+ (1 if lower else 1);c.put(s,left(s),y);top=y-0
@@ -95,6 +99,7 @@ def compose(cells,pal,ch):
         if mod and t=='hook': s=MK['hook2']
         sh=0
         if mod: sh={'acute':2,'grave':-2,'hook':2,'tilde':0}[t]
+        if 'horn' in mods: sh=-1
         y=top-len(s)+ (0 if mod else 0)
         if not mod and lower: y=top-len(s)
         c.put(s,left(s,sh),max(0,y))

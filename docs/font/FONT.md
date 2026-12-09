@@ -22,3 +22,16 @@ Chạy: `python3 -I tools/apk_font/build_fonts.py <thân_gốc> <ra> both` (xem 
 - Chưa chạy trên máy thật. Bố cục ô SpriteText đọc từ code PC 1.6.15. Bản Android là AOT nên chưa đọc được code, giả định giống PC.
 - SpriteText không biết bề rộng riêng của ỉ ĩ ị, nên các chữ này cách hơi rộng.
 - Chữ hoa có 2 dấu (Ấ Ầ Ẩ Ẫ Ậ Ế Ố Ộ…) bị chật trong ô 8×16. Cần người xem trong game.
+
+## Đối chiếu quy chuẩn "Prompt việt hóa font" của sếp (09/12, vòng sửa 1)
+| Tiêu chí | Kết quả |
+| --- | --- |
+| Đủ 134 ký tự dựng sẵn | Đạt cả 5 font (`preview_vn.py` kiểm tra tự động) |
+| Giữ nguyên glyph Latin gốc, spacing, baseline | Đạt (chỉ thêm ô mới). Riêng Ư hoa của font_bold bỏ 1 cột giữa chữ U để có chỗ cho móc |
+| Horn Ơ/Ư gắn vai trên bên phải, không ngang thân | Đạt sau vòng 1: SmallFont/SpriteFont1/font_bold vẽ lại horn |
+| Đ/đ: gạch qua thân, nhô trái | đ đạt; Đ dùng glyph Ð gốc của game |
+| Hỏi/ngã gọn | Đạt ở mức pixel 2–3 hàng |
+| Dấu chồng không dính | Gần đạt; chữ hoa 2 dấu bị chật trong ô 8×16 của font_bold |
+| Bám ảnh mẫu dấu | Không áp dụng: không có ảnh mẫu. Dấu lấy từ chính font game (à á â ã có sẵn) |
+| Tên "[Font] VN", bảng name, xuất TTF | Không áp dụng (font bitmap XNB của game) |
+| Preview đầy đủ + nhóm dễ lỗi + dòng test | Có: `preview_vn.py` |

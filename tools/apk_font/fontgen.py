@@ -61,13 +61,13 @@ def compose(G,M,ch):
         for y in range(xt-2*u,xt-u):
             for x in range(max(0,sr+1-4*u),min(canvas.width,sr+1+u)): canvas.putpixel((x,y),(255,255,255,255))
         # neu trung than d thi van ok
-    if 'horn' in mods:
-        right=x1
-        for y in range(top+u,top+3*u):
-            for x in range(right,right+u): canvas.putpixel((x,y),(255,255,255,255))
-        x1=right+u;cw_extra=u
     cx=(x0+x1)/2.0
     cur=top-u  # day cua dau thanh 1 (gap 1u)
+    if 'horn' in mods:
+        # moc (horn) gan vao vai tren ben phai: 1 o noi o dinh than + 1 o nho len cheo phai
+        W=lambda x,y:[canvas.putpixel((xx,yy),(255,255,255,255)) for yy in range(y,y+u) for xx in range(x,x+u)]
+        W(x1-u,top);W(x1,top);W(x1,top-u)
+        x1=x1+u;cw_extra=u;cur=top-2*u
     def left_for(shape,shift=0):
         w=len(shape[0])*u;return int(round((cx-w/2.0)/u))*u+shift*u
     for m in mods:
