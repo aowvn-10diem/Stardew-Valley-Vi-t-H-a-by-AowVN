@@ -3,7 +3,7 @@
 Dung: python3 -I build_catalog.py <source_dir> <en_dump_dir> <out_dir>"""
 import json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notion_ref import XUNG_HO, GIONG, THUAT_NGU, SAI
+from notion_ref import XUNG_HO, GIONG, THUAT_NGU, SAI, NOTION_SKIP
 SRC, EN, OUT = sys.argv[1:4]
 def L(p):
     try: return json.load(open(p, encoding='utf-8-sig'))
@@ -96,10 +96,13 @@ for loai, sub, e, v, src, iid in G:
         st = 'GIU_NGUYEN_HOAC_CHUA_DICH' if v == e else 'THIEU_VI'
     if len(byen[k]) > 1: st = 'NHIEU_BIEN_THE'; notes.append('Các bản VI đang dùng: ' + ' | '.join(sorted(byen[k])))
     nv = ''
-    if k in nmap:
+    if k in NOTION_SKIP:
+        notes.append('Đã chốt: ' + NOTION_SKIP[k])
+    elif k in nmap:
         nv = nmap[k][1]
         if nv.lower() != (v or '').lower() and not nv.startswith('Giữ nguyên'):
             st = 'LECH_NOTION'; notes.append(f'Notion chốt "{nv}"')
+        elif 'CHỐT' in (nmap[k][2] or ''): st = 'DA_CHOT_AOWVN'; notes.append(nmap[k][2])
         elif st == 'TU_DATA_GAME': st = 'KHOP_NOTION'
     out.append({'loai': loai, 'nhom_con': sub, 'en': e, 'vi_trong_game': v, 'vi_notion': nv, 'trang_thai': st, 'ghi_chu': '; '.join(notes), 'nguon': src, 'id_game': iid})
 seen = {o['en'].strip().lower() for o in out}

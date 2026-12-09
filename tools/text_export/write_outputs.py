@@ -78,7 +78,7 @@ sheet(wb, 'XungHo_NPC_NPC', ['cap','xung_ho','ghi_chu'], [dict(zip(['cap','xung_
 CC = ['id','ten_en','ten_vi','gioi_tinh','tuoi','cach_cu_xu','huong_noi_ngoai','lac_quan','sinh_nhat','khu_vuc','hen_ho_duoc','nguoi_thuong','gia_dinh_ban_be','tu_xung','goi_nguoi_choi','tinh_cach_notion','chat_giong','cau_cua_mieng','nen_dung','nen_tranh','file_thoai']
 sheet(wb, 'NhanVat', CC, C['chars'], {'gia_dinh_ban_be':36,'tinh_cach_notion':50,'chat_giong':40,'cau_cua_mieng':30,'nen_dung':36,'nen_tranh':30,'file_thoai':50,'goi_nguoi_choi':30})
 GC = ['loai','nhom_con','en','vi_trong_game','vi_notion','trang_thai','ghi_chu','nguon','id_game']
-gl = sorted(C['glossary'], key=lambda o: ({'LECH_NOTION':0,'NHIEU_BIEN_THE':1,'GIU_NGUYEN_HOAC_CHUA_DICH':2}.get(o['trang_thai'], 5), o['loai'], o['en'].lower()))
+gl = sorted(C['glossary'], key=lambda o: ({'DA_CHOT_AOWVN':0,'LECH_NOTION':0,'NHIEU_BIEN_THE':1,'GIU_NGUYEN_HOAC_CHUA_DICH':2}.get(o['trang_thai'], 5), o['loai'], o['en'].lower()))
 sheet(wb, 'ThuatNgu', GC, [o for o in gl if o['loai'] != 'Địa danh'], {'loai':18,'nhom_con':24,'en':30,'vi_trong_game':30,'vi_notion':30,'ghi_chu':50,'nguon':36})
 sheet(wb, 'DiaDanh', GC, [o for o in gl if o['loai'] in ('Địa danh','Notion: Địa danh')], {'en':40,'vi_trong_game':40,'vi_notion':30,'ghi_chu':50,'nguon':40,'id_game':50})
 MD = [
@@ -119,7 +119,10 @@ MK = [
  ('Festivals: <NPC> / _y2 / _spouse','Thoại ở lễ hội / năm 2+ / khi là vợ chồng'),('Events key: ID/f NPC 1000/z winter/t 600 1200/w rainy...','ID sự kiện + điều kiện (f: điểm thân 250 = 1 tim; z: không vào mùa; t: giờ; w: thời tiết; O: đang cưới; y: năm)'),
 ]
 sheet(wb, 'MauKey_NguCanh', ['mau_key','y_nghia'], [dict(zip(['mau_key','y_nghia'], x)) for x in MK], {'mau_key':55,'y_nghia':80})
-sheet(wb, 'KHONG_DICH_LoiData', ['file','duong_dan','en_goc','vi_dang_co','xu_ly'], [{'file': a, 'duong_dan': b, 'en_goc': c, 'vi_dang_co': d, 'xu_ly': 'Trả về EN (trường kỹ thuật/ID, dịch là hỏng tham chiếu)' if c != '(không có trong game 1.6.15)' else 'Key thừa, game 1.6.15 không dùng'} for a, b, c, d in tech], {'file':24,'duong_dan':44,'en_goc':30,'vi_dang_co':30,'xu_ly':50})
+# Danh sach truong ky thuat da tra ve EN (lay tu lan xuat truoc khi sua, neu co)
+_tf = f'{OUT}/_tech_fixed.json'
+TECH_FIXED = json.load(open(_tf)) if os.path.exists(_tf) else []
+sheet(wb, 'KHONG_DICH_LoiData', ['file','duong_dan','en_goc','vi_dang_co','xu_ly'], [{'file': a, 'duong_dan': b, 'en_goc': c, 'vi_dang_co': d, 'xu_ly': 'Trả về EN (trường kỹ thuật/ID, dịch là hỏng tham chiếu)' if c != '(không có trong game 1.6.15)' else 'Key thừa, game 1.6.15 không dùng'} for a, b, c, d in tech] + [{'file': a, 'duong_dan': b, 'en_goc': c, 'vi_dang_co': c, 'xu_ly': f'ĐÃ trả về EN 10/12/2026 (RC2 từng dịch nhầm thành "{d}"). Không dịch.'} for a, b, c, d in TECH_FIXED], {'file':24,'duong_dan':44,'en_goc':30,'vi_dang_co':30,'xu_ly':50})
 sheet(wb, 'Notion_Link', ['trang','link'], [{'trang': k, 'link': v} for k, v in NOTION.items()], {'trang':20,'link':70})
 os.makedirs(f'{OUT}/pkg', exist_ok=True)
 x = f'{OUT}/pkg/BoText_StardewValley_1.6.15_VI.xlsx'; wb.save(x)
