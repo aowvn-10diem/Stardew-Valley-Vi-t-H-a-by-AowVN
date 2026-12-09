@@ -1,0 +1,1045 @@
+﻿png,xnb,loai,rong,cao,nhom,ghi_chu
+Animals/BabyBlue Chicken.png,Animals/BabyBlue Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/BabyBrown Chicken.png,Animals/BabyBrown Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/BabyBrown Cow.png,Animals/BabyBrown Cow.xnb,texture,128,160,D_khong_chu,
+Animals/BabyGoat.png,Animals/BabyGoat.xnb,texture,128,160,D_khong_chu,
+Animals/BabyGolden Chicken.png,Animals/BabyGolden Chicken.xnb,texture,64,224,D_khong_chu,
+Animals/BabyOstrich.png,Animals/BabyOstrich.xnb,texture,128,160,D_khong_chu,
+Animals/BabyPig.png,Animals/BabyPig.xnb,texture,128,160,D_khong_chu,
+Animals/BabyRabbit.png,Animals/BabyRabbit.xnb,texture,64,112,D_khong_chu,
+Animals/BabySheep.png,Animals/BabySheep.xnb,texture,128,160,D_khong_chu,
+Animals/BabyVoid Chicken.png,Animals/BabyVoid Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/BabyWhite Chicken.png,Animals/BabyWhite Chicken.xnb,texture,64,224,D_khong_chu,
+Animals/BabyWhite Cow.png,Animals/BabyWhite Cow.xnb,texture,128,160,D_khong_chu,
+Animals/Blue Chicken.png,Animals/Blue Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/Brown Chicken.png,Animals/Brown Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/Brown Cow.png,Animals/Brown Cow.xnb,texture,128,160,D_khong_chu,
+Animals/Dinosaur.png,Animals/Dinosaur.xnb,texture,64,112,D_khong_chu,
+Animals/Duck.png,Animals/Duck.xnb,texture,64,224,D_khong_chu,
+Animals/Error.png,Animals/Error.xnb,texture,64,112,D_khong_chu,
+Animals/Goat.png,Animals/Goat.xnb,texture,128,160,D_khong_chu,
+Animals/Golden Chicken.png,Animals/Golden Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/Ostrich.png,Animals/Ostrich.xnb,texture,128,160,D_khong_chu,
+Animals/Pig.png,Animals/Pig.xnb,texture,128,160,D_khong_chu,
+Animals/Rabbit.png,Animals/Rabbit.xnb,texture,64,112,D_khong_chu,
+Animals/ShearedSheep.png,Animals/ShearedSheep.xnb,texture,128,160,D_khong_chu,
+Animals/Sheep.png,Animals/Sheep.xnb,texture,128,160,D_khong_chu,
+Animals/Void Chicken.png,Animals/Void Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/White Chicken.png,Animals/White Chicken.xnb,texture,64,112,D_khong_chu,
+Animals/White Cow.png,Animals/White Cow.xnb,texture,128,160,D_khong_chu,
+Animals/cat.png,Animals/cat.xnb,texture,128,256,D_khong_chu,
+Animals/cat1.png,Animals/cat1.xnb,texture,128,256,D_khong_chu,
+Animals/cat2.png,Animals/cat2.xnb,texture,128,256,D_khong_chu,
+Animals/cat3.png,Animals/cat3.xnb,texture,128,288,D_khong_chu,
+Animals/cat4.png,Animals/cat4.xnb,texture,128,288,D_khong_chu,
+Animals/cat5.png,Animals/cat5.xnb,texture,128,288,D_khong_chu,
+Animals/dog.png,Animals/dog.xnb,texture,128,288,D_khong_chu,
+Animals/dog1.png,Animals/dog1.xnb,texture,128,288,D_khong_chu,
+Animals/dog2.png,Animals/dog2.xnb,texture,128,288,D_khong_chu,
+Animals/dog3.png,Animals/dog3.xnb,texture,128,288,D_khong_chu,
+Animals/dog4.png,Animals/dog4.xnb,texture,128,288,D_khong_chu,
+Animals/dog5.png,Animals/dog5.xnb,texture,128,288,D_khong_chu,
+Animals/horse.png,Animals/horse.xnb,texture,224,128,D_khong_chu,
+Animals/turtle.png,Animals/turtle.xnb,texture,128,288,D_khong_chu,
+Animals/turtle1.png,Animals/turtle1.xnb,texture,128,288,D_khong_chu,
+Buildings/Barn.png,Buildings/Barn.xnb,texture,112,128,D_khong_chu,
+Buildings/Beach Cabin.png,Buildings/Beach Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Beach Cabin_PaintMask.png,Buildings/Beach Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Big Barn.png,Buildings/Big Barn.xnb,texture,112,128,D_khong_chu,
+Buildings/Big Coop.png,Buildings/Big Coop.xnb,texture,96,128,D_khong_chu,
+Buildings/Big Shed.png,Buildings/Big Shed.xnb,texture,112,128,D_khong_chu,
+Buildings/Big Shed_PaintMask.png,Buildings/Big Shed_PaintMask.xnb,texture,112,128,D_khong_chu,
+Buildings/Coop.png,Buildings/Coop.xnb,texture,96,128,D_khong_chu,
+Buildings/Deluxe Barn.png,Buildings/Deluxe Barn.xnb,texture,112,128,D_khong_chu,
+Buildings/Deluxe Barn_PaintMask.png,Buildings/Deluxe Barn_PaintMask.xnb,texture,112,128,D_khong_chu,
+Buildings/Deluxe Coop.png,Buildings/Deluxe Coop.xnb,texture,96,128,D_khong_chu,
+Buildings/Deluxe Coop_PaintMask.png,Buildings/Deluxe Coop_PaintMask.xnb,texture,96,128,D_khong_chu,
+Buildings/Desert Obelisk.png,Buildings/Desert Obelisk.xnb,texture,48,128,D_khong_chu,
+Buildings/Earth Obelisk.png,Buildings/Earth Obelisk.xnb,texture,48,128,D_khong_chu,
+Buildings/Error.png,Buildings/Error.xnb,texture,32,32,D_khong_chu,
+Buildings/Fish Pond.png,Buildings/Fish Pond.xnb,texture,160,176,D_khong_chu,
+Buildings/Gold Clock.png,Buildings/Gold Clock.xnb,texture,48,80,D_khong_chu,
+Buildings/Greenhouse.png,Buildings/Greenhouse.xnb,texture,240,320,D_khong_chu,
+Buildings/Hay Pet Bowl.png,Buildings/Hay Pet Bowl.xnb,texture,96,128,D_khong_chu,
+Buildings/Island Obelisk.png,Buildings/Island Obelisk.xnb,texture,48,128,D_khong_chu,
+Buildings/Junimo Hut.png,Buildings/Junimo Hut.xnb,texture,256,64,D_khong_chu,
+Buildings/Log Cabin.png,Buildings/Log Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Log Cabin_PaintMask.png,Buildings/Log Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Mailbox.png,Buildings/Mailbox.xnb,texture,16,32,D_khong_chu,
+Buildings/Mill.png,Buildings/Mill.xnb,texture,224,128,D_khong_chu,
+Buildings/Neighbor Cabin.png,Buildings/Neighbor Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Neighbor Cabin_PaintMask.png,Buildings/Neighbor Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Pet Bowl.png,Buildings/Pet Bowl.xnb,texture,96,128,D_khong_chu,
+Buildings/Plank Cabin.png,Buildings/Plank Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Plank Cabin_PaintMask.png,Buildings/Plank Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Rustic Cabin.png,Buildings/Rustic Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Rustic Cabin_PaintMask.png,Buildings/Rustic Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Shed.png,Buildings/Shed.xnb,texture,112,128,D_khong_chu,
+Buildings/Shipping Bin.png,Buildings/Shipping Bin.xnb,texture,32,32,D_khong_chu,
+Buildings/Silo.png,Buildings/Silo.xnb,texture,48,128,D_khong_chu,
+Buildings/Slime Hutch.png,Buildings/Slime Hutch.xnb,texture,112,112,D_khong_chu,
+Buildings/Stable.png,Buildings/Stable.xnb,texture,64,96,D_khong_chu,
+Buildings/Stable_PaintMask.png,Buildings/Stable_PaintMask.xnb,texture,64,96,D_khong_chu,
+Buildings/Stone Cabin.png,Buildings/Stone Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Stone Cabin_PaintMask.png,Buildings/Stone Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Stone Pet Bowl.png,Buildings/Stone Pet Bowl.xnb,texture,96,128,D_khong_chu,
+Buildings/Trailer Cabin.png,Buildings/Trailer Cabin.xnb,texture,240,112,D_khong_chu,
+Buildings/Trailer Cabin_PaintMask.png,Buildings/Trailer Cabin_PaintMask.xnb,texture,240,112,D_khong_chu,
+Buildings/Water Obelisk.png,Buildings/Water Obelisk.xnb,texture,48,128,D_khong_chu,
+Buildings/Well.png,Buildings/Well.xnb,texture,48,80,D_khong_chu,
+Buildings/houses.png,Buildings/houses.xnb,texture,272,432,D_khong_chu,
+Buildings/houses_PaintMask.png,Buildings/houses_PaintMask.xnb,texture,272,432,D_khong_chu,
+Characters/Abigail.png,Characters/Abigail.xnb,texture,64,448,D_khong_chu,
+Characters/Abigail_Beach.png,Characters/Abigail_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Abigail_Winter.png,Characters/Abigail_Winter.xnb,texture,64,448,D_khong_chu,
+Characters/Alex.png,Characters/Alex.xnb,texture,64,416,D_khong_chu,
+Characters/Alex_Beach.png,Characters/Alex_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Alex_Winter.png,Characters/Alex_Winter.xnb,texture,64,416,D_khong_chu,
+Characters/Assorted_Fishermen.png,Characters/Assorted_Fishermen.xnb,texture,64,256,D_khong_chu,
+Characters/Assorted_Fishermen_Winter.png,Characters/Assorted_Fishermen_Winter.xnb,texture,64,256,D_khong_chu,
+Characters/Baby.png,Characters/Baby.xnb,texture,88,192,D_khong_chu,
+Characters/Baby_dark.png,Characters/Baby_dark.xnb,texture,88,192,D_khong_chu,
+Characters/Bear.png,Characters/Bear.xnb,texture,128,160,D_khong_chu,
+Characters/Birdie.png,Characters/Birdie.xnb,texture,64,192,D_khong_chu,
+Characters/Bouncer.png,Characters/Bouncer.xnb,texture,16,32,D_khong_chu,
+Characters/Caroline.png,Characters/Caroline.xnb,texture,64,224,D_khong_chu,
+Characters/Caroline_Beach.png,Characters/Caroline_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Caroline_Winter.png,Characters/Caroline_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Clint.png,Characters/Clint.xnb,texture,64,352,D_khong_chu,
+Characters/Clint_Beach.png,Characters/Clint_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Clint_Winter.png,Characters/Clint_Winter.xnb,texture,64,352,D_khong_chu,
+Characters/ClothesTherapyCharacters.png,Characters/ClothesTherapyCharacters.xnb,texture,64,192,D_khong_chu,
+Characters/Crow.png,Characters/Crow.xnb,texture,512,32,D_khong_chu,
+Characters/Demetrius.png,Characters/Demetrius.xnb,texture,64,256,D_khong_chu,
+Characters/Demetrius_Beach.png,Characters/Demetrius_Beach.xnb,texture,64,256,D_khong_chu,
+Characters/Demetrius_Winter.png,Characters/Demetrius_Winter.xnb,texture,64,256,D_khong_chu,
+Characters/Dwarf.png,Characters/Dwarf.xnb,texture,64,120,D_khong_chu,
+Characters/Elliott.png,Characters/Elliott.xnb,texture,64,416,D_khong_chu,
+Characters/Elliott_Beach.png,Characters/Elliott_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Elliott_Winter.png,Characters/Elliott_Winter.xnb,texture,64,416,D_khong_chu,
+Characters/Emily.png,Characters/Emily.xnb,texture,64,448,D_khong_chu,
+Characters/Emily_Beach.png,Characters/Emily_Beach.xnb,texture,64,192,D_khong_chu,
+Characters/Emily_Winter.png,Characters/Emily_Winter.xnb,texture,64,448,D_khong_chu,
+Characters/Evelyn.png,Characters/Evelyn.xnb,texture,64,192,D_khong_chu,
+Characters/Evelyn_Winter.png,Characters/Evelyn_Winter.xnb,texture,64,192,D_khong_chu,
+Characters/Farmer/accessories.png,Characters/Farmer/accessories.xnb,texture,128,128,D_khong_chu,
+Characters/Farmer/farmer_base.png,Characters/Farmer/farmer_base.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_base_bald.png,Characters/Farmer/farmer_base_bald.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_base_mannequin.png,Characters/Farmer/farmer_base_mannequin.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_base_mannequin_cursed.png,Characters/Farmer/farmer_base_mannequin_cursed.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_girl_base.png,Characters/Farmer/farmer_girl_base.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_girl_base_bald.png,Characters/Farmer/farmer_girl_base_bald.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_girl_mannequin.png,Characters/Farmer/farmer_girl_mannequin.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/farmer_girl_mannequin_cursed.png,Characters/Farmer/farmer_girl_mannequin_cursed.xnb,texture,288,672,D_khong_chu,
+Characters/Farmer/hairstyles.png,Characters/Farmer/hairstyles.xnb,texture,128,672,D_khong_chu,
+Characters/Farmer/hairstyles2.png,Characters/Farmer/hairstyles2.xnb,texture,128,672,D_khong_chu,
+Characters/Farmer/hats.png,Characters/Farmer/hats.xnb,texture,240,880,D_khong_chu,
+Characters/Farmer/hats_animals.png,Characters/Farmer/hats_animals.xnb,texture,240,880,D_khong_chu,
+Characters/Farmer/pants.png,Characters/Farmer/pants.xnb,texture,1920,1376,D_khong_chu,
+Characters/Farmer/shirts.png,Characters/Farmer/shirts.xnb,texture,256,608,D_khong_chu,
+Characters/Farmer/shoeColors.png,Characters/Farmer/shoeColors.xnb,texture,4,19,D_khong_chu,
+Characters/Farmer/skinColors.png,Characters/Farmer/skinColors.xnb,texture,3,24,D_khong_chu,
+Characters/Fizz.png,Characters/Fizz.xnb,texture,16,32,D_khong_chu,
+Characters/George.png,Characters/George.xnb,texture,64,192,D_khong_chu,
+Characters/George_Winter.png,Characters/George_Winter.xnb,texture,64,192,D_khong_chu,
+Characters/Gourmand.png,Characters/Gourmand.xnb,texture,64,64,D_khong_chu,
+Characters/Governor.png,Characters/Governor.xnb,texture,64,128,D_khong_chu,
+Characters/Grandpa.png,Characters/Grandpa.xnb,texture,1,1,D_khong_chu,
+Characters/Gunther.png,Characters/Gunther.xnb,texture,64,128,D_khong_chu,
+Characters/Gus.png,Characters/Gus.xnb,texture,64,224,D_khong_chu,
+Characters/Gus_Winter.png,Characters/Gus_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Haley.png,Characters/Haley.xnb,texture,64,416,D_khong_chu,
+Characters/Haley_Beach.png,Characters/Haley_Beach.xnb,texture,64,192,D_khong_chu,
+Characters/Haley_Winter.png,Characters/Haley_Winter.xnb,texture,64,384,D_khong_chu,
+Characters/Harvey.png,Characters/Harvey.xnb,texture,64,448,D_khong_chu,
+Characters/Harvey_Beach.png,Characters/Harvey_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Harvey_Winter.png,Characters/Harvey_Winter.xnb,texture,64,448,D_khong_chu,
+Characters/Henchman.png,Characters/Henchman.xnb,texture,64,96,D_khong_chu,
+Characters/IslandParrot.png,Characters/IslandParrot.xnb,texture,128,160,D_khong_chu,
+Characters/Jas.png,Characters/Jas.xnb,texture,64,224,D_khong_chu,
+Characters/Jas_Winter.png,Characters/Jas_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Jodi.png,Characters/Jodi.xnb,texture,64,224,D_khong_chu,
+Characters/Jodi_Beach.png,Characters/Jodi_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Jodi_Winter.png,Characters/Jodi_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Junimo.png,Characters/Junimo.xnb,texture,128,128,D_khong_chu,
+Characters/Kent.png,Characters/Kent.xnb,texture,64,160,D_khong_chu,
+Characters/Kent_Winter.png,Characters/Kent_Winter.xnb,texture,64,160,D_khong_chu,
+Characters/Krobus.png,Characters/Krobus.xnb,texture,64,144,D_khong_chu,
+Characters/KrobusRaven.png,Characters/KrobusRaven.xnb,texture,160,160,D_khong_chu,
+Characters/Krobus_Trenchcoat.png,Characters/Krobus_Trenchcoat.xnb,texture,64,96,D_khong_chu,
+Characters/Leah.png,Characters/Leah.xnb,texture,64,416,D_khong_chu,
+Characters/LeahExFemale.png,Characters/LeahExFemale.xnb,texture,64,64,D_khong_chu,
+Characters/LeahExMale.png,Characters/LeahExMale.xnb,texture,64,64,D_khong_chu,
+Characters/Leah_Beach.png,Characters/Leah_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Leah_Winter.png,Characters/Leah_Winter.xnb,texture,64,416,D_khong_chu,
+Characters/Lewis.png,Characters/Lewis.xnb,texture,64,256,D_khong_chu,
+Characters/Lewis_Beach.png,Characters/Lewis_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Lewis_Winter.png,Characters/Lewis_Winter.xnb,texture,64,256,D_khong_chu,
+Characters/Linus.png,Characters/Linus.xnb,texture,64,224,D_khong_chu,
+Characters/Linus_Winter.png,Characters/Linus_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Marcello.png,Characters/Marcello.xnb,texture,64,160,D_khong_chu,
+Characters/Mariner.png,Characters/Mariner.xnb,texture,16,32,D_khong_chu,
+Characters/Marlon.png,Characters/Marlon.xnb,texture,64,128,D_khong_chu,
+Characters/Marnie.png,Characters/Marnie.xnb,texture,64,288,D_khong_chu,
+Characters/Marnie_Beach.png,Characters/Marnie_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Marnie_Winter.png,Characters/Marnie_Winter.xnb,texture,64,288,D_khong_chu,
+Characters/Maru.png,Characters/Maru.xnb,texture,64,384,D_khong_chu,
+Characters/Maru_Beach.png,Characters/Maru_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Maru_Hospital.png,Characters/Maru_Hospital.xnb,texture,64,256,D_khong_chu,
+Characters/Maru_Winter.png,Characters/Maru_Winter.xnb,texture,64,384,D_khong_chu,
+Characters/Monsters/Angry Roger.png,Characters/Monsters/Angry Roger.xnb,texture,128,160,D_khong_chu,
+Characters/Monsters/Armored Bug.png,Characters/Monsters/Armored Bug.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Armored Bug_dangerous.png,Characters/Monsters/Armored Bug_dangerous.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Assassin Bug.png,Characters/Monsters/Assassin Bug.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Bat.png,Characters/Monsters/Bat.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Bat_dangerous.png,Characters/Monsters/Bat_dangerous.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Big Slime.png,Characters/Monsters/Big Slime.xnb,texture,128,64,D_khong_chu,
+Characters/Monsters/Blue Squid.png,Characters/Monsters/Blue Squid.xnb,texture,120,64,D_khong_chu,
+Characters/Monsters/Bug.png,Characters/Monsters/Bug.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Bug_dangerous.png,Characters/Monsters/Bug_dangerous.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Carbon Ghost.png,Characters/Monsters/Carbon Ghost.xnb,texture,64,120,D_khong_chu,
+Characters/Monsters/Cat.png,Characters/Monsters/Cat.xnb,texture,64,96,D_khong_chu,
+Characters/Monsters/Crow.png,Characters/Monsters/Crow.xnb,texture,256,384,D_khong_chu,
+Characters/Monsters/Duggy.png,Characters/Monsters/Duggy.xnb,texture,64,95,D_khong_chu,
+Characters/Monsters/Duggy_dangerous.png,Characters/Monsters/Duggy_dangerous.xnb,texture,64,95,D_khong_chu,
+Characters/Monsters/Dust Spirit.png,Characters/Monsters/Dust Spirit.xnb,texture,64,40,D_khong_chu,
+Characters/Monsters/Dust Spirit_dangerous.png,Characters/Monsters/Dust Spirit_dangerous.xnb,texture,64,48,D_khong_chu,
+Characters/Monsters/Dwarvish Sentry.png,Characters/Monsters/Dwarvish Sentry.xnb,texture,64,96,D_khong_chu,
+Characters/Monsters/False Magma Cap.png,Characters/Monsters/False Magma Cap.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Fireball.png,Characters/Monsters/Fireball.xnb,texture,32,32,D_khong_chu,
+Characters/Monsters/Fly.png,Characters/Monsters/Fly.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Fly_dangerous.png,Characters/Monsters/Fly_dangerous.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Frog.png,Characters/Monsters/Frog.xnb,texture,64,32,D_khong_chu,
+Characters/Monsters/Frost Bat.png,Characters/Monsters/Frost Bat.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Frost Bat_dangerous.png,Characters/Monsters/Frost Bat_dangerous.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Ghost.png,Characters/Monsters/Ghost.xnb,texture,64,120,D_khong_chu,
+Characters/Monsters/Green Slime.png,Characters/Monsters/Green Slime.xnb,texture,64,280,D_khong_chu,
+Characters/Monsters/Green Slime_dangerous.png,Characters/Monsters/Green Slime_dangerous.xnb,texture,64,264,D_khong_chu,
+Characters/Monsters/Grub.png,Characters/Monsters/Grub.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Grub_dangerous.png,Characters/Monsters/Grub_dangerous.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Haunted Skull.png,Characters/Monsters/Haunted Skull.xnb,texture,32,80,D_khong_chu,
+Characters/Monsters/Haunted Skull_dangerous.png,Characters/Monsters/Haunted Skull_dangerous.xnb,texture,32,80,D_khong_chu,
+Characters/Monsters/Hot Head.png,Characters/Monsters/Hot Head.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Iridium Bat.png,Characters/Monsters/Iridium Bat.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Iridium Crab.png,Characters/Monsters/Iridium Crab.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Iridium Golem.png,Characters/Monsters/Iridium Golem.xnb,texture,64,168,D_khong_chu,
+Characters/Monsters/Lava Bat.png,Characters/Monsters/Lava Bat.xnb,texture,64,112,D_khong_chu,
+Characters/Monsters/Lava Crab.png,Characters/Monsters/Lava Crab.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Lava Crab_dangerous.png,Characters/Monsters/Lava Crab_dangerous.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Lava Lurk.png,Characters/Monsters/Lava Lurk.xnb,texture,64,32,D_khong_chu,
+Characters/Monsters/Magma Duggy.png,Characters/Monsters/Magma Duggy.xnb,texture,64,95,D_khong_chu,
+Characters/Monsters/Magma Sparker.png,Characters/Monsters/Magma Sparker.xnb,texture,112,80,D_khong_chu,
+Characters/Monsters/Magma Sprite.png,Characters/Monsters/Magma Sprite.xnb,texture,112,80,D_khong_chu,
+Characters/Monsters/Metal Head.png,Characters/Monsters/Metal Head.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Metal Head_dangerous.png,Characters/Monsters/Metal Head_dangerous.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Mummy.png,Characters/Monsters/Mummy.xnb,texture,64,160,D_khong_chu,
+Characters/Monsters/Mummy_dangerous.png,Characters/Monsters/Mummy_dangerous.xnb,texture,64,160,D_khong_chu,
+Characters/Monsters/Pepper Rex.png,Characters/Monsters/Pepper Rex.xnb,texture,128,256,D_khong_chu,
+Characters/Monsters/Putrid Ghost.png,Characters/Monsters/Putrid Ghost.xnb,texture,64,216,D_khong_chu,
+Characters/Monsters/Rock Crab.png,Characters/Monsters/Rock Crab.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Rock Crab_dangerous.png,Characters/Monsters/Rock Crab_dangerous.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Royal Serpent.png,Characters/Monsters/Royal Serpent.xnb,texture,160,96,D_khong_chu,
+Characters/Monsters/Serpent.png,Characters/Monsters/Serpent.xnb,texture,160,96,D_khong_chu,
+Characters/Monsters/Shadow Brute.png,Characters/Monsters/Shadow Brute.xnb,texture,64,256,D_khong_chu,
+Characters/Monsters/Shadow Brute_dangerous.png,Characters/Monsters/Shadow Brute_dangerous.xnb,texture,64,256,D_khong_chu,
+Characters/Monsters/Shadow Girl.png,Characters/Monsters/Shadow Girl.xnb,texture,64,96,D_khong_chu,
+Characters/Monsters/Shadow Shaman.png,Characters/Monsters/Shadow Shaman.xnb,texture,64,120,D_khong_chu,
+Characters/Monsters/Shadow Shaman_dangerous.png,Characters/Monsters/Shadow Shaman_dangerous.xnb,texture,64,120,D_khong_chu,
+Characters/Monsters/Shadow Sniper.png,Characters/Monsters/Shadow Sniper.xnb,texture,128,160,D_khong_chu,
+Characters/Monsters/Skeleton Mage.png,Characters/Monsters/Skeleton Mage.xnb,texture,64,192,D_khong_chu,
+Characters/Monsters/Skeleton Mage_dangerous.png,Characters/Monsters/Skeleton Mage_dangerous.xnb,texture,64,192,D_khong_chu,
+Characters/Monsters/Skeleton.png,Characters/Monsters/Skeleton.xnb,texture,64,192,D_khong_chu,
+Characters/Monsters/Skeleton_dangerous.png,Characters/Monsters/Skeleton_dangerous.xnb,texture,64,192,D_khong_chu,
+Characters/Monsters/Spider.png,Characters/Monsters/Spider.xnb,texture,64,80,D_khong_chu,
+Characters/Monsters/Spiker.png,Characters/Monsters/Spiker.xnb,texture,32,32,D_khong_chu,
+Characters/Monsters/Squid Kid.png,Characters/Monsters/Squid Kid.xnb,texture,64,96,D_khong_chu,
+Characters/Monsters/Squid Kid_dangerous.png,Characters/Monsters/Squid Kid_dangerous.xnb,texture,64,96,D_khong_chu,
+Characters/Monsters/Stick Bug.png,Characters/Monsters/Stick Bug.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Stone Golem.png,Characters/Monsters/Stone Golem.xnb,texture,64,168,D_khong_chu,
+Characters/Monsters/Stone Golem_dangerous.png,Characters/Monsters/Stone Golem_dangerous.xnb,texture,64,168,D_khong_chu,
+Characters/Monsters/Tiger Slime.png,Characters/Monsters/Tiger Slime.xnb,texture,64,264,D_khong_chu,
+Characters/Monsters/Truffle Crab.png,Characters/Monsters/Truffle Crab.xnb,texture,64,144,D_khong_chu,
+Characters/Monsters/Wilderness Golem.png,Characters/Monsters/Wilderness Golem.xnb,texture,64,168,D_khong_chu,
+Characters/Morris.png,Characters/Morris.xnb,texture,64,192,D_khong_chu,
+Characters/MrQi.png,Characters/MrQi.xnb,texture,64,128,D_khong_chu,
+Characters/Pam.png,Characters/Pam.xnb,texture,64,320,D_khong_chu,
+Characters/Pam_Beach.png,Characters/Pam_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Pam_Winter.png,Characters/Pam_Winter.xnb,texture,64,320,D_khong_chu,
+Characters/ParrotBoy.png,Characters/ParrotBoy.xnb,texture,64,224,D_khong_chu,
+Characters/ParrotBoy_Winter.png,Characters/ParrotBoy_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Penny.png,Characters/Penny.xnb,texture,64,416,D_khong_chu,
+Characters/Penny_Beach.png,Characters/Penny_Beach.xnb,texture,64,160,D_khong_chu,
+Characters/Penny_Winter.png,Characters/Penny_Winter.xnb,texture,64,416,D_khong_chu,
+Characters/Pierre.png,Characters/Pierre.xnb,texture,64,224,D_khong_chu,
+Characters/Pierre_Beach.png,Characters/Pierre_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Pierre_Winter.png,Characters/Pierre_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Robin.png,Characters/Robin.xnb,texture,64,320,D_khong_chu,
+Characters/Robin_Beach.png,Characters/Robin_Beach.xnb,texture,64,128,D_khong_chu,
+Characters/Robin_Winter.png,Characters/Robin_Winter.xnb,texture,64,320,D_khong_chu,
+Characters/SafariGuy.png,Characters/SafariGuy.xnb,texture,64,160,D_khong_chu,
+Characters/Sam.png,Characters/Sam.xnb,texture,64,448,D_khong_chu,
+Characters/Sam_Beach.png,Characters/Sam_Beach.xnb,texture,64,192,D_khong_chu,
+Characters/Sam_JojaMart.png,Characters/Sam_JojaMart.xnb,texture,64,448,D_khong_chu,
+Characters/Sam_Winter.png,Characters/Sam_Winter.xnb,texture,64,448,D_khong_chu,
+Characters/Sandy.png,Characters/Sandy.xnb,texture,64,160,D_khong_chu,
+Characters/SeaMonsterKrobus.png,Characters/SeaMonsterKrobus.xnb,texture,128,192,D_khong_chu,
+Characters/Sebastian.png,Characters/Sebastian.xnb,texture,64,480,D_khong_chu,
+Characters/Sebastian_Beach.png,Characters/Sebastian_Beach.xnb,texture,64,192,D_khong_chu,
+Characters/Sebastian_Winter.png,Characters/Sebastian_Winter.xnb,texture,64,480,D_khong_chu,
+Characters/Shane.png,Characters/Shane.xnb,texture,64,416,D_khong_chu,
+Characters/Shane_Beach.png,Characters/Shane_Beach.xnb,texture,64,192,D_khong_chu,
+Characters/Shane_JojaMart.png,Characters/Shane_JojaMart.xnb,texture,64,224,D_khong_chu,
+Characters/Shane_Winter.png,Characters/Shane_Winter.xnb,texture,64,416,D_khong_chu,
+Characters/Toddler.png,Characters/Toddler.xnb,texture,64,192,D_khong_chu,
+Characters/Toddler_dark.png,Characters/Toddler_dark.xnb,texture,64,192,D_khong_chu,
+Characters/Toddler_girl.png,Characters/Toddler_girl.xnb,texture,64,192,D_khong_chu,
+Characters/Toddler_girl_dark.png,Characters/Toddler_girl_dark.xnb,texture,64,192,D_khong_chu,
+Characters/TrashBear.png,Characters/TrashBear.xnb,texture,128,128,D_khong_chu,
+Characters/Vincent.png,Characters/Vincent.xnb,texture,64,224,D_khong_chu,
+Characters/Vincent_Winter.png,Characters/Vincent_Winter.xnb,texture,64,224,D_khong_chu,
+Characters/Willy.png,Characters/Willy.xnb,texture,64,352,D_khong_chu,
+Characters/Willy_Winter.png,Characters/Willy_Winter.xnb,texture,64,352,D_khong_chu,
+Characters/Wizard.png,Characters/Wizard.xnb,texture,64,192,D_khong_chu,
+Characters/asldkfjsquaskutanfsldk.png,Characters/asldkfjsquaskutanfsldk.xnb,texture,256,128,D_khong_chu,
+Characters/mrs_raccoon.png,Characters/mrs_raccoon.xnb,texture,256,256,D_khong_chu,
+Characters/raccoon.png,Characters/raccoon.xnb,texture,256,256,D_khong_chu,
+Characters/robot.png,Characters/robot.xnb,texture,140,126,D_khong_chu,
+Fonts/Chinese_0.png,Fonts/Chinese_0.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Chinese_1.png,Fonts/Chinese_1.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Chinese_2.png,Fonts/Chinese_2.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Chinese_3.png,Fonts/Chinese_3.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Chinese_round/Chinese_0.png,Fonts/Chinese_round/Chinese_0.xnb,texture,4096,2840,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Chinese_round/SmallFont.zh-CN.png,Fonts/Chinese_round/SmallFont.zh-CN.xnb,spritefont,4096,1372,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Fonts/Chinese_round/SpriteFont1.zh-CN.png,Fonts/Chinese_round/SpriteFont1.zh-CN.xnb,spritefont,4096,1712,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Fonts/Japanese_0.png,Fonts/Japanese_0.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Japanese_1.png,Fonts/Japanese_1.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_00.png,Fonts/Korean_00.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_01.png,Fonts/Korean_01.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_02.png,Fonts/Korean_02.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_03.png,Fonts/Korean_03.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_04.png,Fonts/Korean_04.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_05.png,Fonts/Korean_05.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_06.png,Fonts/Korean_06.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_07.png,Fonts/Korean_07.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_08.png,Fonts/Korean_08.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_09.png,Fonts/Korean_09.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_10.png,Fonts/Korean_10.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Korean_11.png,Fonts/Korean_11.xnb,texture,1024,1024,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/Russian_0.png,Fonts/Russian_0.xnb,texture,256,256,X_font_ngon_ngu_khac (khong dung),font CJK/Nga
+Fonts/SmallFont.de-DE.png,Fonts/SmallFont.de-DE.xnb,spritefont,256,260,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Fonts/SmallFont.es-ES.png,Fonts/SmallFont.es-ES.xnb,spritefont,256,260,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Fonts/SmallFont.fr-FR.png,Fonts/SmallFont.fr-FR.xnb,spritefont,512,276,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Fonts/SmallFont.hu-HU.png,Fonts/SmallFont.hu-HU.xnb,spritefont,512,276,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Fonts/SmallFont.ja-JP.png,Fonts/SmallFont.ja-JP.xnb,spritefont,2048,672,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Fonts/SmallFont.ko-KR.png,Fonts/SmallFont.ko-KR.xnb,spritefont,1024,1108,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Fonts/SmallFont.pt-BR.png,Fonts/SmallFont.pt-BR.xnb,spritefont,256,228,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Fonts/SmallFont.ru-RU.png,Fonts/SmallFont.ru-RU.xnb,spritefont,1024,320,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Fonts/SmallFont.tr-TR.png,Fonts/SmallFont.tr-TR.xnb,spritefont,512,280,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Fonts/SmallFont.png,Fonts/SmallFont.xnb,spritefont,256,260,B_font (them glyph tieng Viet),font: ve them ky tu co dau; giu luoi o glyph
+Fonts/SmallFont.zh-CN.png,Fonts/SmallFont.zh-CN.xnb,spritefont,2048,1404,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Fonts/SpriteFont1.de-DE.png,Fonts/SpriteFont1.de-DE.xnb,spritefont,256,260,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Fonts/SpriteFont1.es-ES.png,Fonts/SpriteFont1.es-ES.xnb,spritefont,512,272,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Fonts/SpriteFont1.fr-FR.png,Fonts/SpriteFont1.fr-FR.xnb,spritefont,512,576,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Fonts/SpriteFont1.hu-HU.png,Fonts/SpriteFont1.hu-HU.xnb,spritefont,512,576,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Fonts/SpriteFont1.ja-JP.png,Fonts/SpriteFont1.ja-JP.xnb,spritefont,2048,940,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Fonts/SpriteFont1.ko-KR.png,Fonts/SpriteFont1.ko-KR.xnb,spritefont,2048,900,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Fonts/SpriteFont1.pt-BR.png,Fonts/SpriteFont1.pt-BR.xnb,spritefont,512,236,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Fonts/SpriteFont1.ru-RU.png,Fonts/SpriteFont1.ru-RU.xnb,spritefont,1024,320,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Fonts/SpriteFont1.tr-TR.png,Fonts/SpriteFont1.tr-TR.xnb,spritefont,512,580,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Fonts/SpriteFont1.png,Fonts/SpriteFont1.xnb,spritefont,512,272,B_font (them glyph tieng Viet),font: ve them ky tu co dau; giu luoi o glyph
+Fonts/SpriteFont1.zh-CN.png,Fonts/SpriteFont1.zh-CN.xnb,spritefont,2048,2236,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Fonts/tinyFont.png,Fonts/tinyFont.xnb,spritefont,512,196,B_font (them glyph tieng Viet),font: ve them ky tu co dau; giu luoi o glyph
+LooseSprites/AquariumFish.png,LooseSprites/AquariumFish.xnb,texture,480,304,D_khong_chu,
+LooseSprites/Bat.png,LooseSprites/Bat.xnb,texture,256,64,D_khong_chu,
+LooseSprites/Billboard.de-DE.png,LooseSprites/Billboard.de-DE.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/Billboard.es-ES.png,LooseSprites/Billboard.es-ES.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/Billboard.fr-FR.png,LooseSprites/Billboard.fr-FR.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/Billboard.hu-HU.png,LooseSprites/Billboard.hu-HU.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/Billboard.it-IT.png,LooseSprites/Billboard.it-IT.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/Billboard.ja-JP.png,LooseSprites/Billboard.ja-JP.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+LooseSprites/Billboard.ko-KR.png,LooseSprites/Billboard.ko-KR.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/Billboard.pt-BR.png,LooseSprites/Billboard.pt-BR.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/Billboard.ru-RU.png,LooseSprites/Billboard.ru-RU.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/Billboard.tr-TR.png,LooseSprites/Billboard.tr-TR.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+LooseSprites/Billboard.png,LooseSprites/Billboard.xnb,texture,338,512,A_co_chu_ve_lai,7 vung chu (game co ban rieng 11 ngon ngu)
+LooseSprites/Billboard.zh-CN.png,LooseSprites/Billboard.zh-CN.xnb,texture,338,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+LooseSprites/Book_Animation.png,LooseSprites/Book_Animation.xnb,texture,1024,64,D_khong_chu,
+LooseSprites/BundleSprites.png,LooseSprites/BundleSprites.xnb,texture,256,128,D_khong_chu,
+LooseSprites/Cloudy_Ocean_BG.png,LooseSprites/Cloudy_Ocean_BG.xnb,texture,1500,520,D_khong_chu,
+LooseSprites/Cloudy_Ocean_BG_Night.png,LooseSprites/Cloudy_Ocean_BG_Night.xnb,texture,1500,520,D_khong_chu,
+LooseSprites/Concessions.png,LooseSprites/Concessions.xnb,texture,128,48,D_khong_chu,
+LooseSprites/ControllerMaps.de-DE.png,LooseSprites/ControllerMaps.de-DE.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/ControllerMaps.es-ES.png,LooseSprites/ControllerMaps.es-ES.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/ControllerMaps.fr-FR.png,LooseSprites/ControllerMaps.fr-FR.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/ControllerMaps.hu-HU.png,LooseSprites/ControllerMaps.hu-HU.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/ControllerMaps.it-IT.png,LooseSprites/ControllerMaps.it-IT.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/ControllerMaps.ja-JP.png,LooseSprites/ControllerMaps.ja-JP.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+LooseSprites/ControllerMaps.ko-KR.png,LooseSprites/ControllerMaps.ko-KR.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/ControllerMaps.pt-BR.png,LooseSprites/ControllerMaps.pt-BR.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/ControllerMaps.ru-RU.png,LooseSprites/ControllerMaps.ru-RU.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/ControllerMaps.tr-TR.png,LooseSprites/ControllerMaps.tr-TR.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+LooseSprites/ControllerMaps.png,LooseSprites/ControllerMaps.xnb,texture,841,1152,A_co_chu_ve_lai,20 vung chu (game co ban rieng 11 ngon ngu)
+LooseSprites/ControllerMaps.zh-CN.png,LooseSprites/ControllerMaps.zh-CN.xnb,texture,841,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+LooseSprites/CraneGame.png,LooseSprites/CraneGame.xnb,texture,384,288,C_co_chu_can_xem,Haiku thay chu: CREDITS | TIME
+LooseSprites/CraneGame_international.png,LooseSprites/CraneGame_international.xnb,texture,384,288,D_khong_chu,
+LooseSprites/Cursors.de-DE.png,LooseSprites/Cursors.de-DE.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/Cursors.es-ES.png,LooseSprites/Cursors.es-ES.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/Cursors.fr-FR.png,LooseSprites/Cursors.fr-FR.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/Cursors.hu-HU.png,LooseSprites/Cursors.hu-HU.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/Cursors.it-IT.png,LooseSprites/Cursors.it-IT.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/Cursors.ja-JP.png,LooseSprites/Cursors.ja-JP.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+LooseSprites/Cursors.ko-KR.png,LooseSprites/Cursors.ko-KR.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/Cursors.pt-BR.png,LooseSprites/Cursors.pt-BR.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/Cursors.ru-RU.png,LooseSprites/Cursors.ru-RU.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/Cursors.tr-TR.png,LooseSprites/Cursors.tr-TR.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+LooseSprites/Cursors.png,LooseSprites/Cursors.xnb,texture,704,2256,A_co_chu_ve_lai,30 vung chu (game co ban rieng 11 ngon ngu)
+LooseSprites/Cursors.zh-CN.png,LooseSprites/Cursors.zh-CN.xnb,texture,704,2256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+LooseSprites/Cursors2.png,LooseSprites/Cursors2.xnb,texture,256,320,C_co_chu_can_xem,Haiku thay chu: reserved
+LooseSprites/Cursors_1_6.ru-RU.png,LooseSprites/Cursors_1_6.ru-RU.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/Cursors_1_6.png,LooseSprites/Cursors_1_6.xnb,texture,512,512,A_co_chu_ve_lai,3 vung chu (game co ban rieng 1 ngon ngu)
+LooseSprites/DesertRacers.png,LooseSprites/DesertRacers.xnb,texture,112,80,D_khong_chu,
+LooseSprites/EmoteMenu.png,LooseSprites/EmoteMenu.xnb,texture,144,96,D_khong_chu,
+LooseSprites/Farm_ranching_map.png,LooseSprites/Farm_ranching_map.xnb,texture,131,61,D_khong_chu,
+LooseSprites/Farm_ranching_map_fall.png,LooseSprites/Farm_ranching_map_fall.xnb,texture,131,61,D_khong_chu,
+LooseSprites/Farm_ranching_map_summer.png,LooseSprites/Farm_ranching_map_summer.xnb,texture,131,61,D_khong_chu,
+LooseSprites/Farm_ranching_map_winter.png,LooseSprites/Farm_ranching_map_winter.xnb,texture,131,61,D_khong_chu,
+LooseSprites/Fence1.png,LooseSprites/Fence1.xnb,texture,48,352,D_khong_chu,
+LooseSprites/Fence2.png,LooseSprites/Fence2.xnb,texture,48,352,D_khong_chu,
+LooseSprites/Fence3.png,LooseSprites/Fence3.xnb,texture,48,352,D_khong_chu,
+LooseSprites/Fence5.png,LooseSprites/Fence5.xnb,texture,48,352,D_khong_chu,
+LooseSprites/FieldOfficeDonationMenu.png,LooseSprites/FieldOfficeDonationMenu.xnb,texture,204,110,D_khong_chu,
+LooseSprites/ForgeMenu.png,LooseSprites/ForgeMenu.xnb,texture,159,112,D_khong_chu,
+LooseSprites/GemBird.png,LooseSprites/GemBird.xnb,texture,256,64,D_khong_chu,
+LooseSprites/Giftbox.png,LooseSprites/Giftbox.xnb,texture,176,160,D_khong_chu,
+LooseSprites/JojaCDForm.de-DE.png,LooseSprites/JojaCDForm.de-DE.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/JojaCDForm.es-ES.png,LooseSprites/JojaCDForm.es-ES.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/JojaCDForm.fr-FR.png,LooseSprites/JojaCDForm.fr-FR.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/JojaCDForm.hu-HU.png,LooseSprites/JojaCDForm.hu-HU.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/JojaCDForm.it-IT.png,LooseSprites/JojaCDForm.it-IT.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/JojaCDForm.ja-JP.png,LooseSprites/JojaCDForm.ja-JP.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+LooseSprites/JojaCDForm.ko-KR.png,LooseSprites/JojaCDForm.ko-KR.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/JojaCDForm.pt-BR.png,LooseSprites/JojaCDForm.pt-BR.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/JojaCDForm.ru-RU.png,LooseSprites/JojaCDForm.ru-RU.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/JojaCDForm.tr-TR.png,LooseSprites/JojaCDForm.tr-TR.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+LooseSprites/JojaCDForm.png,LooseSprites/JojaCDForm.xnb,texture,320,160,A_co_chu_ve_lai,6 vung chu (game co ban rieng 11 ngon ngu)
+LooseSprites/JojaCDForm.zh-CN.png,LooseSprites/JojaCDForm.zh-CN.xnb,texture,320,160,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+LooseSprites/JunimoNote.de-DE.png,LooseSprites/JunimoNote.de-DE.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/JunimoNote.es-ES.png,LooseSprites/JunimoNote.es-ES.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/JunimoNote.fr-FR.png,LooseSprites/JunimoNote.fr-FR.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/JunimoNote.hu-HU.png,LooseSprites/JunimoNote.hu-HU.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/JunimoNote.it-IT.png,LooseSprites/JunimoNote.it-IT.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/JunimoNote.ja-JP.png,LooseSprites/JunimoNote.ja-JP.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+LooseSprites/JunimoNote.ko-KR.png,LooseSprites/JunimoNote.ko-KR.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/JunimoNote.pt-BR.png,LooseSprites/JunimoNote.pt-BR.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/JunimoNote.ru-RU.png,LooseSprites/JunimoNote.ru-RU.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/JunimoNote.tr-TR.png,LooseSprites/JunimoNote.tr-TR.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+LooseSprites/JunimoNote.png,LooseSprites/JunimoNote.xnb,texture,640,308,A_co_chu_ve_lai,3 vung chu (game co ban rieng 11 ngon ngu)
+LooseSprites/JunimoNote.zh-CN.png,LooseSprites/JunimoNote.zh-CN.xnb,texture,640,308,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+LooseSprites/JunimoNoteMobile.png,LooseSprites/JunimoNoteMobile.xnb,texture,320,180,D_khong_chu,
+LooseSprites/JunimoNoteMobile_raccoon.png,LooseSprites/JunimoNoteMobile_raccoon.xnb,texture,320,180,D_khong_chu,
+LooseSprites/LanguageButtons.png,LooseSprites/LanguageButtons.xnb,texture,348,546,C_co_chu_can_xem,Haiku thay chu: ENGLISH | FRANÇAIS | ESPAÑOL | 한국어 | Português | TÜRKÇE | Русский | ITALIANO | 中文 | MAGYAR | 日本語 | Deutsch
+LooseSprites/LightRays.png,LooseSprites/LightRays.xnb,texture,256,128,D_khong_chu,
+LooseSprites/Lighting/fishTankLight.png,LooseSprites/Lighting/fishTankLight.xnb,texture,128,170,D_khong_chu,
+LooseSprites/Lighting/greenLight.png,LooseSprites/Lighting/greenLight.xnb,texture,448,448,D_khong_chu,
+LooseSprites/Lighting/indoorWindowLight.png,LooseSprites/Lighting/indoorWindowLight.xnb,texture,493,638,D_khong_chu,
+LooseSprites/Lighting/lantern.png,LooseSprites/Lighting/lantern.xnb,texture,128,128,D_khong_chu,
+LooseSprites/Lighting/pinpointLight.png,LooseSprites/Lighting/pinpointLight.xnb,texture,256,256,D_khong_chu,
+LooseSprites/Lighting/projectorLight.png,LooseSprites/Lighting/projectorLight.xnb,texture,128,160,D_khong_chu,
+LooseSprites/Lighting/sconceLight.png,LooseSprites/Lighting/sconceLight.xnb,texture,512,512,D_khong_chu,
+LooseSprites/Lighting/treeLights.png,LooseSprites/Lighting/treeLights.xnb,texture,384,480,D_khong_chu,
+LooseSprites/Lighting/windowLight.png,LooseSprites/Lighting/windowLight.xnb,texture,192,192,D_khong_chu,
+LooseSprites/MobileAtlas_manually_made.de-DE.png,LooseSprites/MobileAtlas_manually_made.de-DE.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+LooseSprites/MobileAtlas_manually_made.es-ES.png,LooseSprites/MobileAtlas_manually_made.es-ES.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+LooseSprites/MobileAtlas_manually_made.fr-FR.png,LooseSprites/MobileAtlas_manually_made.fr-FR.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+LooseSprites/MobileAtlas_manually_made.hu-HU.png,LooseSprites/MobileAtlas_manually_made.hu-HU.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+LooseSprites/MobileAtlas_manually_made.it-IT.png,LooseSprites/MobileAtlas_manually_made.it-IT.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+LooseSprites/MobileAtlas_manually_made.ko-KR.png,LooseSprites/MobileAtlas_manually_made.ko-KR.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+LooseSprites/MobileAtlas_manually_made.pt-BR.png,LooseSprites/MobileAtlas_manually_made.pt-BR.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+LooseSprites/MobileAtlas_manually_made.ru-RU.png,LooseSprites/MobileAtlas_manually_made.ru-RU.xnb,texture,256,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/MobileAtlas_manually_made.png,LooseSprites/MobileAtlas_manually_made.xnb,texture,256,512,A_co_chu_ve_lai,3 vung chu (game co ban rieng 8 ngon ngu)
+LooseSprites/MobileAtlas_tencent.png,LooseSprites/MobileAtlas_tencent.xnb,texture,512,768,C_co_chu_can_xem,Haiku thay chu: QQ登录 | 微信登录 | 游客登录 | 退出登录
+LooseSprites/Movies.ru-RU.png,LooseSprites/Movies.ru-RU.xnb,texture,512,1024,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/Movies.png,LooseSprites/Movies.xnb,texture,512,1024,A_co_chu_ve_lai,14 vung chu (game co ban rieng 1 ngon ngu)
+LooseSprites/ParrotPlatform.png,LooseSprites/ParrotPlatform.xnb,texture,96,105,D_khong_chu,
+LooseSprites/PlayerStatusList.png,LooseSprites/PlayerStatusList.xnb,texture,64,64,D_khong_chu,
+LooseSprites/PrizeTicketMenu.png,LooseSprites/PrizeTicketMenu.xnb,texture,256,128,D_khong_chu,
+LooseSprites/SandDuggy.png,LooseSprites/SandDuggy.xnb,texture,64,95,D_khong_chu,
+LooseSprites/SeaMonster.png,LooseSprites/SeaMonster.xnb,texture,64,16,D_khong_chu,
+LooseSprites/SpecialOrdersBoard.png,LooseSprites/SpecialOrdersBoard.xnb,texture,676,396,D_khong_chu,
+LooseSprites/SuspensionBridge.png,LooseSprites/SuspensionBridge.xnb,texture,96,48,D_khong_chu,
+LooseSprites/WillysBoat.png,LooseSprites/WillysBoat.xnb,texture,384,384,D_khong_chu,
+LooseSprites/birds.png,LooseSprites/birds.xnb,texture,160,192,D_khong_chu,
+LooseSprites/boardGame.png,LooseSprites/boardGame.xnb,texture,256,320,D_khong_chu,
+LooseSprites/boardGameBorder.png,LooseSprites/boardGameBorder.xnb,texture,138,74,D_khong_chu,
+LooseSprites/chatBox.png,LooseSprites/chatBox.xnb,texture,300,336,D_khong_chu,
+LooseSprites/cowPhotos.png,LooseSprites/cowPhotos.xnb,texture,208,248,D_khong_chu,
+LooseSprites/cowPhotosWinter.png,LooseSprites/cowPhotosWinter.xnb,texture,208,248,D_khong_chu,
+LooseSprites/daybg.png,LooseSprites/daybg.xnb,texture,128,192,D_khong_chu,
+LooseSprites/dye_bench.png,LooseSprites/dye_bench.xnb,texture,160,204,D_khong_chu,
+LooseSprites/emojis.png,LooseSprites/emojis.xnb,texture,126,135,D_khong_chu,
+LooseSprites/farm_ranching_icon.png,LooseSprites/farm_ranching_icon.xnb,texture,22,20,D_khong_chu,
+LooseSprites/font_bold.png,LooseSprites/font_bold.xnb,texture,128,592,B_font (them glyph tieng Viet),font: ve them ky tu co dau; giu luoi o glyph
+LooseSprites/font_colored.png,LooseSprites/font_colored.xnb,texture,128,592,B_font (them glyph tieng Viet),font: ve them ky tu co dau; giu luoi o glyph
+LooseSprites/letterBG.ru-RU.png,LooseSprites/letterBG.ru-RU.xnb,texture,1280,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+LooseSprites/letterBG.png,LooseSprites/letterBG.xnb,texture,1280,512,A_co_chu_ve_lai,1 vung chu (game co ban rieng 1 ngon ngu)
+LooseSprites/logo.png,LooseSprites/logo.xnb,texture,400,220,C_co_chu_can_xem,Haiku thay chu: STARDEW VALLEY
+LooseSprites/map.png,LooseSprites/map.xnb,texture,300,424,D_khong_chu,
+LooseSprites/map_fall.png,LooseSprites/map_fall.xnb,texture,300,424,D_khong_chu,
+LooseSprites/map_island.png,LooseSprites/map_island.xnb,texture,300,200,D_khong_chu,
+LooseSprites/map_summer.png,LooseSprites/map_summer.xnb,texture,300,424,D_khong_chu,
+LooseSprites/map_winter.png,LooseSprites/map_winter.xnb,texture,300,424,D_khong_chu,
+LooseSprites/marnie_winter_dance.png,LooseSprites/marnie_winter_dance.xnb,texture,60,26,D_khong_chu,
+LooseSprites/mute_voice_icon.png,LooseSprites/mute_voice_icon.xnb,texture,22,11,D_khong_chu,
+LooseSprites/nightbg.png,LooseSprites/nightbg.xnb,texture,128,192,D_khong_chu,
+LooseSprites/parrots.png,LooseSprites/parrots.xnb,texture,264,288,D_khong_chu,
+LooseSprites/raccoon_bundle_menu.png,LooseSprites/raccoon_bundle_menu.xnb,texture,640,308,C_co_chu_can_xem,Haiku thay chu: PURCHASE
+LooseSprites/raccoon_circle_cutout.png,LooseSprites/raccoon_circle_cutout.xnb,texture,789,263,D_khong_chu,
+LooseSprites/shadow.png,LooseSprites/shadow.xnb,texture,12,7,D_khong_chu,
+LooseSprites/squidFestLetterBG.png,LooseSprites/squidFestLetterBG.xnb,texture,320,204,D_khong_chu,
+LooseSprites/stardewPanorama.png,LooseSprites/stardewPanorama.xnb,texture,640,400,D_khong_chu,
+LooseSprites/steamAnimation.png,LooseSprites/steamAnimation.xnb,texture,64,64,D_khong_chu,
+LooseSprites/swimShadow.png,LooseSprites/swimShadow.xnb,texture,160,16,D_khong_chu,
+LooseSprites/tailoring.png,LooseSprites/tailoring.xnb,texture,142,224,D_khong_chu,
+LooseSprites/temporary_sprites_1.png,LooseSprites/temporary_sprites_1.xnb,texture,512,640,D_khong_chu,
+LooseSprites/terraria_cat.png,LooseSprites/terraria_cat.xnb,texture,256,128,D_khong_chu,
+LooseSprites/textBox.png,LooseSprites/textBox.xnb,texture,192,48,D_khong_chu,
+LooseSprites/troutDerbyLetterBG.png,LooseSprites/troutDerbyLetterBG.xnb,texture,320,204,D_khong_chu,
+LooseSprites/yellowLettersLogo.png,LooseSprites/yellowLettersLogo.xnb,texture,228,104,C_co_chu_can_xem,Haiku thay chu: STARDEW VALLEY
+Maps/CarolineGreenhouseTiles.png,Maps/CarolineGreenhouseTiles.xnb,texture,128,256,D_khong_chu,
+Maps/CarolineGreenhouseTiles_rainy.png,Maps/CarolineGreenhouseTiles_rainy.xnb,texture,128,256,D_khong_chu,
+Maps/DesertTiles.es-ES.png,Maps/DesertTiles.es-ES.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/DesertTiles.fr-FR.png,Maps/DesertTiles.fr-FR.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/DesertTiles.hu-HU.png,Maps/DesertTiles.hu-HU.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/DesertTiles.it-IT.png,Maps/DesertTiles.it-IT.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/DesertTiles.ja-JP.png,Maps/DesertTiles.ja-JP.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/DesertTiles.ko-KR.png,Maps/DesertTiles.ko-KR.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/DesertTiles.pt-BR.png,Maps/DesertTiles.pt-BR.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/DesertTiles.ru-RU.png,Maps/DesertTiles.ru-RU.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/DesertTiles.tr-TR.png,Maps/DesertTiles.tr-TR.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/DesertTiles.png,Maps/DesertTiles.xnb,texture,256,368,A_co_chu_ve_lai,3 vung chu (game co ban rieng 10 ngon ngu)
+Maps/DesertTiles.zh-CN.png,Maps/DesertTiles.zh-CN.xnb,texture,256,368,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/DesertTiles_Extended.png,Maps/DesertTiles_Extended.xnb,texture,48,176,D_khong_chu,
+Maps/ElliottHouseTiles.png,Maps/ElliottHouseTiles.xnb,texture,64,224,D_khong_chu,
+Maps/ElliottSeaTiles.png,Maps/ElliottSeaTiles.xnb,texture,96,80,D_khong_chu,
+Maps/EmilyDreamscapeTiles.png,Maps/EmilyDreamscapeTiles.xnb,texture,128,192,D_khong_chu,
+Maps/Farm Obelisk.png,Maps/Farm Obelisk.xnb,texture,48,144,D_khong_chu,
+Maps/Festivals.es-ES.png,Maps/Festivals.es-ES.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/Festivals.fr-FR.png,Maps/Festivals.fr-FR.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/Festivals.hu-HU.png,Maps/Festivals.hu-HU.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/Festivals.it-IT.png,Maps/Festivals.it-IT.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/Festivals.ja-JP.png,Maps/Festivals.ja-JP.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/Festivals.ko-KR.png,Maps/Festivals.ko-KR.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/Festivals.pt-BR.png,Maps/Festivals.pt-BR.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/Festivals.ru-RU.png,Maps/Festivals.ru-RU.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/Festivals.tr-TR.png,Maps/Festivals.tr-TR.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/Festivals.png,Maps/Festivals.xnb,texture,512,512,A_co_chu_ve_lai,9 vung chu (game co ban rieng 10 ngon ngu)
+Maps/Festivals.zh-CN.png,Maps/Festivals.zh-CN.xnb,texture,512,512,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/FishingDerbyTiles.fr-FR.png,Maps/FishingDerbyTiles.fr-FR.xnb,texture,128,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/FishingDerbyTiles.ru-RU.png,Maps/FishingDerbyTiles.ru-RU.xnb,texture,128,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/FishingDerbyTiles.png,Maps/FishingDerbyTiles.xnb,texture,128,256,A_co_chu_ve_lai,2 vung chu (game co ban rieng 2 ngon ngu)
+Maps/FishingDerbyTiles_international.png,Maps/FishingDerbyTiles_international.xnb,texture,128,256,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/HarveyBalloonTiles.png,Maps/HarveyBalloonTiles.xnb,texture,751,256,D_khong_chu,
+Maps/Island_FieldOffice_Tilesheet.png,Maps/Island_FieldOffice_Tilesheet.xnb,texture,160,192,D_khong_chu,
+Maps/Island_Hut_tilesheet.png,Maps/Island_Hut_tilesheet.xnb,texture,256,288,D_khong_chu,
+Maps/JojaRuins_TileSheet.png,Maps/JojaRuins_TileSheet.xnb,texture,256,256,D_khong_chu,
+Maps/LeoTreeHouse_Tilesheet.png,Maps/LeoTreeHouse_Tilesheet.xnb,texture,112,128,D_khong_chu,
+Maps/MenuTiles.png,Maps/MenuTiles.xnb,texture,256,1152,D_khong_chu,
+Maps/MenuTilesUncolored.png,Maps/MenuTilesUncolored.xnb,texture,256,1024,D_khong_chu,
+Maps/Mines/mine.png,Maps/Mines/mine.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_dangerous.png,Maps/Mines/mine_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_dark.png,Maps/Mines/mine_dark.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_dark_dangerous.png,Maps/Mines/mine_dark_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_desert.png,Maps/Mines/mine_desert.xnb,texture,256,384,D_khong_chu,
+Maps/Mines/mine_desert_dangerous.png,Maps/Mines/mine_desert_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_desert_dark.png,Maps/Mines/mine_desert_dark.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_desert_dark_dangerous.png,Maps/Mines/mine_desert_dark_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_dino.png,Maps/Mines/mine_dino.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_frost.png,Maps/Mines/mine_frost.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_frost_dangerous.png,Maps/Mines/mine_frost_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_frost_dark.png,Maps/Mines/mine_frost_dark.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_frost_dark_dangerous.png,Maps/Mines/mine_frost_dark_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_lava.png,Maps/Mines/mine_lava.xnb,texture,256,320,D_khong_chu,
+Maps/Mines/mine_lava_dangerous.png,Maps/Mines/mine_lava_dangerous.xnb,texture,256,320,D_khong_chu,
+Maps/Mines/mine_lava_dark.png,Maps/Mines/mine_lava_dark.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_lava_dark_dangerous.png,Maps/Mines/mine_lava_dark_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_quarryshaft.png,Maps/Mines/mine_quarryshaft.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_slime.png,Maps/Mines/mine_slime.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/mine_slime_dangerous.png,Maps/Mines/mine_slime_dangerous.xnb,texture,256,288,D_khong_chu,
+Maps/Mines/volcano_caldera.png,Maps/Mines/volcano_caldera.xnb,texture,144,320,D_khong_chu,
+Maps/Mines/volcano_dungeon.png,Maps/Mines/volcano_dungeon.xnb,texture,256,576,D_khong_chu,
+Maps/MovieTheaterJoja_TileSheet.ru-RU.png,Maps/MovieTheaterJoja_TileSheet.ru-RU.xnb,texture,256,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/MovieTheaterJoja_TileSheet.png,Maps/MovieTheaterJoja_TileSheet.xnb,texture,256,256,A_co_chu_ve_lai,1 vung chu (game co ban rieng 1 ngon ngu)
+Maps/MovieTheaterJoja_TileSheet_international.png,Maps/MovieTheaterJoja_TileSheet_international.xnb,texture,256,256,C_co_chu_can_xem,Haiku thay chu: Joja
+Maps/MovieTheaterScreen_TileSheet.png,Maps/MovieTheaterScreen_TileSheet.xnb,texture,320,256,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/MovieTheater_TileSheet.png,Maps/MovieTheater_TileSheet.xnb,texture,256,256,D_khong_chu,
+Maps/SewerTiles.png,Maps/SewerTiles.xnb,texture,128,176,D_khong_chu,
+Maps/WitchHutTiles.png,Maps/WitchHutTiles.xnb,texture,128,256,D_khong_chu,
+Maps/bathhouse_tiles.es-ES.png,Maps/bathhouse_tiles.es-ES.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/bathhouse_tiles.fr-FR.png,Maps/bathhouse_tiles.fr-FR.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/bathhouse_tiles.hu-HU.png,Maps/bathhouse_tiles.hu-HU.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/bathhouse_tiles.it-IT.png,Maps/bathhouse_tiles.it-IT.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/bathhouse_tiles.ko-KR.png,Maps/bathhouse_tiles.ko-KR.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/bathhouse_tiles.pt-BR.png,Maps/bathhouse_tiles.pt-BR.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/bathhouse_tiles.ru-RU.png,Maps/bathhouse_tiles.ru-RU.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/bathhouse_tiles.tr-TR.png,Maps/bathhouse_tiles.tr-TR.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/bathhouse_tiles.png,Maps/bathhouse_tiles.xnb,texture,240,256,A_co_chu_ve_lai,1 vung chu (game co ban rieng 9 ngon ngu)
+Maps/bathhouse_tiles.zh-CN.png,Maps/bathhouse_tiles.zh-CN.xnb,texture,240,256,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/boatTunnelTiles.png,Maps/boatTunnelTiles.xnb,texture,160,208,D_khong_chu,
+Maps/bugLandTiles.png,Maps/bugLandTiles.xnb,texture,128,224,D_khong_chu,
+Maps/busPeople.png,Maps/busPeople.xnb,texture,1408,1344,C_co_chu_can_xem,Haiku thay chu: JoJa
+Maps/cave.png,Maps/cave.xnb,texture,96,192,D_khong_chu,
+Maps/characterSheet.png,Maps/characterSheet.xnb,texture,128,288,D_khong_chu,
+Maps/coopTiles.de-DE.png,Maps/coopTiles.de-DE.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Maps/coopTiles.es-ES.png,Maps/coopTiles.es-ES.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/coopTiles.fr-FR.png,Maps/coopTiles.fr-FR.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/coopTiles.hu-HU.png,Maps/coopTiles.hu-HU.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/coopTiles.it-IT.png,Maps/coopTiles.it-IT.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/coopTiles.ja-JP.png,Maps/coopTiles.ja-JP.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/coopTiles.ko-KR.png,Maps/coopTiles.ko-KR.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/coopTiles.pt-BR.png,Maps/coopTiles.pt-BR.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/coopTiles.ru-RU.png,Maps/coopTiles.ru-RU.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/coopTiles.tr-TR.png,Maps/coopTiles.tr-TR.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/coopTiles.png,Maps/coopTiles.xnb,texture,64,336,A_co_chu_ve_lai,1 vung chu (game co ban rieng 11 ngon ngu)
+Maps/coopTiles.zh-CN.png,Maps/coopTiles.zh-CN.xnb,texture,64,336,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/darkroom_tiles.png,Maps/darkroom_tiles.xnb,texture,112,128,D_khong_chu,
+Maps/desert_festival_tilesheet.ru-RU.png,Maps/desert_festival_tilesheet.ru-RU.xnb,texture,512,544,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/desert_festival_tilesheet.png,Maps/desert_festival_tilesheet.xnb,texture,512,544,A_co_chu_ve_lai,1 vung chu (game co ban rieng 1 ngon ngu)
+Maps/desert_festival_tilesheet_text.png,Maps/desert_festival_tilesheet_text.xnb,texture,128,128,A_co_chu_ve_lai,1 vung chu (game co ban rieng 1 ngon ngu)
+Maps/desert_festival_tilesheet_text.zh-CN.png,Maps/desert_festival_tilesheet_text.zh-CN.xnb,texture,128,128,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/desert_festival_tilesheet_text_international.png,Maps/desert_festival_tilesheet_text_international.xnb,texture,128,128,D_khong_chu,
+Maps/fall_Shadows.png,Maps/fall_Shadows.xnb,texture,304,400,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/fall_Waterfalls.png,Maps/fall_Waterfalls.xnb,texture,576,400,D_khong_chu,
+Maps/fall_beach.es-ES.png,Maps/fall_beach.es-ES.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/fall_beach.fr-FR.png,Maps/fall_beach.fr-FR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/fall_beach.hu-HU.png,Maps/fall_beach.hu-HU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/fall_beach.it-IT.png,Maps/fall_beach.it-IT.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/fall_beach.ja-JP.png,Maps/fall_beach.ja-JP.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/fall_beach.ko-KR.png,Maps/fall_beach.ko-KR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/fall_beach.pt-BR.png,Maps/fall_beach.pt-BR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/fall_beach.ru-RU.png,Maps/fall_beach.ru-RU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/fall_beach.tr-TR.png,Maps/fall_beach.tr-TR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/fall_beach.png,Maps/fall_beach.xnb,texture,272,496,A_co_chu_ve_lai,1 vung chu (game co ban rieng 10 ngon ngu)
+Maps/fall_beach.zh-CN.png,Maps/fall_beach.zh-CN.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/fall_island_tilesheet_1.png,Maps/fall_island_tilesheet_1.xnb,texture,512,640,D_khong_chu,
+Maps/fall_monsterGraveTiles.png,Maps/fall_monsterGraveTiles.xnb,texture,48,80,D_khong_chu,
+Maps/fall_outdoorTileSheet_extra.png,Maps/fall_outdoorTileSheet_extra.xnb,texture,128,128,D_khong_chu,
+Maps/fall_outdoorsTileSheet.es-ES.png,Maps/fall_outdoorsTileSheet.es-ES.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/fall_outdoorsTileSheet.fr-FR.png,Maps/fall_outdoorsTileSheet.fr-FR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/fall_outdoorsTileSheet.hu-HU.png,Maps/fall_outdoorsTileSheet.hu-HU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/fall_outdoorsTileSheet.it-IT.png,Maps/fall_outdoorsTileSheet.it-IT.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/fall_outdoorsTileSheet.ja-JP.png,Maps/fall_outdoorsTileSheet.ja-JP.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/fall_outdoorsTileSheet.ko-KR.png,Maps/fall_outdoorsTileSheet.ko-KR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/fall_outdoorsTileSheet.pt-BR.png,Maps/fall_outdoorsTileSheet.pt-BR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/fall_outdoorsTileSheet.ru-RU.png,Maps/fall_outdoorsTileSheet.ru-RU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/fall_outdoorsTileSheet.tr-TR.png,Maps/fall_outdoorsTileSheet.tr-TR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/fall_outdoorsTileSheet.png,Maps/fall_outdoorsTileSheet.xnb,texture,400,1264,A_co_chu_ve_lai,2 vung chu (game co ban rieng 10 ngon ngu)
+Maps/fall_outdoorsTileSheet.zh-CN.png,Maps/fall_outdoorsTileSheet.zh-CN.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/fall_outdoorsTileSheet2.png,Maps/fall_outdoorsTileSheet2.xnb,texture,256,1120,D_khong_chu,
+Maps/fall_town.es-ES.png,Maps/fall_town.es-ES.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/fall_town.fr-FR.png,Maps/fall_town.fr-FR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/fall_town.hu-HU.png,Maps/fall_town.hu-HU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/fall_town.it-IT.png,Maps/fall_town.it-IT.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/fall_town.ja-JP.png,Maps/fall_town.ja-JP.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/fall_town.ko-KR.png,Maps/fall_town.ko-KR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/fall_town.pt-BR.png,Maps/fall_town.pt-BR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/fall_town.ru-RU.png,Maps/fall_town.ru-RU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/fall_town.tr-TR.png,Maps/fall_town.tr-TR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/fall_town.png,Maps/fall_town.xnb,texture,512,1152,A_co_chu_ve_lai,18 vung chu (game co ban rieng 10 ngon ngu)
+Maps/fall_town.zh-CN.png,Maps/fall_town.zh-CN.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/farmhouse_tiles.png,Maps/farmhouse_tiles.xnb,texture,192,352,D_khong_chu,
+Maps/floors_2.png,Maps/floors_2.xnb,texture,256,64,D_khong_chu,
+Maps/island_tilesheet_1.png,Maps/island_tilesheet_1.xnb,texture,512,1040,D_khong_chu,
+Maps/island_tilesheet_2.png,Maps/island_tilesheet_2.xnb,texture,512,128,D_khong_chu,
+Maps/masteryCaveTilesheet.png,Maps/masteryCaveTilesheet.xnb,texture,240,256,D_khong_chu,
+Maps/mermaid_house_tiles.png,Maps/mermaid_house_tiles.xnb,texture,144,208,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/nightSceneMaru.png,Maps/nightSceneMaru.xnb,texture,480,528,D_khong_chu,
+Maps/nightSceneMaruTrees.png,Maps/nightSceneMaruTrees.xnb,texture,480,224,D_khong_chu,
+Maps/night_market_tilesheet_objects.png,Maps/night_market_tilesheet_objects.xnb,texture,1152,312,D_khong_chu,
+Maps/paths.png,Maps/paths.xnb,texture,64,256,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/pirates_tilesheet.png,Maps/pirates_tilesheet.xnb,texture,304,160,D_khong_chu,
+Maps/qiNutRoom_tilesheet.png,Maps/qiNutRoom_tilesheet.xnb,texture,224,176,D_khong_chu,
+Maps/samshowtiles.es-ES.png,Maps/samshowtiles.es-ES.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/samshowtiles.fr-FR.png,Maps/samshowtiles.fr-FR.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/samshowtiles.hu-HU.png,Maps/samshowtiles.hu-HU.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/samshowtiles.ja-JP.png,Maps/samshowtiles.ja-JP.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/samshowtiles.ko-KR.png,Maps/samshowtiles.ko-KR.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/samshowtiles.pt-BR.png,Maps/samshowtiles.pt-BR.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/samshowtiles.ru-RU.png,Maps/samshowtiles.ru-RU.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/samshowtiles.png,Maps/samshowtiles.xnb,texture,160,224,A_co_chu_ve_lai,1 vung chu (game co ban rieng 8 ngon ngu)
+Maps/samshowtiles.zh-CN.png,Maps/samshowtiles.zh-CN.xnb,texture,160,224,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/sebastianMountainTiles.png,Maps/sebastianMountainTiles.xnb,texture,640,400,D_khong_chu,
+Maps/sebastianRideTiles.png,Maps/sebastianRideTiles.xnb,texture,480,256,D_khong_chu,
+Maps/spring_Shadows.png,Maps/spring_Shadows.xnb,texture,304,400,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/spring_Waterfalls.png,Maps/spring_Waterfalls.xnb,texture,576,400,D_khong_chu,
+Maps/spring_beach.es-ES.png,Maps/spring_beach.es-ES.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/spring_beach.fr-FR.png,Maps/spring_beach.fr-FR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/spring_beach.hu-HU.png,Maps/spring_beach.hu-HU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/spring_beach.it-IT.png,Maps/spring_beach.it-IT.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/spring_beach.ko-KR.png,Maps/spring_beach.ko-KR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/spring_beach.pt-BR.png,Maps/spring_beach.pt-BR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/spring_beach.ru-RU.png,Maps/spring_beach.ru-RU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/spring_beach.tr-TR.png,Maps/spring_beach.tr-TR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/spring_beach.png,Maps/spring_beach.xnb,texture,272,496,A_co_chu_ve_lai,1 vung chu (game co ban rieng 9 ngon ngu)
+Maps/spring_beach.zh-CN.png,Maps/spring_beach.zh-CN.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/spring_island_tilesheet_1.png,Maps/spring_island_tilesheet_1.xnb,texture,512,640,D_khong_chu,
+Maps/spring_monsterGraveTiles.png,Maps/spring_monsterGraveTiles.xnb,texture,48,80,D_khong_chu,
+Maps/spring_outdoorTileSheet_extra.png,Maps/spring_outdoorTileSheet_extra.xnb,texture,128,128,D_khong_chu,
+Maps/spring_outdoorsTileSheet.es-ES.png,Maps/spring_outdoorsTileSheet.es-ES.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/spring_outdoorsTileSheet.fr-FR.png,Maps/spring_outdoorsTileSheet.fr-FR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/spring_outdoorsTileSheet.hu-HU.png,Maps/spring_outdoorsTileSheet.hu-HU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/spring_outdoorsTileSheet.it-IT.png,Maps/spring_outdoorsTileSheet.it-IT.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/spring_outdoorsTileSheet.ja-JP.png,Maps/spring_outdoorsTileSheet.ja-JP.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/spring_outdoorsTileSheet.ko-KR.png,Maps/spring_outdoorsTileSheet.ko-KR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/spring_outdoorsTileSheet.pt-BR.png,Maps/spring_outdoorsTileSheet.pt-BR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/spring_outdoorsTileSheet.ru-RU.png,Maps/spring_outdoorsTileSheet.ru-RU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/spring_outdoorsTileSheet.tr-TR.png,Maps/spring_outdoorsTileSheet.tr-TR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/spring_outdoorsTileSheet.png,Maps/spring_outdoorsTileSheet.xnb,texture,400,1264,A_co_chu_ve_lai,2 vung chu (game co ban rieng 10 ngon ngu)
+Maps/spring_outdoorsTileSheet.zh-CN.png,Maps/spring_outdoorsTileSheet.zh-CN.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/spring_outdoorsTileSheet2.png,Maps/spring_outdoorsTileSheet2.xnb,texture,256,1120,D_khong_chu,
+Maps/spring_town.es-ES.png,Maps/spring_town.es-ES.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/spring_town.fr-FR.png,Maps/spring_town.fr-FR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/spring_town.hu-HU.png,Maps/spring_town.hu-HU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/spring_town.it-IT.png,Maps/spring_town.it-IT.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/spring_town.ja-JP.png,Maps/spring_town.ja-JP.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/spring_town.ko-KR.png,Maps/spring_town.ko-KR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/spring_town.pt-BR.png,Maps/spring_town.pt-BR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/spring_town.ru-RU.png,Maps/spring_town.ru-RU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/spring_town.tr-TR.png,Maps/spring_town.tr-TR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/spring_town.png,Maps/spring_town.xnb,texture,512,1152,A_co_chu_ve_lai,18 vung chu (game co ban rieng 10 ngon ngu)
+Maps/spring_town.zh-CN.png,Maps/spring_town.zh-CN.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/springobjects.es-ES.png,Maps/springobjects.es-ES.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/springobjects.fr-FR.png,Maps/springobjects.fr-FR.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/springobjects.ja-JP.png,Maps/springobjects.ja-JP.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/springobjects.pt-BR.png,Maps/springobjects.pt-BR.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/springobjects.ru-RU.png,Maps/springobjects.ru-RU.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/springobjects.tr-TR.png,Maps/springobjects.tr-TR.xnb,texture,384,624,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/springobjects.png,Maps/springobjects.xnb,texture,384,624,A_co_chu_ve_lai,9 vung chu (game co ban rieng 6 ngon ngu)
+Maps/stadium_tiles.png,Maps/stadium_tiles.xnb,texture,64,304,C_co_chu_can_xem,Haiku thay chu: TUNNELERS
+Maps/submarine_tilesheet.png,Maps/submarine_tilesheet.xnb,texture,384,352,D_khong_chu,
+Maps/summer_Shadows.png,Maps/summer_Shadows.xnb,texture,304,400,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/summer_Waterfalls.png,Maps/summer_Waterfalls.xnb,texture,576,400,D_khong_chu,
+Maps/summer_beach.es-ES.png,Maps/summer_beach.es-ES.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/summer_beach.fr-FR.png,Maps/summer_beach.fr-FR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/summer_beach.hu-HU.png,Maps/summer_beach.hu-HU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/summer_beach.it-IT.png,Maps/summer_beach.it-IT.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/summer_beach.ko-KR.png,Maps/summer_beach.ko-KR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/summer_beach.pt-BR.png,Maps/summer_beach.pt-BR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/summer_beach.ru-RU.png,Maps/summer_beach.ru-RU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/summer_beach.tr-TR.png,Maps/summer_beach.tr-TR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/summer_beach.png,Maps/summer_beach.xnb,texture,272,496,A_co_chu_ve_lai,1 vung chu (game co ban rieng 9 ngon ngu)
+Maps/summer_beach.zh-CN.png,Maps/summer_beach.zh-CN.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/summer_island_tilesheet_1.png,Maps/summer_island_tilesheet_1.xnb,texture,512,640,D_khong_chu,
+Maps/summer_monsterGraveTiles.png,Maps/summer_monsterGraveTiles.xnb,texture,48,80,D_khong_chu,
+Maps/summer_outdoorTileSheet_extra.png,Maps/summer_outdoorTileSheet_extra.xnb,texture,128,128,D_khong_chu,
+Maps/summer_outdoorsTileSheet.es-ES.png,Maps/summer_outdoorsTileSheet.es-ES.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/summer_outdoorsTileSheet.fr-FR.png,Maps/summer_outdoorsTileSheet.fr-FR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/summer_outdoorsTileSheet.hu-HU.png,Maps/summer_outdoorsTileSheet.hu-HU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/summer_outdoorsTileSheet.it-IT.png,Maps/summer_outdoorsTileSheet.it-IT.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/summer_outdoorsTileSheet.ja-JP.png,Maps/summer_outdoorsTileSheet.ja-JP.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/summer_outdoorsTileSheet.ko-KR.png,Maps/summer_outdoorsTileSheet.ko-KR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/summer_outdoorsTileSheet.pt-BR.png,Maps/summer_outdoorsTileSheet.pt-BR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/summer_outdoorsTileSheet.ru-RU.png,Maps/summer_outdoorsTileSheet.ru-RU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/summer_outdoorsTileSheet.tr-TR.png,Maps/summer_outdoorsTileSheet.tr-TR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/summer_outdoorsTileSheet.png,Maps/summer_outdoorsTileSheet.xnb,texture,400,1264,A_co_chu_ve_lai,2 vung chu (game co ban rieng 10 ngon ngu)
+Maps/summer_outdoorsTileSheet.zh-CN.png,Maps/summer_outdoorsTileSheet.zh-CN.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/summer_outdoorsTileSheet2.png,Maps/summer_outdoorsTileSheet2.xnb,texture,256,1120,D_khong_chu,
+Maps/summer_town.es-ES.png,Maps/summer_town.es-ES.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/summer_town.fr-FR.png,Maps/summer_town.fr-FR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/summer_town.hu-HU.png,Maps/summer_town.hu-HU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/summer_town.it-IT.png,Maps/summer_town.it-IT.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/summer_town.ja-JP.png,Maps/summer_town.ja-JP.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/summer_town.ko-KR.png,Maps/summer_town.ko-KR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/summer_town.pt-BR.png,Maps/summer_town.pt-BR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/summer_town.ru-RU.png,Maps/summer_town.ru-RU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/summer_town.tr-TR.png,Maps/summer_town.tr-TR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/summer_town.png,Maps/summer_town.xnb,texture,512,1152,A_co_chu_ve_lai,21 vung chu (game co ban rieng 10 ngon ngu)
+Maps/summer_town.zh-CN.png,Maps/summer_town.zh-CN.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/townInterior.de-DE.png,Maps/townInterior.de-DE.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Maps/townInterior.es-ES.png,Maps/townInterior.es-ES.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/townInterior.fr-FR.png,Maps/townInterior.fr-FR.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/townInterior.hu-HU.png,Maps/townInterior.hu-HU.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/townInterior.it-IT.png,Maps/townInterior.it-IT.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/townInterior.ja-JP.png,Maps/townInterior.ja-JP.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/townInterior.ko-KR.png,Maps/townInterior.ko-KR.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/townInterior.pt-BR.png,Maps/townInterior.pt-BR.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/townInterior.ru-RU.png,Maps/townInterior.ru-RU.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/townInterior.tr-TR.png,Maps/townInterior.tr-TR.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/townInterior.png,Maps/townInterior.xnb,texture,512,1088,A_co_chu_ve_lai,51 vung chu (game co ban rieng 11 ngon ngu)
+Maps/townInterior.zh-CN.png,Maps/townInterior.zh-CN.xnb,texture,512,1088,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/townInterior_2.png,Maps/townInterior_2.xnb,texture,512,656,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/wallpapers_2.png,Maps/wallpapers_2.xnb,texture,256,96,D_khong_chu,
+Maps/walls_and_floors.png,Maps/walls_and_floors.xnb,texture,256,688,D_khong_chu,
+Maps/winter_Shadows.png,Maps/winter_Shadows.xnb,texture,304,400,C_nghi_co_chu,Haiku nghi co chu: 
+Maps/winter_Waterfalls.png,Maps/winter_Waterfalls.xnb,texture,576,400,D_khong_chu,
+Maps/winter_beach.es-ES.png,Maps/winter_beach.es-ES.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/winter_beach.fr-FR.png,Maps/winter_beach.fr-FR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/winter_beach.hu-HU.png,Maps/winter_beach.hu-HU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/winter_beach.it-IT.png,Maps/winter_beach.it-IT.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/winter_beach.ja-JP.png,Maps/winter_beach.ja-JP.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/winter_beach.ko-KR.png,Maps/winter_beach.ko-KR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/winter_beach.pt-BR.png,Maps/winter_beach.pt-BR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/winter_beach.ru-RU.png,Maps/winter_beach.ru-RU.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/winter_beach.tr-TR.png,Maps/winter_beach.tr-TR.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/winter_beach.png,Maps/winter_beach.xnb,texture,272,496,A_co_chu_ve_lai,1 vung chu (game co ban rieng 10 ngon ngu)
+Maps/winter_beach.zh-CN.png,Maps/winter_beach.zh-CN.xnb,texture,272,496,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/winter_island_tilesheet_1.png,Maps/winter_island_tilesheet_1.xnb,texture,512,640,D_khong_chu,
+Maps/winter_monsterGraveTiles.png,Maps/winter_monsterGraveTiles.xnb,texture,48,80,D_khong_chu,
+Maps/winter_outdoorTileSheet_extra.png,Maps/winter_outdoorTileSheet_extra.xnb,texture,128,128,D_khong_chu,
+Maps/winter_outdoorsTileSheet.es-ES.png,Maps/winter_outdoorsTileSheet.es-ES.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/winter_outdoorsTileSheet.fr-FR.png,Maps/winter_outdoorsTileSheet.fr-FR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/winter_outdoorsTileSheet.hu-HU.png,Maps/winter_outdoorsTileSheet.hu-HU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/winter_outdoorsTileSheet.it-IT.png,Maps/winter_outdoorsTileSheet.it-IT.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/winter_outdoorsTileSheet.ja-JP.png,Maps/winter_outdoorsTileSheet.ja-JP.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/winter_outdoorsTileSheet.ko-KR.png,Maps/winter_outdoorsTileSheet.ko-KR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/winter_outdoorsTileSheet.pt-BR.png,Maps/winter_outdoorsTileSheet.pt-BR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/winter_outdoorsTileSheet.ru-RU.png,Maps/winter_outdoorsTileSheet.ru-RU.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/winter_outdoorsTileSheet.tr-TR.png,Maps/winter_outdoorsTileSheet.tr-TR.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/winter_outdoorsTileSheet.png,Maps/winter_outdoorsTileSheet.xnb,texture,400,1264,A_co_chu_ve_lai,2 vung chu (game co ban rieng 10 ngon ngu)
+Maps/winter_outdoorsTileSheet.zh-CN.png,Maps/winter_outdoorsTileSheet.zh-CN.xnb,texture,400,1264,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/winter_outdoorsTileSheet2.png,Maps/winter_outdoorsTileSheet2.xnb,texture,256,1120,D_khong_chu,
+Maps/winter_town.es-ES.png,Maps/winter_town.es-ES.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Maps/winter_town.fr-FR.png,Maps/winter_town.fr-FR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Maps/winter_town.hu-HU.png,Maps/winter_town.hu-HU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Maps/winter_town.it-IT.png,Maps/winter_town.it-IT.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Maps/winter_town.ja-JP.png,Maps/winter_town.ja-JP.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Maps/winter_town.ko-KR.png,Maps/winter_town.ko-KR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Maps/winter_town.pt-BR.png,Maps/winter_town.pt-BR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Maps/winter_town.ru-RU.png,Maps/winter_town.ru-RU.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Maps/winter_town.tr-TR.png,Maps/winter_town.tr-TR.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Maps/winter_town.png,Maps/winter_town.xnb,texture,512,1152,A_co_chu_ve_lai,20 vung chu (game co ban rieng 10 ngon ngu)
+Maps/winter_town.zh-CN.png,Maps/winter_town.zh-CN.xnb,texture,512,1152,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Maps/witchSwampTiles.png,Maps/witchSwampTiles.xnb,texture,128,256,D_khong_chu,
+Minigames/Amuzio.png,Minigames/Amuzio.xnb,texture,240,95,C_co_chu_can_xem,Haiku thay chu: AMUZIO
+Minigames/Clouds.png,Minigames/Clouds.xnb,texture,512,1002,D_khong_chu,
+Minigames/Darts.png,Minigames/Darts.xnb,texture,320,512,C_nghi_co_chu,Haiku nghi co chu: 2X | 3X
+Minigames/Intro.de-DE.png,Minigames/Intro.de-DE.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Minigames/Intro.es-ES.png,Minigames/Intro.es-ES.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Minigames/Intro.fr-FR.png,Minigames/Intro.fr-FR.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Minigames/Intro.hu-HU.png,Minigames/Intro.hu-HU.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Minigames/Intro.ja-JP.png,Minigames/Intro.ja-JP.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Minigames/Intro.ko-KR.png,Minigames/Intro.ko-KR.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Minigames/Intro.pt-BR.png,Minigames/Intro.pt-BR.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Minigames/Intro.ru-RU.png,Minigames/Intro.ru-RU.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Minigames/Intro.png,Minigames/Intro.xnb,texture,240,357,A_co_chu_ve_lai,1 vung chu (game co ban rieng 9 ngon ngu)
+Minigames/Intro.zh-CN.png,Minigames/Intro.zh-CN.xnb,texture,240,357,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Minigames/MaruComet.png,Minigames/MaruComet.xnb,texture,512,383,D_khong_chu,
+Minigames/MineCart.png,Minigames/MineCart.xnb,texture,512,900,C_co_chu_can_xem,Haiku thay chu: JUNIMO KART
+Minigames/TitleButtons.de-DE.png,Minigames/TitleButtons.de-DE.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Minigames/TitleButtons.es-ES.png,Minigames/TitleButtons.es-ES.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Minigames/TitleButtons.fr-FR.png,Minigames/TitleButtons.fr-FR.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Minigames/TitleButtons.hu-HU.png,Minigames/TitleButtons.hu-HU.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Minigames/TitleButtons.it-IT.png,Minigames/TitleButtons.it-IT.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Minigames/TitleButtons.ja-JP.png,Minigames/TitleButtons.ja-JP.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Minigames/TitleButtons.ko-KR.png,Minigames/TitleButtons.ko-KR.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Minigames/TitleButtons.pt-BR.png,Minigames/TitleButtons.pt-BR.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Minigames/TitleButtons.ru-RU.png,Minigames/TitleButtons.ru-RU.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Minigames/TitleButtons.tr-TR.png,Minigames/TitleButtons.tr-TR.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Minigames/TitleButtons.png,Minigames/TitleButtons.xnb,texture,400,655,A_co_chu_ve_lai,13 vung chu (game co ban rieng 11 ngon ngu)
+Minigames/TitleButtons.zh-CN.png,Minigames/TitleButtons.zh-CN.xnb,texture,400,655,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Minigames/Xb1ProfileButton.de-DE.png,Minigames/Xb1ProfileButton.de-DE.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban de-DE cua game
+Minigames/Xb1ProfileButton.es-ES.png,Minigames/Xb1ProfileButton.es-ES.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Minigames/Xb1ProfileButton.fr-FR.png,Minigames/Xb1ProfileButton.fr-FR.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Minigames/Xb1ProfileButton.hu-HU.png,Minigames/Xb1ProfileButton.hu-HU.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Minigames/Xb1ProfileButton.it-IT.png,Minigames/Xb1ProfileButton.it-IT.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban it-IT cua game
+Minigames/Xb1ProfileButton.ja-JP.png,Minigames/Xb1ProfileButton.ja-JP.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Minigames/Xb1ProfileButton.ko-KR.png,Minigames/Xb1ProfileButton.ko-KR.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Minigames/Xb1ProfileButton.pt-BR.png,Minigames/Xb1ProfileButton.pt-BR.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Minigames/Xb1ProfileButton.ru-RU.png,Minigames/Xb1ProfileButton.ru-RU.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Minigames/Xb1ProfileButton.tr-TR.png,Minigames/Xb1ProfileButton.tr-TR.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban tr-TR cua game
+Minigames/Xb1ProfileButton.png,Minigames/Xb1ProfileButton.xnb,texture,100,316,A_co_chu_ve_lai,1 vung chu (game co ban rieng 11 ngon ngu)
+Minigames/Xb1ProfileButton.zh-CN.png,Minigames/Xb1ProfileButton.zh-CN.xnb,texture,100,316,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Minigames/fall_boatJourneyMap.png,Minigames/fall_boatJourneyMap.xnb,texture,790,849,D_khong_chu,
+Minigames/jojacorps.es-ES.png,Minigames/jojacorps.es-ES.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban es-ES cua game
+Minigames/jojacorps.fr-FR.png,Minigames/jojacorps.fr-FR.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban fr-FR cua game
+Minigames/jojacorps.hu-HU.png,Minigames/jojacorps.hu-HU.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban hu-HU cua game
+Minigames/jojacorps.ja-JP.png,Minigames/jojacorps.ja-JP.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+Minigames/jojacorps.ko-KR.png,Minigames/jojacorps.ko-KR.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+Minigames/jojacorps.pt-BR.png,Minigames/jojacorps.pt-BR.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban pt-BR cua game
+Minigames/jojacorps.ru-RU.png,Minigames/jojacorps.ru-RU.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+Minigames/jojacorps.png,Minigames/jojacorps.xnb,texture,1200,800,A_co_chu_ve_lai,17 vung chu (game co ban rieng 8 ngon ngu)
+Minigames/jojacorps.zh-CN.png,Minigames/jojacorps.zh-CN.xnb,texture,1200,800,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+Minigames/spring_boatJourneyMap.png,Minigames/spring_boatJourneyMap.xnb,texture,790,849,D_khong_chu,
+Minigames/summer_boatJourneyMap.png,Minigames/summer_boatJourneyMap.xnb,texture,790,849,D_khong_chu,
+Minigames/treestrip.png,Minigames/treestrip.xnb,texture,256,64,D_khong_chu,
+Minigames/winter_boatJourneyMap.png,Minigames/winter_boatJourneyMap.xnb,texture,790,849,D_khong_chu,
+Portraits/Abigail.png,Portraits/Abigail.xnb,texture,128,320,D_khong_chu,
+Portraits/Abigail_Beach.png,Portraits/Abigail_Beach.xnb,texture,128,320,D_khong_chu,
+Portraits/Abigail_Winter.png,Portraits/Abigail_Winter.xnb,texture,128,320,D_khong_chu,
+Portraits/Alex.png,Portraits/Alex.xnb,texture,128,384,D_khong_chu,
+Portraits/Alex_Beach.png,Portraits/Alex_Beach.xnb,texture,128,320,D_khong_chu,
+Portraits/Alex_Winter.png,Portraits/Alex_Winter.xnb,texture,128,384,D_khong_chu,
+Portraits/AnsweringMachine.png,Portraits/AnsweringMachine.xnb,texture,64,64,D_khong_chu,
+Portraits/Bear.png,Portraits/Bear.xnb,texture,128,128,D_khong_chu,
+Portraits/Birdie.png,Portraits/Birdie.xnb,texture,128,128,D_khong_chu,
+Portraits/Bouncer.png,Portraits/Bouncer.xnb,texture,64,64,D_khong_chu,
+Portraits/Caroline.png,Portraits/Caroline.xnb,texture,128,128,D_khong_chu,
+Portraits/Caroline_Beach.png,Portraits/Caroline_Beach.xnb,texture,128,128,D_khong_chu,
+Portraits/Caroline_Winter.png,Portraits/Caroline_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Clint.png,Portraits/Clint.xnb,texture,128,256,D_khong_chu,
+Portraits/Clint_Beach.png,Portraits/Clint_Beach.xnb,texture,128,128,D_khong_chu,
+Portraits/Clint_Winter.png,Portraits/Clint_Winter.xnb,texture,128,256,D_khong_chu,
+Portraits/Demetrius.png,Portraits/Demetrius.xnb,texture,128,256,D_khong_chu,
+Portraits/Demetrius_Winter.png,Portraits/Demetrius_Winter.xnb,texture,128,256,D_khong_chu,
+Portraits/Dwarf.png,Portraits/Dwarf.xnb,texture,64,64,D_khong_chu,
+Portraits/Elliott.png,Portraits/Elliott.xnb,texture,128,320,D_khong_chu,
+Portraits/Elliott_Beach.png,Portraits/Elliott_Beach.xnb,texture,128,320,D_khong_chu,
+Portraits/Elliott_Winter.png,Portraits/Elliott_Winter.xnb,texture,128,320,D_khong_chu,
+Portraits/Emily.png,Portraits/Emily.xnb,texture,128,256,D_khong_chu,
+Portraits/Emily_Beach.png,Portraits/Emily_Beach.xnb,texture,128,256,D_khong_chu,
+Portraits/Emily_Winter.png,Portraits/Emily_Winter.xnb,texture,128,256,D_khong_chu,
+Portraits/Evelyn.png,Portraits/Evelyn.xnb,texture,128,128,D_khong_chu,
+Portraits/Evelyn_Winter.png,Portraits/Evelyn_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Fizz.png,Portraits/Fizz.xnb,texture,128,128,D_khong_chu,
+Portraits/George.png,Portraits/George.xnb,texture,128,128,D_khong_chu,
+Portraits/George_Winter.png,Portraits/George_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Gil.png,Portraits/Gil.xnb,texture,128,64,D_khong_chu,
+Portraits/Governor.png,Portraits/Governor.xnb,texture,128,128,D_khong_chu,
+Portraits/Grandpa.png,Portraits/Grandpa.xnb,texture,128,64,D_khong_chu,
+Portraits/Gunther.png,Portraits/Gunther.xnb,texture,64,64,D_khong_chu,
+Portraits/Gus.png,Portraits/Gus.xnb,texture,128,128,D_khong_chu,
+Portraits/Gus_Winter.png,Portraits/Gus_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Haley.png,Portraits/Haley.xnb,texture,128,448,D_khong_chu,
+Portraits/Haley_Beach.png,Portraits/Haley_Beach.xnb,texture,128,448,D_khong_chu,
+Portraits/Haley_Winter.png,Portraits/Haley_Winter.xnb,texture,128,448,D_khong_chu,
+Portraits/Harvey.png,Portraits/Harvey.xnb,texture,128,384,D_khong_chu,
+Portraits/Harvey_Beach.png,Portraits/Harvey_Beach.xnb,texture,128,320,D_khong_chu,
+Portraits/Harvey_Winter.png,Portraits/Harvey_Winter.xnb,texture,128,384,D_khong_chu,
+Portraits/Henchman.png,Portraits/Henchman.xnb,texture,128,128,D_khong_chu,
+Portraits/Jas.png,Portraits/Jas.xnb,texture,128,192,D_khong_chu,
+Portraits/Jas_Winter.png,Portraits/Jas_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Jodi.png,Portraits/Jodi.xnb,texture,128,192,D_khong_chu,
+Portraits/Jodi_Beach.png,Portraits/Jodi_Beach.xnb,texture,128,128,D_khong_chu,
+Portraits/Jodi_Winter.png,Portraits/Jodi_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Kent.png,Portraits/Kent.xnb,texture,128,192,D_khong_chu,
+Portraits/Kent_Winter.png,Portraits/Kent_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Krobus.png,Portraits/Krobus.xnb,texture,128,320,D_khong_chu,
+Portraits/Krobus_Trenchcoat.png,Portraits/Krobus_Trenchcoat.xnb,texture,64,64,D_khong_chu,
+Portraits/Leah.png,Portraits/Leah.xnb,texture,128,320,D_khong_chu,
+Portraits/Leah_Beach.png,Portraits/Leah_Beach.xnb,texture,128,256,D_khong_chu,
+Portraits/Leah_Winter.png,Portraits/Leah_Winter.xnb,texture,128,320,D_khong_chu,
+Portraits/Lewis.png,Portraits/Lewis.xnb,texture,128,192,D_khong_chu,
+Portraits/Lewis_Winter.png,Portraits/Lewis_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Linus.png,Portraits/Linus.xnb,texture,128,192,D_khong_chu,
+Portraits/Linus_Winter.png,Portraits/Linus_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Marlon.png,Portraits/Marlon.xnb,texture,64,64,D_khong_chu,
+Portraits/Marnie.png,Portraits/Marnie.xnb,texture,128,192,D_khong_chu,
+Portraits/Marnie_Beach.png,Portraits/Marnie_Beach.xnb,texture,128,192,D_khong_chu,
+Portraits/Marnie_Winter.png,Portraits/Marnie_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Maru.png,Portraits/Maru.xnb,texture,128,320,D_khong_chu,
+Portraits/Maru_Beach.png,Portraits/Maru_Beach.xnb,texture,128,320,D_khong_chu,
+Portraits/Maru_Hospital.png,Portraits/Maru_Hospital.xnb,texture,128,192,D_khong_chu,
+Portraits/Maru_Winter.png,Portraits/Maru_Winter.xnb,texture,128,320,D_khong_chu,
+Portraits/Morris.png,Portraits/Morris.xnb,texture,128,128,D_khong_chu,
+Portraits/MrQi.png,Portraits/MrQi.xnb,texture,128,64,D_khong_chu,
+Portraits/Pam.png,Portraits/Pam.xnb,texture,128,192,D_khong_chu,
+Portraits/Pam_Beach.png,Portraits/Pam_Beach.xnb,texture,128,192,D_khong_chu,
+Portraits/Pam_Winter.png,Portraits/Pam_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/ParrotBoy.png,Portraits/ParrotBoy.xnb,texture,128,128,D_khong_chu,
+Portraits/ParrotBoy_Winter.png,Portraits/ParrotBoy_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Penny.png,Portraits/Penny.xnb,texture,128,448,D_khong_chu,
+Portraits/Penny_Beach.png,Portraits/Penny_Beach.xnb,texture,128,448,D_khong_chu,
+Portraits/Penny_Winter.png,Portraits/Penny_Winter.xnb,texture,128,448,D_khong_chu,
+Portraits/Pierre.png,Portraits/Pierre.xnb,texture,128,192,D_khong_chu,
+Portraits/Pierre_Beach.png,Portraits/Pierre_Beach.xnb,texture,128,128,D_khong_chu,
+Portraits/Pierre_Winter.png,Portraits/Pierre_Winter.xnb,texture,128,192,D_khong_chu,
+Portraits/Robin.png,Portraits/Robin.xnb,texture,128,256,D_khong_chu,
+Portraits/Robin_Beach.png,Portraits/Robin_Beach.xnb,texture,128,256,D_khong_chu,
+Portraits/Robin_Winter.png,Portraits/Robin_Winter.xnb,texture,128,256,D_khong_chu,
+Portraits/SafariGuy.png,Portraits/SafariGuy.xnb,texture,128,128,D_khong_chu,
+Portraits/Sam.png,Portraits/Sam.xnb,texture,128,384,D_khong_chu,
+Portraits/Sam_Beach.png,Portraits/Sam_Beach.xnb,texture,128,384,D_khong_chu,
+Portraits/Sam_JojaMart.png,Portraits/Sam_JojaMart.xnb,texture,128,384,D_khong_chu,
+Portraits/Sam_Winter.png,Portraits/Sam_Winter.xnb,texture,128,384,D_khong_chu,
+Portraits/Sandy.png,Portraits/Sandy.xnb,texture,128,128,D_khong_chu,
+Portraits/Sebastian.png,Portraits/Sebastian.xnb,texture,128,320,D_khong_chu,
+Portraits/Sebastian_Beach.png,Portraits/Sebastian_Beach.xnb,texture,128,256,D_khong_chu,
+Portraits/Sebastian_Winter.png,Portraits/Sebastian_Winter.xnb,texture,128,320,D_khong_chu,
+Portraits/Shane.png,Portraits/Shane.xnb,texture,128,384,D_khong_chu,
+Portraits/Shane_Beach.png,Portraits/Shane_Beach.xnb,texture,128,384,D_khong_chu,
+Portraits/Shane_JojaMart.png,Portraits/Shane_JojaMart.xnb,texture,128,384,D_khong_chu,
+Portraits/Shane_Winter.png,Portraits/Shane_Winter.xnb,texture,128,384,D_khong_chu,
+Portraits/Vincent.png,Portraits/Vincent.xnb,texture,128,128,D_khong_chu,
+Portraits/Vincent_Winter.png,Portraits/Vincent_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Willy.png,Portraits/Willy.xnb,texture,128,128,D_khong_chu,
+Portraits/Willy_Winter.png,Portraits/Willy_Winter.xnb,texture,128,128,D_khong_chu,
+Portraits/Wizard.png,Portraits/Wizard.xnb,texture,128,64,D_khong_chu,
+TerrainFeatures/Flooring.png,TerrainFeatures/Flooring.xnb,texture,256,256,D_khong_chu,
+TerrainFeatures/Flooring_winter.png,TerrainFeatures/Flooring_winter.xnb,texture,256,256,D_khong_chu,
+TerrainFeatures/Stalagmite.png,TerrainFeatures/Stalagmite.xnb,texture,128,256,D_khong_chu,
+TerrainFeatures/Stalagmite_Frost.png,TerrainFeatures/Stalagmite_Frost.xnb,texture,128,256,D_khong_chu,
+TerrainFeatures/Stalagmite_Lava.png,TerrainFeatures/Stalagmite_Lava.xnb,texture,128,256,D_khong_chu,
+TerrainFeatures/grass.png,TerrainFeatures/grass.xnb,texture,66,240,D_khong_chu,
+TerrainFeatures/hoeDirt.png,TerrainFeatures/hoeDirt.xnb,texture,192,64,D_khong_chu,
+TerrainFeatures/hoeDirtDark.png,TerrainFeatures/hoeDirtDark.xnb,texture,192,64,D_khong_chu,
+TerrainFeatures/hoeDirtSnow.png,TerrainFeatures/hoeDirtSnow.xnb,texture,192,64,D_khong_chu,
+TerrainFeatures/mushroom_tree.png,TerrainFeatures/mushroom_tree.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/mystic_tree.png,TerrainFeatures/mystic_tree.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree1_fall.png,TerrainFeatures/tree1_fall.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree1_greenRain.png,TerrainFeatures/tree1_greenRain.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree1_greenRain_fall.png,TerrainFeatures/tree1_greenRain_fall.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree1_greenRain_winter.png,TerrainFeatures/tree1_greenRain_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree1_spring.png,TerrainFeatures/tree1_spring.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree1_summer.png,TerrainFeatures/tree1_summer.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree1_winter.png,TerrainFeatures/tree1_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree2_fall.png,TerrainFeatures/tree2_fall.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree2_greenRain.png,TerrainFeatures/tree2_greenRain.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree2_greenRain_fall.png,TerrainFeatures/tree2_greenRain_fall.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree2_greenRain_winter.png,TerrainFeatures/tree2_greenRain_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree2_spring.png,TerrainFeatures/tree2_spring.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree2_summer.png,TerrainFeatures/tree2_summer.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree2_winter.png,TerrainFeatures/tree2_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree3_fall.png,TerrainFeatures/tree3_fall.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree3_greenRain.png,TerrainFeatures/tree3_greenRain.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree3_greenRain_fall.png,TerrainFeatures/tree3_greenRain_fall.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree3_greenRain_winter.png,TerrainFeatures/tree3_greenRain_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree3_spring.png,TerrainFeatures/tree3_spring.xnb,texture,144,160,D_khong_chu,
+TerrainFeatures/tree3_winter.png,TerrainFeatures/tree3_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree8_fall.png,TerrainFeatures/tree8_fall.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree8_spring.png,TerrainFeatures/tree8_spring.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree8_summer.png,TerrainFeatures/tree8_summer.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree8_winter.png,TerrainFeatures/tree8_winter.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree_palm.png,TerrainFeatures/tree_palm.xnb,texture,48,160,D_khong_chu,
+TerrainFeatures/tree_palm2.png,TerrainFeatures/tree_palm2.xnb,texture,96,160,D_khong_chu,
+TerrainFeatures/upperCavePlants.png,TerrainFeatures/upperCavePlants.xnb,texture,144,24,D_khong_chu,
+TileSheets/BuffsIcons.png,TileSheets/BuffsIcons.xnb,texture,192,64,D_khong_chu,
+TileSheets/ChairTiles.png,TileSheets/ChairTiles.xnb,texture,240,256,D_khong_chu,
+TileSheets/Craftables.png,TileSheets/Craftables.xnb,texture,128,1472,D_khong_chu,
+TileSheets/Fireball.png,TileSheets/Fireball.xnb,texture,128,128,D_khong_chu,
+TileSheets/Floors.png,TileSheets/Floors.xnb,texture,64,336,D_khong_chu,
+TileSheets/FreeCactuses.png,TileSheets/FreeCactuses.xnb,texture,128,128,D_khong_chu,
+TileSheets/Mannequins.png,TileSheets/Mannequins.xnb,texture,128,128,D_khong_chu,
+TileSheets/Objects_2.png,TileSheets/Objects_2.xnb,texture,128,320,D_khong_chu,
+TileSheets/Projectiles.png,TileSheets/Projectiles.xnb,texture,128,64,D_khong_chu,
+TileSheets/SecretNotesImages.png,TileSheets/SecretNotesImages.xnb,texture,256,256,C_nghi_co_chu,Haiku nghi co chu: 
+TileSheets/animations.png,TileSheets/animations.xnb,texture,640,3328,D_khong_chu,
+TileSheets/bobbers.png,TileSheets/bobbers.xnb,texture,128,160,D_khong_chu,
+TileSheets/bushes.png,TileSheets/bushes.xnb,texture,128,352,D_khong_chu,
+TileSheets/companions.png,TileSheets/companions.xnb,texture,256,256,D_khong_chu,
+TileSheets/critters.png,TileSheets/critters.xnb,texture,320,640,D_khong_chu,
+TileSheets/crops.png,TileSheets/crops.xnb,texture,256,1024,D_khong_chu,
+TileSheets/debris.png,TileSheets/debris.xnb,texture,32,320,D_khong_chu,
+TileSheets/emotes.png,TileSheets/emotes.xnb,texture,64,256,D_khong_chu,
+TileSheets/fruitTrees.png,TileSheets/fruitTrees.xnb,texture,432,720,D_khong_chu,
+TileSheets/furniture.ja-JP.png,TileSheets/furniture.ja-JP.xnb,texture,512,1488,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ja-JP cua game
+TileSheets/furniture.ko-KR.png,TileSheets/furniture.ko-KR.xnb,texture,512,1488,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ko-KR cua game
+TileSheets/furniture.ru-RU.png,TileSheets/furniture.ru-RU.xnb,texture,512,1488,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban ru-RU cua game
+TileSheets/furniture.png,TileSheets/furniture.xnb,texture,512,1488,A_co_chu_ve_lai,2 vung chu (game co ban rieng 4 ngon ngu)
+TileSheets/furniture.zh-CN.png,TileSheets/furniture.zh-CN.xnb,texture,512,1488,"X_ban_ngon_ngu_khac (tham khao, khong ve)",ban zh-CN cua game
+TileSheets/furnitureFront.png,TileSheets/furnitureFront.xnb,texture,512,1488,D_khong_chu,
+TileSheets/furniture_2.png,TileSheets/furniture_2.xnb,texture,256,512,D_khong_chu,
+TileSheets/furniture_2Front.png,TileSheets/furniture_2Front.xnb,texture,256,512,D_khong_chu,
+TileSheets/furniture_3.png,TileSheets/furniture_3.xnb,texture,208,432,C_co_chu_can_xem,Haiku thay chu: Pierres
+TileSheets/furniture_3Front.png,TileSheets/furniture_3Front.xnb,texture,208,432,D_khong_chu,
+TileSheets/joja_furniture.png,TileSheets/joja_furniture.xnb,texture,208,336,C_co_chu_can_xem,Haiku thay chu: JOJA | Joja
+TileSheets/joja_furnitureFront.png,TileSheets/joja_furnitureFront.xnb,texture,208,320,C_co_chu_can_xem,Haiku thay chu: JOJA
+TileSheets/junimo_furniture.png,TileSheets/junimo_furniture.xnb,texture,208,432,D_khong_chu,
+TileSheets/junimo_furnitureFront.png,TileSheets/junimo_furnitureFront.xnb,texture,208,432,D_khong_chu,
+TileSheets/mannequin_furniture.png,TileSheets/mannequin_furniture.xnb,texture,48,32,D_khong_chu,
+TileSheets/rain.png,TileSheets/rain.xnb,texture,64,32,D_khong_chu,
+TileSheets/retro_furniture.png,TileSheets/retro_furniture.xnb,texture,208,265,D_khong_chu,
+TileSheets/retro_furnitureFront.png,TileSheets/retro_furnitureFront.xnb,texture,208,432,D_khong_chu,
+TileSheets/tools.png,TileSheets/tools.xnb,texture,336,384,D_khong_chu,
+TileSheets/weapons.png,TileSheets/weapons.xnb,texture,128,144,D_khong_chu,
+TileSheets/wizard_furniture.png,TileSheets/wizard_furniture.xnb,texture,208,432,D_khong_chu,
+TileSheets/wizard_furnitureFront.png,TileSheets/wizard_furnitureFront.xnb,texture,208,320,D_khong_chu,
+VolcanoLayouts/Layouts.png,VolcanoLayouts/Layouts.xnb,texture,640,640,D_khong_chu,

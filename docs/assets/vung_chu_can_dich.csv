@@ -1,0 +1,317 @@
+﻿id,png,x,y,w,h,crop,text_en,goi_y_vi,vi_chot,trang_thai
+LooseSprites__Billboard#001,LooseSprites/Billboard.png,76,24,184,40,vung_chu/crops/LooseSprites__Billboard__001.png,Help Wanted,,,cho_chot_dich
+LooseSprites__Billboard#002,LooseSprites/Billboard.png,268,108,64,88,vung_chu/crops/LooseSprites__Billboard__002.png,HIGH | QUALITY | SEEDS! | ONLY | AT PIERRES,HIGH => cao [Strings/1_6_Strings:ParrotEgg_Chance_2],,cho_chot_dich
+LooseSprites__Billboard#003,LooseSprites/Billboard.png,140,148,92,36,vung_chu/crops/LooseSprites__Billboard__003.png,,,,cho_chot_dich
+LooseSprites__Billboard#004,LooseSprites/Billboard.png,136,224,128,28,vung_chu/crops/LooseSprites__Billboard__004.png,Th | F | Sa | Su,,,cho_chot_dich
+LooseSprites__Billboard#005,LooseSprites/Billboard.png,40,228,28,24,vung_chu/crops/LooseSprites__Billboard__005.png,M,,,cho_chot_dich
+LooseSprites__Billboard#006,LooseSprites/Billboard.png,72,228,60,24,vung_chu/crops/LooseSprites__Billboard__006.png,T | W,,,cho_chot_dich
+LooseSprites__Billboard#007,LooseSprites/Billboard.png,16,440,24,28,vung_chu/crops/LooseSprites__Billboard__007.png,,,,cho_chot_dich
+LooseSprites__ControllerMaps#001,LooseSprites/ControllerMaps.png,592,0,192,148,vung_chu/crops/LooseSprites__ControllerMaps__001.png,USE TOOL: | MENU:,USE TOOL: => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279],,cho_chot_dich
+LooseSprites__ControllerMaps#002,LooseSprites/ControllerMaps.png,12,4,488,280,vung_chu/crops/LooseSprites__ControllerMaps__002.png,Swap Tool | Shift Toolbar | Journal | Menu | Swap Tool | Crafting | Cancel/Menu | Use Tool | Check | Move | Move Cursor In Menu | Emote Menu | Move Cursor | Scroll Up/Down In Menu | Move,Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Journal => Nhật Ký [Strings/StringsFromCSFiles:QuestLog.cs.11373] ; Crafting => Chế Tác [Strings/StringsFromCSFiles:TutorialMenu.cs.11811] ; Use Tool => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279] ; Emote Menu => Danh mục biểu cảm [Strings/UI:Input_EmoteButton],,cho_chot_dich
+LooseSprites__ControllerMaps#003,LooseSprites/ControllerMaps.png,508,4,84,132,vung_chu/crops/LooseSprites__ControllerMaps__003.png,MOVE: | CHECK:,,,cho_chot_dich
+LooseSprites__ControllerMaps#004,LooseSprites/ControllerMaps.png,728,100,32,28,vung_chu/crops/LooseSprites__ControllerMaps__004.png,,,,cho_chot_dich
+LooseSprites__ControllerMaps#005,LooseSprites/ControllerMaps.png,676,152,165,108,vung_chu/crops/LooseSprites__ControllerMaps__005.png,L | R | RT,,,cho_chot_dich
+LooseSprites__ControllerMaps#006,LooseSprites/ControllerMaps.png,592,284,192,152,vung_chu/crops/LooseSprites__ControllerMaps__006.png,USE TOOL: | MENU:,USE TOOL: => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279],,cho_chot_dich
+LooseSprites__ControllerMaps#007,LooseSprites/ControllerMaps.png,16,292,488,280,vung_chu/crops/LooseSprites__ControllerMaps__007.png,Swap Tool | Journal | Menu | Swap Tool | Shift Toolbar | Shift Toolbar | Move | Crafting | Cancel/Menu | Use Tool | Check | Move | Move Cursor In Menu | Emote Menu | Move Cursor | Scroll Up/Down In Menu,Journal => Nhật Ký [Strings/StringsFromCSFiles:QuestLog.cs.11373] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Crafting => Chế Tác [Strings/StringsFromCSFiles:TutorialMenu.cs.11811] ; Use Tool => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279] ; Emote Menu => Danh mục biểu cảm [Strings/UI:Input_EmoteButton],,cho_chot_dich
+LooseSprites__ControllerMaps#008,LooseSprites/ControllerMaps.png,508,292,84,132,vung_chu/crops/LooseSprites__ControllerMaps__008.png,MOVE: | CHECK:,,,cho_chot_dich
+LooseSprites__ControllerMaps#009,LooseSprites/ControllerMaps.png,728,388,32,28,vung_chu/crops/LooseSprites__ControllerMaps__009.png,,,,cho_chot_dich
+LooseSprites__ControllerMaps#010,LooseSprites/ControllerMaps.png,676,440,165,108,vung_chu/crops/LooseSprites__ControllerMaps__010.png,L | R | R2,,,cho_chot_dich
+LooseSprites__ControllerMaps#011,LooseSprites/ControllerMaps.png,592,572,192,152,vung_chu/crops/LooseSprites__ControllerMaps__011.png,USE TOOL: | MENU:,USE TOOL: => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279],,cho_chot_dich
+LooseSprites__ControllerMaps#012,LooseSprites/ControllerMaps.png,8,576,496,260,vung_chu/crops/LooseSprites__ControllerMaps__012.png,Swap Tool | Journal | Shift Toolbar | Menu | Swap Tool | Shift Toolbar | Move | Move Cursor In Menu | Crafting | Check | Cancel/Menu | Use Tool | Move Cursor | Menu Scroll | Emote Menu,Journal => Nhật Ký [Strings/StringsFromCSFiles:QuestLog.cs.11373] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Crafting => Chế Tác [Strings/StringsFromCSFiles:TutorialMenu.cs.11811] ; Use Tool => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279] ; Emote Menu => Danh mục biểu cảm [Strings/UI:Input_EmoteButton],,cho_chot_dich
+LooseSprites__ControllerMaps#013,LooseSprites/ControllerMaps.png,508,580,84,132,vung_chu/crops/LooseSprites__ControllerMaps__013.png,MOVE: | CHECK:,,,cho_chot_dich
+LooseSprites__ControllerMaps#014,LooseSprites/ControllerMaps.png,728,676,32,28,vung_chu/crops/LooseSprites__ControllerMaps__014.png,,,,cho_chot_dich
+LooseSprites__ControllerMaps#015,LooseSprites/ControllerMaps.png,676,728,165,108,vung_chu/crops/LooseSprites__ControllerMaps__015.png,L | R | ZR,,,cho_chot_dich
+LooseSprites__ControllerMaps#016,LooseSprites/ControllerMaps.png,592,832,192,180,vung_chu/crops/LooseSprites__ControllerMaps__016.png,USE TOOL: | MENU:,USE TOOL: => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279],,cho_chot_dich
+LooseSprites__ControllerMaps#017,LooseSprites/ControllerMaps.png,16,868,492,280,vung_chu/crops/LooseSprites__ControllerMaps__017.png,Swap Tool | Journal | Menu | Swap Tool | Shift Toolbar | Shift Toolbar | Move | Crafting | Check | Use Tool | Cancel/Menu | Move | Move Cursor | Scroll Up/Down In Menu | Emote Menu,Journal => Nhật Ký [Strings/StringsFromCSFiles:QuestLog.cs.11373] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Shift Toolbar => Đổi Toolbar [Strings/StringsFromCSFiles:OptionsPage.cs.toolbarSwap] ; Crafting => Chế Tác [Strings/StringsFromCSFiles:TutorialMenu.cs.11811] ; Use Tool => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279] ; Emote Menu => Danh mục biểu cảm [Strings/UI:Input_EmoteButton],,cho_chot_dich
+LooseSprites__ControllerMaps#018,LooseSprites/ControllerMaps.png,508,868,84,132,vung_chu/crops/LooseSprites__ControllerMaps__018.png,MOVE: | CHECK:,,,cho_chot_dich
+LooseSprites__ControllerMaps#019,LooseSprites/ControllerMaps.png,728,964,32,28,vung_chu/crops/LooseSprites__ControllerMaps__019.png,,,,cho_chot_dich
+LooseSprites__ControllerMaps#020,LooseSprites/ControllerMaps.png,676,1016,165,108,vung_chu/crops/LooseSprites__ControllerMaps__020.png,L | R | R2,,,cho_chot_dich
+LooseSprites__Cursors#001,LooseSprites/Cursors.png,272,0,92,108,vung_chu/crops/LooseSprites__Cursors__001.png,MOVE: | USE TOOL: | RUN: | MENU: | CHECK: | W | A | S | D | SHIFT | E,USE TOOL: => Dùng Công Cụ [Strings/StringsFromCSFiles:OptionsPage.cs.11279] ; RUN: => Chạy [Strings/StringsFromCSFiles:OptionsPage.cs.11288],,cho_chot_dich
+LooseSprites__Cursors#002,LooseSprites/Cursors.png,356,80,72,36,vung_chu/crops/LooseSprites__Cursors__002.png,Level Up,,,cho_chot_dich
+LooseSprites__Cursors#003,LooseSprites/Cursors.png,664,252,40,40,vung_chu/crops/LooseSprites__Cursors__003.png,,,,cho_chot_dich
+LooseSprites__Cursors#004,LooseSprites/Cursors.png,436,380,76,64,vung_chu/crops/LooseSprites__Cursors__004.png,BET 10 | BET 100 | DONE | CALICO SPIN,DONE => Xong [Strings/StringsFromCSFiles:NameSelect.cs.3864],,cho_chot_dich
+LooseSprites__Cursors#005,LooseSprites/Cursors.png,200,404,32,20,vung_chu/crops/LooseSprites__Cursors__005.png,SKIP,SKIP => Bỏ Qua [Strings/StringsFromCSFiles:TitleMenu.cs.11741],,cho_chot_dich
+LooseSprites__Cursors#006,LooseSprites/Cursors.png,264,404,20,20,vung_chu/crops/LooseSprites__Cursors__006.png,H,,,cho_chot_dich
+LooseSprites__Cursors#007,LooseSprites/Cursors.png,312,404,56,20,vung_chu/crops/LooseSprites__Cursors__007.png,NEW! | DONE,DONE => Xong [Strings/StringsFromCSFiles:NameSelect.cs.3864],,cho_chot_dich
+LooseSprites__Cursors#008,LooseSprites/Cursors.png,12,408,24,24,vung_chu/crops/LooseSprites__Cursors__008.png,H,,,cho_chot_dich
+LooseSprites__Cursors#009,LooseSprites/Cursors.png,292,424,28,20,vung_chu/crops/LooseSprites__Cursors__009.png,SET,,,cho_chot_dich
+LooseSprites__Cursors#010,LooseSprites/Cursors.png,0,432,16,20,vung_chu/crops/LooseSprites__Cursors__010.png,H,,,cho_chot_dich
+LooseSprites__Cursors#011,LooseSprites/Cursors.png,136,432,32,24,vung_chu/crops/LooseSprites__Cursors__011.png,NEW,,,cho_chot_dich
+LooseSprites__Cursors#012,LooseSprites/Cursors.png,180,432,76,32,vung_chu/crops/LooseSprites__Cursors__012.png,Spring | Summer | Fall | Winter,Spring => Mùa Xuân [Strings/StringsFromCSFiles:Utility.cs.5680] ; Summer => Mùa Hè [Strings/StringsFromCSFiles:Utility.cs.5681] ; Fall => Mùa Thu [Strings/StringsFromCSFiles:Utility.cs.5682] ; Winter => Mùa Đông [Strings/StringsFromCSFiles:Utility.cs.5683],,cho_chot_dich
+LooseSprites__Cursors#013,LooseSprites/Cursors.png,352,452,12,24,vung_chu/crops/LooseSprites__Cursors__013.png,,,,cho_chot_dich
+LooseSprites__Cursors#014,LooseSprites/Cursors.png,336,472,16,20,vung_chu/crops/LooseSprites__Cursors__014.png,G,,,cho_chot_dich
+LooseSprites__Cursors#015,LooseSprites/Cursors.png,404,472,16,20,vung_chu/crops/LooseSprites__Cursors__015.png,G,,,cho_chot_dich
+LooseSprites__Cursors#016,LooseSprites/Cursors.png,288,584,32,16,vung_chu/crops/LooseSprites__Cursors__016.png,JoJo .?,,,cho_chot_dich
+LooseSprites__Cursors#017,LooseSprites/Cursors.png,540,1292,60,24,vung_chu/crops/LooseSprites__Cursors__017.png,Joja,,,cho_chot_dich
+LooseSprites__Cursors#018,LooseSprites/Cursors.png,640,1324,56,80,vung_chu/crops/LooseSprites__Cursors__018.png,Click to raise bar | Release to lower bar | Keep bar behind fish,,,cho_chot_dich
+LooseSprites__Cursors#019,LooseSprites/Cursors.png,124,1360,136,28,vung_chu/crops/LooseSprites__Cursors__019.png,Bundle Complete!,Bundle Complete! => Hoàn Thành Gói! [Strings/UI:Chat_Bundle],,cho_chot_dich
+LooseSprites__Cursors#020,LooseSprites/Cursors.png,20,1364,72,32,vung_chu/crops/LooseSprites__Cursors__020.png,SUCCESS,,,cho_chot_dich
+LooseSprites__Cursors#021,LooseSprites/Cursors.png,348,1644,88,56,vung_chu/crops/LooseSprites__Cursors__021.png,W | A | S | D | MOVE | SHOOT | SPACE | ITEM,SPACE => Space [Strings/StringsFromCSFiles:Space],,cho_chot_dich
+LooseSprites__Cursors#022,LooseSprites/Cursors.png,184,1696,56,12,vung_chu/crops/LooseSprites__Cursors__022.png,,,,cho_chot_dich
+LooseSprites__Cursors#023,LooseSprites/Cursors.png,604,1724,40,40,vung_chu/crops/LooseSprites__Cursors__023.png,THIS PURE HEART WILL KEEP ME ALIVE!,,,cho_chot_dich
+LooseSprites__Cursors#024,LooseSprites/Cursors.png,124,1740,104,76,vung_chu/crops/LooseSprites__Cursors__024.png,JOURNEY OF THE | PRAIRIE KING | PRESS SPACE,,,cho_chot_dich
+LooseSprites__Cursors#025,LooseSprites/Cursors.png,232,1752,48,32,vung_chu/crops/LooseSprites__Cursors__025.png,THE END,THE END => Hết phim. [Strings/Movies:JourneyOfThePrairieKing_Scene11],,cho_chot_dich
+LooseSprites__Cursors#026,LooseSprites/Cursors.png,572,1788,72,40,vung_chu/crops/LooseSprites__Cursors__026.png,"YOU'LL NEVER TAKE ME ALIVE! | THE TRAIL ENDS HERE, COWBOY",,,cho_chot_dich
+LooseSprites__Cursors#027,LooseSprites/Cursors.png,540,1908,152,40,vung_chu/crops/LooseSprites__Cursors__027.png,MAX HIT!,,,cho_chot_dich
+LooseSprites__Cursors#028,LooseSprites/Cursors.png,320,1912,80,32,vung_chu/crops/LooseSprites__Cursors__028.png,,,,cho_chot_dich
+LooseSprites__Cursors#029,LooseSprites/Cursors.png,400,1948,16,16,vung_chu/crops/LooseSprites__Cursors__029.png,G,,,cho_chot_dich
+LooseSprites__Cursors#030,LooseSprites/Cursors.png,596,1956,56,32,vung_chu/crops/LooseSprites__Cursors__030.png,HATS,,,cho_chot_dich
+LooseSprites__Cursors_1_6#001,LooseSprites/Cursors_1_6.png,128,0,20,16,vung_chu/crops/LooseSprites__Cursors_1_6__001.png,,,,cho_chot_dich
+LooseSprites__Cursors_1_6#002,LooseSprites/Cursors_1_6.png,316,0,40,32,vung_chu/crops/LooseSprites__Cursors_1_6__002.png,,,,cho_chot_dich
+LooseSprites__Cursors_1_6#003,LooseSprites/Cursors_1_6.png,240,300,20,20,vung_chu/crops/LooseSprites__Cursors_1_6__003.png,,,,cho_chot_dich
+LooseSprites__JojaCDForm#001,LooseSprites/JojaCDForm.png,0,0,312,108,vung_chu/crops/LooseSprites__JojaCDForm__001.png,Joja | Join us. Thrive. | Community Development Projects | Pelican Town | Bus .................40000g | Minecarts ...........15000g | Bridge ............25000g | Greenhouse ........35000g,Pelican Town => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+LooseSprites__JojaCDForm#002,LooseSprites/JojaCDForm.png,260,40,20,12,vung_chu/crops/LooseSprites__JojaCDForm__002.png,,,,cho_chot_dich
+LooseSprites__JojaCDForm#003,LooseSprites/JojaCDForm.png,304,56,16,20,vung_chu/crops/LooseSprites__JojaCDForm__003.png,?g,,,cho_chot_dich
+LooseSprites__JojaCDForm#004,LooseSprites/JojaCDForm.png,20,84,132,24,vung_chu/crops/LooseSprites__JojaCDForm__004.png,Bridge ...........25000g,,,cho_chot_dich
+LooseSprites__JojaCDForm#005,LooseSprites/JojaCDForm.png,268,84,52,24,vung_chu/crops/LooseSprites__JojaCDForm__005.png,.35000g,,,cho_chot_dich
+LooseSprites__JojaCDForm#006,LooseSprites/JojaCDForm.png,16,112,300,36,vung_chu/crops/LooseSprites__JojaCDForm__006.png,Panning..........20000g | Prepared by: x Morris,,,cho_chot_dich
+LooseSprites__JunimoNote#001,LooseSprites/JunimoNote.png,76,0,40,28,vung_chu/crops/LooseSprites__JunimoNote__001.png,,,,cho_chot_dich
+LooseSprites__JunimoNote#002,LooseSprites/JunimoNote.png,204,0,40,28,vung_chu/crops/LooseSprites__JunimoNote__002.png,,,,cho_chot_dich
+LooseSprites__JunimoNote#003,LooseSprites/JunimoNote.png,512,284,72,24,vung_chu/crops/LooseSprites__JunimoNote__003.png,PURCHASE,,,cho_chot_dich
+LooseSprites__MobileAtlas_manually_made#001,LooseSprites/MobileAtlas_manually_made.png,176,0,56,72,vung_chu/crops/LooseSprites__MobileAtlas_manually_made__001.png,Press to raise bar | Release to lower bar | Keep bar behind fish,,,cho_chot_dich
+LooseSprites__MobileAtlas_manually_made#002,LooseSprites/MobileAtlas_manually_made.png,28,44,16,20,vung_chu/crops/LooseSprites__MobileAtlas_manually_made__002.png,G,,,cho_chot_dich
+LooseSprites__MobileAtlas_manually_made#003,LooseSprites/MobileAtlas_manually_made.png,28,164,16,16,vung_chu/crops/LooseSprites__MobileAtlas_manually_made__003.png,G,,,cho_chot_dich
+LooseSprites__Movies#001,LooseSprites/Movies.png,12,0,100,68,vung_chu/crops/LooseSprites__Movies__001.png,The Brave Little Sapling,The Brave Little Sapling => 'Cây Con Dũng Cảm' [Strings/Furniture:TheBraveLittleSapling],,cho_chot_dich
+LooseSprites__Movies#002,LooseSprites/Movies.png,24,84,28,16,vung_chu/crops/LooseSprites__Movies__002.png,POP!,,,cho_chot_dich
+LooseSprites__Movies#003,LooseSprites/Movies.png,12,160,96,32,vung_chu/crops/LooseSprites__Movies__003.png,Mysterium,Mysterium => 'Bí Ẩn Huyền Diệu' [Strings/Furniture:Mysterium],,cho_chot_dich
+LooseSprites__Movies#004,LooseSprites/Movies.png,0,252,112,68,vung_chu/crops/LooseSprites__Movies__004.png,JOURNEY | of the | PRAIRIE KING | The motion picture,,,cho_chot_dich
+LooseSprites__Movies#005,LooseSprites/Movies.png,324,316,40,24,vung_chu/crops/LooseSprites__Movies__005.png,SHL?RP,,,cho_chot_dich
+LooseSprites__Movies#006,LooseSprites/Movies.png,16,328,32,20,vung_chu/crops/LooseSprites__Movies__006.png,RUMBLE,,,cho_chot_dich
+LooseSprites__Movies#007,LooseSprites/Movies.png,400,328,92,40,vung_chu/crops/LooseSprites__Movies__007.png,THE | END,END => End [Strings/StringsFromCSFiles:End],,cho_chot_dich
+LooseSprites__Movies#008,LooseSprites/Movies.png,336,360,36,24,vung_chu/crops/LooseSprites__Movies__008.png,SHL?RP,,,cho_chot_dich
+LooseSprites__Movies#009,LooseSprites/Movies.png,0,380,108,44,vung_chu/crops/LooseSprites__Movies__009.png,Wumbus,Wumbus => 'Wumbus' [Strings/Furniture:Wumbus],,cho_chot_dich
+LooseSprites__Movies#010,LooseSprites/Movies.png,424,388,24,16,vung_chu/crops/LooseSprites__Movies__010.png,SQWA?,,,cho_chot_dich
+LooseSprites__Movies#011,LooseSprites/Movies.png,12,508,100,64,vung_chu/crops/LooseSprites__Movies__011.png,THE | ZUZU CITY | EXPRESS,ZUZU CITY => Thành Phố Zuzu [Strings/StringsFromCSFiles:Dialogue.cs.754],,cho_chot_dich
+LooseSprites__Movies#012,LooseSprites/Movies.png,12,636,100,60,vung_chu/crops/LooseSprites__Movies__012.png,The Miracle | at Coldstar Ranch,,,cho_chot_dich
+LooseSprites__Movies#013,LooseSprites/Movies.png,12,768,96,60,vung_chu/crops/LooseSprites__Movies__013.png,Natural Wonders | Exploring Our Vibrant World,Exploring Our Vibrant World => Khám phá Thế giới Tươi đẹp của Chúng ta [Strings/StringsFromCSFiles:movie_nature],,cho_chot_dich
+LooseSprites__Movies#014,LooseSprites/Movies.png,12,892,100,60,vung_chu/crops/LooseSprites__Movies__014.png,IT HOWLS IN THE RAIN,IT HOWLS IN THE RAIN => 'Nó Gầm Gừ Trong Mưa' [Strings/Furniture:ItHowlsInTheRain],,cho_chot_dich
+LooseSprites__letterBG#001,LooseSprites/letterBG.png,192,208,124,36,vung_chu/crops/LooseSprites__letterBG__001.png,Joja,,,cho_chot_dich
+Maps__DesertTiles#001,Maps/DesertTiles.png,32,172,148,24,vung_chu/crops/Maps__DesertTiles__001.png,BUY Qi COINS | BUY Qi COINS | BUY Qi COINS,,,cho_chot_dich
+Maps__DesertTiles#002,Maps/DesertTiles.png,188,172,24,32,vung_chu/crops/Maps__DesertTiles__002.png,BUS,,,cho_chot_dich
+Maps__DesertTiles#003,Maps/DesertTiles.png,28,312,56,24,vung_chu/crops/Maps__DesertTiles__003.png,OASIS,,,cho_chot_dich
+Maps__Festivals#001,Maps/Festivals.png,176,60,48,24,vung_chu/crops/Maps__Festivals__001.png,SHOP,SHOP => Mua Hàng [Strings/Locations:ScienceHouse_CarpenterMenu_Shop],,cho_chot_dich
+Maps__Festivals#002,Maps/Festivals.png,316,92,168,120,vung_chu/crops/Maps__Festivals__002.png,Stardew Valley Fair | PIERRE'S,,,cho_chot_dich
+Maps__Festivals#003,Maps/Festivals.png,140,104,24,28,vung_chu/crops/Maps__Festivals__003.png,,,,cho_chot_dich
+Maps__Festivals#004,Maps/Festivals.png,140,136,24,28,vung_chu/crops/Maps__Festivals__004.png,,,,cho_chot_dich
+Maps__Festivals#005,Maps/Festivals.png,284,204,56,16,vung_chu/crops/Maps__Festivals__005.png,,,,cho_chot_dich
+Maps__Festivals#006,Maps/Festivals.png,416,220,56,28,vung_chu/crops/Maps__Festivals__006.png,STRENGTH,,,cho_chot_dich
+Maps__Festivals#007,Maps/Festivals.png,284,240,56,20,vung_chu/crops/Maps__Festivals__007.png,,,,cho_chot_dich
+Maps__Festivals#008,Maps/Festivals.png,476,240,36,20,vung_chu/crops/Maps__Festivals__008.png,SHOP,SHOP => Mua Hàng [Strings/Locations:ScienceHouse_CarpenterMenu_Shop],,cho_chot_dich
+Maps__Festivals#009,Maps/Festivals.png,288,336,64,32,vung_chu/crops/Maps__Festivals__009.png,,,,cho_chot_dich
+Maps__FishingDerbyTiles#001,Maps/FishingDerbyTiles.png,0,124,32,36,vung_chu/crops/Maps__FishingDerbyTiles__001.png,Squid,Squid => Mực Ống [Strings/Objects:Squid_Name],,cho_chot_dich
+Maps__FishingDerbyTiles#002,Maps/FishingDerbyTiles.png,36,124,92,48,vung_chu/crops/Maps__FishingDerbyTiles__002.png,The Annual | TROUT DERBY,TROUT DERBY => Lễ hội Đua Cá Hồi [Strings/1_6_Strings:TroutDerby],,cho_chot_dich
+Maps__MovieTheaterJoja_TileSheet#001,Maps/MovieTheaterJoja_TileSheet.png,20,124,108,72,vung_chu/crops/Maps__MovieTheaterJoja_TileSheet__001.png,Joja | Join us. Thrive.,,,cho_chot_dich
+Maps__bathhouse_tiles#001,Maps/bathhouse_tiles.png,140,204,40,24,vung_chu/crops/Maps__bathhouse_tiles__001.png,W | M,,,cho_chot_dich
+Maps__coopTiles#001,Maps/coopTiles.png,0,300,64,24,vung_chu/crops/Maps__coopTiles__001.png,FRESH EGGS,,,cho_chot_dich
+Maps__desert_festival_tilesheet#001,Maps/desert_festival_tilesheet.png,164,304,48,24,vung_chu/crops/Maps__desert_festival_tilesheet__001.png,THIS SIDE UP | FRAGILE,,,cho_chot_dich
+Maps__desert_festival_tilesheet_text#001,Maps/desert_festival_tilesheet_text.png,0,0,84,36,vung_chu/crops/Maps__desert_festival_tilesheet_text__001.png,CHALLENGE | Free Cactis,,,cho_chot_dich
+Maps__fall_beach#001,Maps/fall_beach.png,32,420,52,28,vung_chu/crops/Maps__fall_beach__001.png,FISH,FISH => Thủy sản [Strings/StringsFromCSFiles:Object.cs.12852],,cho_chot_dich
+Maps__fall_outdoorsTileSheet#001,Maps/fall_outdoorsTileSheet.png,172,284,24,40,vung_chu/crops/Maps__fall_outdoorsTileSheet__001.png,B?R,,,cho_chot_dich
+Maps__fall_outdoorsTileSheet#002,Maps/fall_outdoorsTileSheet.png,48,972,48,28,vung_chu/crops/Maps__fall_outdoorsTileSheet__002.png,BATH,,,cho_chot_dich
+Maps__fall_town#001,Maps/fall_town.png,252,0,40,28,vung_chu/crops/Maps__fall_town__001.png,SEWER,SEWER => Cống Ngầm [Strings/StringsFromCSFiles:MapPage.cs.11089],,cho_chot_dich
+Maps__fall_town#002,Maps/fall_town.png,220,24,40,36,vung_chu/crops/Maps__fall_town__002.png,DOG,DOG => chó [Strings/StringsFromCSFiles:Event.cs.1243],,cho_chot_dich
+Maps__fall_town#003,Maps/fall_town.png,272,244,52,80,vung_chu/crops/Maps__fall_town__003.png,THE | STARDROP SALOON | FOOD | SPIRITS,STARDROP SALOON => Quán Sao Sa [Strings/StringsFromCSFiles:MapPage.cs.11172],,cho_chot_dich
+Maps__fall_town#004,Maps/fall_town.png,120,268,44,28,vung_chu/crops/Maps__fall_town__004.png,Pierre's,,,cho_chot_dich
+Maps__fall_town#005,Maps/fall_town.png,204,328,24,12,vung_chu/crops/Maps__fall_town__005.png,,,,cho_chot_dich
+Maps__fall_town#006,Maps/fall_town.png,424,568,12,16,vung_chu/crops/Maps__fall_town__006.png,,,,cho_chot_dich
+Maps__fall_town#007,Maps/fall_town.png,312,708,72,32,vung_chu/crops/Maps__fall_town__007.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__fall_town#008,Maps/fall_town.png,120,716,68,24,vung_chu/crops/Maps__fall_town__008.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__fall_town#009,Maps/fall_town.png,48,900,100,96,vung_chu/crops/Maps__fall_town__009.png,JOJAMART | Life's better with Joja... | Join us. Thrive.,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__fall_town#010,Maps/fall_town.png,200,900,48,24,vung_chu/crops/Maps__fall_town__010.png,Joja,,,cho_chot_dich
+Maps__fall_town#011,Maps/fall_town.png,368,900,100,44,vung_chu/crops/Maps__fall_town__011.png,JOJAMART | terminated,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__fall_town#012,Maps/fall_town.png,252,912,72,52,vung_chu/crops/Maps__fall_town__012.png,JojaCola | FUEL | YOUR | LIFE,FUEL => Nhiên liệu [Strings/StringsFromCSFiles:Debris.cs.629],,cho_chot_dich
+Maps__fall_town#013,Maps/fall_town.png,428,964,40,32,vung_chu/crops/Maps__fall_town__013.png,CLOSED,,,cho_chot_dich
+Maps__fall_town#014,Maps/fall_town.png,188,992,72,44,vung_chu/crops/Maps__fall_town__014.png,TICKETS,,,cho_chot_dich
+Maps__fall_town#015,Maps/fall_town.png,88,1040,96,48,vung_chu/crops/Maps__fall_town__015.png,MOVIES,,,cho_chot_dich
+Maps__fall_town#016,Maps/fall_town.png,188,1096,244,12,vung_chu/crops/Maps__fall_town__016.png,,,,cho_chot_dich
+Maps__fall_town#017,Maps/fall_town.png,128,1108,16,16,vung_chu/crops/Maps__fall_town__017.png,T,,,cho_chot_dich
+Maps__fall_town#018,Maps/fall_town.png,192,1124,16,16,vung_chu/crops/Maps__fall_town__018.png,T,,,cho_chot_dich
+Maps__samshowtiles#001,Maps/samshowtiles.png,12,152,88,40,vung_chu/crops/Maps__samshowtiles__001.png,THE PIT,,,cho_chot_dich
+Maps__spring_beach#001,Maps/spring_beach.png,32,420,52,28,vung_chu/crops/Maps__spring_beach__001.png,FISH,FISH => Thủy sản [Strings/StringsFromCSFiles:Object.cs.12852],,cho_chot_dich
+Maps__spring_outdoorsTileSheet#001,Maps/spring_outdoorsTileSheet.png,172,284,24,40,vung_chu/crops/Maps__spring_outdoorsTileSheet__001.png,B?R,,,cho_chot_dich
+Maps__spring_outdoorsTileSheet#002,Maps/spring_outdoorsTileSheet.png,48,972,48,28,vung_chu/crops/Maps__spring_outdoorsTileSheet__002.png,BATH,,,cho_chot_dich
+Maps__spring_town#001,Maps/spring_town.png,252,4,40,20,vung_chu/crops/Maps__spring_town__001.png,SEWER,SEWER => Cống Ngầm [Strings/StringsFromCSFiles:MapPage.cs.11089],,cho_chot_dich
+Maps__spring_town#002,Maps/spring_town.png,220,24,40,36,vung_chu/crops/Maps__spring_town__002.png,DOG,DOG => chó [Strings/StringsFromCSFiles:Event.cs.1243],,cho_chot_dich
+Maps__spring_town#003,Maps/spring_town.png,368,180,20,12,vung_chu/crops/Maps__spring_town__003.png,,,,cho_chot_dich
+Maps__spring_town#004,Maps/spring_town.png,272,244,52,80,vung_chu/crops/Maps__spring_town__004.png,THE | STARDROP SALOON | FOOD | SPIRITS,STARDROP SALOON => Quán Sao Sa [Strings/StringsFromCSFiles:MapPage.cs.11172],,cho_chot_dich
+Maps__spring_town#005,Maps/spring_town.png,120,268,44,28,vung_chu/crops/Maps__spring_town__005.png,Pierre's,,,cho_chot_dich
+Maps__spring_town#006,Maps/spring_town.png,204,328,24,12,vung_chu/crops/Maps__spring_town__006.png,,,,cho_chot_dich
+Maps__spring_town#007,Maps/spring_town.png,312,708,68,32,vung_chu/crops/Maps__spring_town__007.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__spring_town#008,Maps/spring_town.png,124,716,64,20,vung_chu/crops/Maps__spring_town__008.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__spring_town#009,Maps/spring_town.png,48,896,104,100,vung_chu/crops/Maps__spring_town__009.png,JOJAMART | Life's better with Joja... | Join us. Thrive.,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__spring_town#010,Maps/spring_town.png,200,900,48,24,vung_chu/crops/Maps__spring_town__010.png,Joja,,,cho_chot_dich
+Maps__spring_town#011,Maps/spring_town.png,368,900,100,44,vung_chu/crops/Maps__spring_town__011.png,JOJAMART | terminated,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__spring_town#012,Maps/spring_town.png,252,912,72,52,vung_chu/crops/Maps__spring_town__012.png,JojaCola | FUEL | YOUR | LIFE,FUEL => Nhiên liệu [Strings/StringsFromCSFiles:Debris.cs.629],,cho_chot_dich
+Maps__spring_town#013,Maps/spring_town.png,428,964,40,32,vung_chu/crops/Maps__spring_town__013.png,CLOSED,,,cho_chot_dich
+Maps__spring_town#014,Maps/spring_town.png,188,992,72,44,vung_chu/crops/Maps__spring_town__014.png,TICKETS,,,cho_chot_dich
+Maps__spring_town#015,Maps/spring_town.png,88,1040,96,48,vung_chu/crops/Maps__spring_town__015.png,MOVIES,,,cho_chot_dich
+Maps__spring_town#016,Maps/spring_town.png,188,1096,244,12,vung_chu/crops/Maps__spring_town__016.png,,,,cho_chot_dich
+Maps__spring_town#017,Maps/spring_town.png,128,1108,16,16,vung_chu/crops/Maps__spring_town__017.png,T,,,cho_chot_dich
+Maps__spring_town#018,Maps/spring_town.png,192,1124,16,16,vung_chu/crops/Maps__spring_town__018.png,T,,,cho_chot_dich
+Maps__springobjects#001,Maps/springobjects.png,256,116,16,16,vung_chu/crops/Maps__springobjects__001.png,,,,cho_chot_dich
+Maps__springobjects#002,Maps/springobjects.png,288,116,16,16,vung_chu/crops/Maps__springobjects__002.png,,,,cho_chot_dich
+Maps__springobjects#003,Maps/springobjects.png,64,288,16,20,vung_chu/crops/Maps__springobjects__003.png,,,,cho_chot_dich
+Maps__springobjects#004,Maps/springobjects.png,96,288,16,20,vung_chu/crops/Maps__springobjects__004.png,,,,cho_chot_dich
+Maps__springobjects#005,Maps/springobjects.png,272,524,16,24,vung_chu/crops/Maps__springobjects__005.png,,,,cho_chot_dich
+Maps__springobjects#006,Maps/springobjects.png,176,532,16,16,vung_chu/crops/Maps__springobjects__006.png,,,,cho_chot_dich
+Maps__springobjects#007,Maps/springobjects.png,60,588,24,16,vung_chu/crops/Maps__springobjects__007.png,?,,,cho_chot_dich
+Maps__springobjects#008,Maps/springobjects.png,12,592,24,20,vung_chu/crops/Maps__springobjects__008.png,,,,cho_chot_dich
+Maps__springobjects#009,Maps/springobjects.png,16,616,32,8,vung_chu/crops/Maps__springobjects__009.png,,,,cho_chot_dich
+Maps__summer_beach#001,Maps/summer_beach.png,32,420,52,28,vung_chu/crops/Maps__summer_beach__001.png,FISH,FISH => Thủy sản [Strings/StringsFromCSFiles:Object.cs.12852],,cho_chot_dich
+Maps__summer_outdoorsTileSheet#001,Maps/summer_outdoorsTileSheet.png,172,284,24,40,vung_chu/crops/Maps__summer_outdoorsTileSheet__001.png,BAR?,,,cho_chot_dich
+Maps__summer_outdoorsTileSheet#002,Maps/summer_outdoorsTileSheet.png,48,972,48,28,vung_chu/crops/Maps__summer_outdoorsTileSheet__002.png,BATH,,,cho_chot_dich
+Maps__summer_town#001,Maps/summer_town.png,252,4,40,20,vung_chu/crops/Maps__summer_town__001.png,SEWER,SEWER => Cống Ngầm [Strings/StringsFromCSFiles:MapPage.cs.11089],,cho_chot_dich
+Maps__summer_town#002,Maps/summer_town.png,220,24,40,36,vung_chu/crops/Maps__summer_town__002.png,DOG,DOG => chó [Strings/StringsFromCSFiles:Event.cs.1243],,cho_chot_dich
+Maps__summer_town#003,Maps/summer_town.png,276,248,48,72,vung_chu/crops/Maps__summer_town__003.png,THE | STARDROP | SALOON | FOOD | SPIRITS,STARDROP => 'Giọt Sao' [Strings/Furniture:Stardrop] ; SALOON => Quán rượu [Strings/StringsFromCSFiles:MapPage.cs.11083],,cho_chot_dich
+Maps__summer_town#004,Maps/summer_town.png,120,268,44,28,vung_chu/crops/Maps__summer_town__004.png,Pierre's,,,cho_chot_dich
+Maps__summer_town#005,Maps/summer_town.png,204,328,24,12,vung_chu/crops/Maps__summer_town__005.png,,,,cho_chot_dich
+Maps__summer_town#006,Maps/summer_town.png,424,568,12,16,vung_chu/crops/Maps__summer_town__006.png,,,,cho_chot_dich
+Maps__summer_town#007,Maps/summer_town.png,432,624,36,20,vung_chu/crops/Maps__summer_town__007.png,ICE,,,cho_chot_dich
+Maps__summer_town#008,Maps/summer_town.png,312,708,68,32,vung_chu/crops/Maps__summer_town__008.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__summer_town#009,Maps/summer_town.png,124,716,64,20,vung_chu/crops/Maps__summer_town__009.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__summer_town#010,Maps/summer_town.png,388,788,32,16,vung_chu/crops/Maps__summer_town__010.png,,,,cho_chot_dich
+Maps__summer_town#011,Maps/summer_town.png,476,788,32,16,vung_chu/crops/Maps__summer_town__011.png,,,,cho_chot_dich
+Maps__summer_town#012,Maps/summer_town.png,48,900,100,96,vung_chu/crops/Maps__summer_town__012.png,JOJAMART | Life's better with Joja... | Join us. Thrive.,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__summer_town#013,Maps/summer_town.png,200,900,48,24,vung_chu/crops/Maps__summer_town__013.png,Jojo,,,cho_chot_dich
+Maps__summer_town#014,Maps/summer_town.png,368,900,100,44,vung_chu/crops/Maps__summer_town__014.png,JOJAMART | terminated | Life's better with Joja...,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__summer_town#015,Maps/summer_town.png,252,912,72,52,vung_chu/crops/Maps__summer_town__015.png,JojoCola | FUEL YOUR LIFE,,,cho_chot_dich
+Maps__summer_town#016,Maps/summer_town.png,428,964,40,32,vung_chu/crops/Maps__summer_town__016.png,CLOSED,,,cho_chot_dich
+Maps__summer_town#017,Maps/summer_town.png,188,992,72,44,vung_chu/crops/Maps__summer_town__017.png,TICKETS,,,cho_chot_dich
+Maps__summer_town#018,Maps/summer_town.png,88,1040,96,48,vung_chu/crops/Maps__summer_town__018.png,MOVIES,,,cho_chot_dich
+Maps__summer_town#019,Maps/summer_town.png,188,1096,244,12,vung_chu/crops/Maps__summer_town__019.png,,,,cho_chot_dich
+Maps__summer_town#020,Maps/summer_town.png,128,1108,16,16,vung_chu/crops/Maps__summer_town__020.png,T,,,cho_chot_dich
+Maps__summer_town#021,Maps/summer_town.png,192,1124,16,16,vung_chu/crops/Maps__summer_town__021.png,T,,,cho_chot_dich
+Maps__townInterior#001,Maps/townInterior.png,304,4,12,16,vung_chu/crops/Maps__townInterior__001.png,,,,cho_chot_dich
+Maps__townInterior#002,Maps/townInterior.png,380,24,24,44,vung_chu/crops/Maps__townInterior__002.png,,,,cho_chot_dich
+Maps__townInterior#003,Maps/townInterior.png,0,148,20,32,vung_chu/crops/Maps__townInterior__003.png,,,,cho_chot_dich
+Maps__townInterior#004,Maps/townInterior.png,28,156,12,24,vung_chu/crops/Maps__townInterior__004.png,,,,cho_chot_dich
+Maps__townInterior#005,Maps/townInterior.png,172,180,16,16,vung_chu/crops/Maps__townInterior__005.png,,,,cho_chot_dich
+Maps__townInterior#006,Maps/townInterior.png,476,188,24,24,vung_chu/crops/Maps__townInterior__006.png,,,,cho_chot_dich
+Maps__townInterior#007,Maps/townInterior.png,268,196,16,16,vung_chu/crops/Maps__townInterior__007.png,,,,cho_chot_dich
+Maps__townInterior#008,Maps/townInterior.png,300,204,36,32,vung_chu/crops/Maps__townInterior__008.png,,,,cho_chot_dich
+Maps__townInterior#009,Maps/townInterior.png,364,204,24,24,vung_chu/crops/Maps__townInterior__009.png,,,,cho_chot_dich
+Maps__townInterior#010,Maps/townInterior.png,384,212,16,16,vung_chu/crops/Maps__townInterior__010.png,,,,cho_chot_dich
+Maps__townInterior#011,Maps/townInterior.png,428,224,40,20,vung_chu/crops/Maps__townInterior__011.png,,,,cho_chot_dich
+Maps__townInterior#012,Maps/townInterior.png,192,232,48,12,vung_chu/crops/Maps__townInterior__012.png,,,,cho_chot_dich
+Maps__townInterior#013,Maps/townInterior.png,252,248,40,12,vung_chu/crops/Maps__townInterior__013.png,,,,cho_chot_dich
+Maps__townInterior#014,Maps/townInterior.png,300,248,40,12,vung_chu/crops/Maps__townInterior__014.png,,,,cho_chot_dich
+Maps__townInterior#015,Maps/townInterior.png,28,260,36,16,vung_chu/crops/Maps__townInterior__015.png,,,,cho_chot_dich
+Maps__townInterior#016,Maps/townInterior.png,124,260,20,16,vung_chu/crops/Maps__townInterior__016.png,,,,cho_chot_dich
+Maps__townInterior#017,Maps/townInterior.png,396,268,36,32,vung_chu/crops/Maps__townInterior__017.png,,,,cho_chot_dich
+Maps__townInterior#018,Maps/townInterior.png,12,280,72,12,vung_chu/crops/Maps__townInterior__018.png,,,,cho_chot_dich
+Maps__townInterior#019,Maps/townInterior.png,108,292,36,16,vung_chu/crops/Maps__townInterior__019.png,,,,cho_chot_dich
+Maps__townInterior#020,Maps/townInterior.png,140,308,20,16,vung_chu/crops/Maps__townInterior__020.png,,,,cho_chot_dich
+Maps__townInterior#021,Maps/townInterior.png,348,312,40,12,vung_chu/crops/Maps__townInterior__021.png,,,,cho_chot_dich
+Maps__townInterior#022,Maps/townInterior.png,396,312,40,12,vung_chu/crops/Maps__townInterior__022.png,,,,cho_chot_dich
+Maps__townInterior#023,Maps/townInterior.png,48,356,16,12,vung_chu/crops/Maps__townInterior__023.png,,,,cho_chot_dich
+Maps__townInterior#024,Maps/townInterior.png,364,364,56,48,vung_chu/crops/Maps__townInterior__024.png,,,,cho_chot_dich
+Maps__townInterior#025,Maps/townInterior.png,12,368,16,12,vung_chu/crops/Maps__townInterior__025.png,,,,cho_chot_dich
+Maps__townInterior#026,Maps/townInterior.png,120,392,44,28,vung_chu/crops/Maps__townInterior__026.png,,,,cho_chot_dich
+Maps__townInterior#027,Maps/townInterior.png,92,396,24,40,vung_chu/crops/Maps__townInterior__027.png,,,,cho_chot_dich
+Maps__townInterior#028,Maps/townInterior.png,428,396,24,24,vung_chu/crops/Maps__townInterior__028.png,,,,cho_chot_dich
+Maps__townInterior#029,Maps/townInterior.png,44,428,12,24,vung_chu/crops/Maps__townInterior__029.png,,,,cho_chot_dich
+Maps__townInterior#030,Maps/townInterior.png,140,428,24,16,vung_chu/crops/Maps__townInterior__030.png,FLU,,,cho_chot_dich
+Maps__townInterior#031,Maps/townInterior.png,32,444,16,24,vung_chu/crops/Maps__townInterior__031.png,,,,cho_chot_dich
+Maps__townInterior#032,Maps/townInterior.png,456,448,12,20,vung_chu/crops/Maps__townInterior__032.png,,,,cho_chot_dich
+Maps__townInterior#033,Maps/townInterior.png,328,480,32,16,vung_chu/crops/Maps__townInterior__033.png,,,,cho_chot_dich
+Maps__townInterior#034,Maps/townInterior.png,364,492,40,24,vung_chu/crops/Maps__townInterior__034.png,FOR SALE,,,cho_chot_dich
+Maps__townInterior#035,Maps/townInterior.png,332,508,24,24,vung_chu/crops/Maps__townInterior__035.png,,,,cho_chot_dich
+Maps__townInterior#036,Maps/townInterior.png,332,580,20,24,vung_chu/crops/Maps__townInterior__036.png,,,,cho_chot_dich
+Maps__townInterior#037,Maps/townInterior.png,76,656,40,16,vung_chu/crops/Maps__townInterior__037.png,,,,cho_chot_dich
+Maps__townInterior#038,Maps/townInterior.png,0,668,180,40,vung_chu/crops/Maps__townInterior__038.png,ARCADE | ARCADE | ARCADE,,,cho_chot_dich
+Maps__townInterior#039,Maps/townInterior.png,60,744,40,12,vung_chu/crops/Maps__townInterior__039.png,,,,cho_chot_dich
+Maps__townInterior#040,Maps/townInterior.png,284,764,40,24,vung_chu/crops/Maps__townInterior__040.png,COAL,COAL => Than [Strings/Objects:Coal_Name],,cho_chot_dich
+Maps__townInterior#041,Maps/townInterior.png,300,832,100,36,vung_chu/crops/Maps__townInterior__041.png,,,,cho_chot_dich
+Maps__townInterior#042,Maps/townInterior.png,92,860,60,20,vung_chu/crops/Maps__townInterior__042.png,BULLETIN,,,cho_chot_dich
+Maps__townInterior#043,Maps/townInterior.png,188,940,40,56,vung_chu/crops/Maps__townInterior__043.png,FISH | MILK | MEAT,FISH => Thủy sản [Strings/StringsFromCSFiles:Object.cs.12852] ; MILK => Sữa [Strings/Objects:Milk_Name],,cho_chot_dich
+Maps__townInterior#044,Maps/townInterior.png,364,996,40,16,vung_chu/crops/Maps__townInterior__044.png,Jojo,,,cho_chot_dich
+Maps__townInterior#045,Maps/townInterior.png,4,1004,96,52,vung_chu/crops/Maps__townInterior__045.png,FRESH n CHEAP,,,cho_chot_dich
+Maps__townInterior#046,Maps/townInterior.png,192,1008,32,20,vung_chu/crops/Maps__townInterior__046.png,SALE,,,cho_chot_dich
+Maps__townInterior#047,Maps/townInterior.png,364,1036,56,24,vung_chu/crops/Maps__townInterior__047.png,Join us. Thrive.,,,cho_chot_dich
+Maps__townInterior#048,Maps/townInterior.png,160,1040,32,20,vung_chu/crops/Maps__townInterior__048.png,SALE,,,cho_chot_dich
+Maps__townInterior#049,Maps/townInterior.png,224,1040,32,20,vung_chu/crops/Maps__townInterior__049.png,SALE,,,cho_chot_dich
+Maps__townInterior#050,Maps/townInterior.png,4,1048,24,12,vung_chu/crops/Maps__townInterior__050.png,,,,cho_chot_dich
+Maps__townInterior#051,Maps/townInterior.png,348,1064,40,24,vung_chu/crops/Maps__townInterior__051.png,,,,cho_chot_dich
+Maps__winter_beach#001,Maps/winter_beach.png,32,420,52,28,vung_chu/crops/Maps__winter_beach__001.png,FISH,FISH => Thủy sản [Strings/StringsFromCSFiles:Object.cs.12852],,cho_chot_dich
+Maps__winter_outdoorsTileSheet#001,Maps/winter_outdoorsTileSheet.png,172,284,24,40,vung_chu/crops/Maps__winter_outdoorsTileSheet__001.png,BAR?,,,cho_chot_dich
+Maps__winter_outdoorsTileSheet#002,Maps/winter_outdoorsTileSheet.png,48,972,48,28,vung_chu/crops/Maps__winter_outdoorsTileSheet__002.png,BATH,,,cho_chot_dich
+Maps__winter_town#001,Maps/winter_town.png,236,36,24,24,vung_chu/crops/Maps__winter_town__001.png,DOG,DOG => chó [Strings/StringsFromCSFiles:Event.cs.1243],,cho_chot_dich
+Maps__winter_town#002,Maps/winter_town.png,276,244,48,80,vung_chu/crops/Maps__winter_town__002.png,THE | STARDROP | SALOON | FOOD | SPIRITS,STARDROP => 'Giọt Sao' [Strings/Furniture:Stardrop] ; SALOON => Quán rượu [Strings/StringsFromCSFiles:MapPage.cs.11083],,cho_chot_dich
+Maps__winter_town#003,Maps/winter_town.png,120,268,44,28,vung_chu/crops/Maps__winter_town__003.png,Pierre's,,,cho_chot_dich
+Maps__winter_town#004,Maps/winter_town.png,204,328,20,12,vung_chu/crops/Maps__winter_town__004.png,,,,cho_chot_dich
+Maps__winter_town#005,Maps/winter_town.png,0,364,84,120,vung_chu/crops/Maps__winter_town__005.png,,,,cho_chot_dich
+Maps__winter_town#006,Maps/winter_town.png,92,460,40,40,vung_chu/crops/Maps__winter_town__006.png,,,,cho_chot_dich
+Maps__winter_town#007,Maps/winter_town.png,424,568,12,16,vung_chu/crops/Maps__winter_town__007.png,,,,cho_chot_dich
+Maps__winter_town#008,Maps/winter_town.png,312,708,68,36,vung_chu/crops/Maps__winter_town__008.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__winter_town#009,Maps/winter_town.png,124,716,64,20,vung_chu/crops/Maps__winter_town__009.png,PELICAN TOWN,PELICAN TOWN => Thị trấn Pelican [Strings/StringsFromCSFiles:Utility.cs.5786],,cho_chot_dich
+Maps__winter_town#010,Maps/winter_town.png,212,732,28,12,vung_chu/crops/Maps__winter_town__010.png,,,,cho_chot_dich
+Maps__winter_town#011,Maps/winter_town.png,456,752,44,20,vung_chu/crops/Maps__winter_town__011.png,,,,cho_chot_dich
+Maps__winter_town#012,Maps/winter_town.png,48,900,100,96,vung_chu/crops/Maps__winter_town__012.png,JOJAMART | Life's better with Joja... | Join us. Thrive.,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__winter_town#013,Maps/winter_town.png,368,900,100,44,vung_chu/crops/Maps__winter_town__013.png,JOJAMART | terminated,JOJAMART => Siêu thị JojaMart [Strings/StringsFromCSFiles:MapPage.cs.11105],,cho_chot_dich
+Maps__winter_town#014,Maps/winter_town.png,252,912,72,52,vung_chu/crops/Maps__winter_town__014.png,JojoCola | FUEL YOUR LIFE,,,cho_chot_dich
+Maps__winter_town#015,Maps/winter_town.png,428,964,40,32,vung_chu/crops/Maps__winter_town__015.png,CLOSED,,,cho_chot_dich
+Maps__winter_town#016,Maps/winter_town.png,188,992,72,52,vung_chu/crops/Maps__winter_town__016.png,TICKETS,,,cho_chot_dich
+Maps__winter_town#017,Maps/winter_town.png,84,1044,104,40,vung_chu/crops/Maps__winter_town__017.png,MOVIES,,,cho_chot_dich
+Maps__winter_town#018,Maps/winter_town.png,188,1096,244,12,vung_chu/crops/Maps__winter_town__018.png,,,,cho_chot_dich
+Maps__winter_town#019,Maps/winter_town.png,128,1108,16,16,vung_chu/crops/Maps__winter_town__019.png,T,,,cho_chot_dich
+Maps__winter_town#020,Maps/winter_town.png,192,1124,16,16,vung_chu/crops/Maps__winter_town__020.png,T,,,cho_chot_dich
+Minigames__Intro#001,Minigames/Intro.png,48,176,64,44,vung_chu/crops/Minigames__Intro__001.png,STARDEW VALLEY | 0.5 mi.,,,cho_chot_dich
+Minigames__TitleButtons#001,Minigames/TitleButtons.png,12,0,368,180,vung_chu/crops/Minigames__TitleButtons__001.png,STARDEW VALLEY,,,cho_chot_dich
+Minigames__TitleButtons#002,Minigames/TitleButtons.png,76,188,68,56,vung_chu/crops/Minigames__TitleButtons__002.png,LOAD,,,cho_chot_dich
+Minigames__TitleButtons#003,Minigames/TitleButtons.png,0,192,388,176,vung_chu/crops/Minigames__TitleButtons__003.png,NEW | LOAD | Co-op | EXIT | BACK | BACK | Developed by ConcernedApe,EXIT => Thoát [Strings/Locations:Saloon_Arcade_Minecart_Exit] ; BACK => Quay Lại [Strings/StringsFromCSFiles:TitleMenu.cs.11739] ; BACK => Quay Lại [Strings/StringsFromCSFiles:TitleMenu.cs.11739],,cho_chot_dich
+Minigames__TitleButtons#004,Minigames/TitleButtons.png,148,192,72,44,vung_chu/crops/Minigames__TitleButtons__004.png,Co-op,,,cho_chot_dich
+Minigames__TitleButtons#005,Minigames/TitleButtons.png,220,192,72,52,vung_chu/crops/Minigames__TitleButtons__005.png,EXIT,EXIT => Thoát [Strings/Locations:Saloon_Arcade_Minecart_Exit],,cho_chot_dich
+Minigames__TitleButtons#006,Minigames/TitleButtons.png,176,312,104,52,vung_chu/crops/Minigames__TitleButtons__006.png,Developed by ConcernedApe,,,cho_chot_dich
+Minigames__TitleButtons#007,Minigames/TitleButtons.png,372,504,28,60,vung_chu/crops/Minigames__TitleButtons__007.png,,,,cho_chot_dich
+Minigames__TitleButtons#008,Minigames/TitleButtons.png,68,552,48,24,vung_chu/crops/Minigames__TitleButtons__008.png,,,,cho_chot_dich
+Minigames__TitleButtons#009,Minigames/TitleButtons.png,136,552,20,12,vung_chu/crops/Minigames__TitleButtons__009.png,,,,cho_chot_dich
+Minigames__TitleButtons#010,Minigames/TitleButtons.png,176,552,24,12,vung_chu/crops/Minigames__TitleButtons__010.png,,,,cho_chot_dich
+Minigames__TitleButtons#011,Minigames/TitleButtons.png,220,552,20,12,vung_chu/crops/Minigames__TitleButtons__011.png,,,,cho_chot_dich
+Minigames__TitleButtons#012,Minigames/TitleButtons.png,152,608,24,24,vung_chu/crops/Minigames__TitleButtons__012.png,,,,cho_chot_dich
+Minigames__TitleButtons#013,Minigames/TitleButtons.png,68,612,32,20,vung_chu/crops/Minigames__TitleButtons__013.png,,,,cho_chot_dich
+Minigames__Xb1ProfileButton#001,Minigames/Xb1ProfileButton.png,0,180,80,128,vung_chu/crops/Minigames__Xb1ProfileButton__001.png,SWITCH PROFILE,,,cho_chot_dich
+Minigames__jojacorps#001,Minigames/jojacorps.png,176,32,100,80,vung_chu/crops/Minigames__jojacorps__001.png,Jojo | Join us. Thrive. | work | rest,,,cho_chot_dich
+Minigames__jojacorps#002,Minigames/jojacorps.png,284,40,28,28,vung_chu/crops/Minigames__jojacorps__002.png,,,,cho_chot_dich
+Minigames__jojacorps#003,Minigames/jojacorps.png,232,252,48,16,vung_chu/crops/Minigames__jojacorps__003.png,TMP | D:,,,cho_chot_dich
+Minigames__jojacorps#004,Minigames/jojacorps.png,116,260,40,16,vung_chu/crops/Minigames__jojacorps__004.png,NOTE,NOTE => Để ý [Strings/UI:Emote_Note],,cho_chot_dich
+Minigames__jojacorps#005,Minigames/jojacorps.png,420,576,44,24,vung_chu/crops/Minigames__jojacorps__005.png,,,,cho_chot_dich
+Minigames__jojacorps#006,Minigames/jojacorps.png,260,588,204,64,vung_chu/crops/Minigames__jojacorps__006.png,Smile. | You're with Jojo...,,,cho_chot_dich
+Minigames__jojacorps#007,Minigames/jojacorps.png,468,596,32,40,vung_chu/crops/Minigames__jojacorps__007.png,,,,cho_chot_dich
+Minigames__jojacorps#008,Minigames/jojacorps.png,4,600,60,20,vung_chu/crops/Minigames__jojacorps__008.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#009,Minigames/jojacorps.png,772,612,200,28,vung_chu/crops/Minigames__jojacorps__009.png,Life's better with Jojo...,,,cho_chot_dich
+Minigames__jojacorps#010,Minigames/jojacorps.png,504,736,92,36,vung_chu/crops/Minigames__jojacorps__010.png,terminated | Jojo,,,cho_chot_dich
+Minigames__jojacorps#011,Minigames/jojacorps.png,156,748,48,24,vung_chu/crops/Minigames__jojacorps__011.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#012,Minigames/jojacorps.png,288,748,48,24,vung_chu/crops/Minigames__jojacorps__012.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#013,Minigames/jojacorps.png,420,748,44,24,vung_chu/crops/Minigames__jojacorps__013.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#014,Minigames/jojacorps.png,680,748,48,24,vung_chu/crops/Minigames__jojacorps__014.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#015,Minigames/jojacorps.png,812,748,48,24,vung_chu/crops/Minigames__jojacorps__015.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#016,Minigames/jojacorps.png,944,748,44,24,vung_chu/crops/Minigames__jojacorps__016.png,Jojo,,,cho_chot_dich
+Minigames__jojacorps#017,Minigames/jojacorps.png,1072,748,48,24,vung_chu/crops/Minigames__jojacorps__017.png,Jojo,,,cho_chot_dich
+TileSheets__furniture#001,TileSheets/furniture.png,140,804,56,24,vung_chu/crops/TileSheets__furniture__001.png,Jojo Cola,,,cho_chot_dich
+TileSheets__furniture#002,TileSheets/furniture.png,16,980,52,20,vung_chu/crops/TileSheets__furniture__002.png,?,,,cho_chot_dich
+LooseSprites__CraneGame#all,LooseSprites/CraneGame.png,0,0,384,288,,CREDITS | TIME,,,cho_chot_dich
+LooseSprites__Cursors2#all,LooseSprites/Cursors2.png,0,0,256,320,,reserved,,,cho_chot_dich
+LooseSprites__LanguageButtons#all,LooseSprites/LanguageButtons.png,0,0,348,546,,ENGLISH | FRANÇAIS | ESPAÑOL | 한국어 | Português | TÜRKÇE | Русский | ITALIANO | 中文 | MAGYAR | 日本語 | Deutsch,ENGLISH => Tiếng Anh [Strings/StringsFromCSFiles:Language.1],,cho_chot_dich
+LooseSprites__MobileAtlas_tencent#all,LooseSprites/MobileAtlas_tencent.png,0,0,512,768,,QQ登录 | 微信登录 | 游客登录 | 退出登录,,,cho_chot_dich
+LooseSprites__logo#all,LooseSprites/logo.png,0,0,400,220,,STARDEW VALLEY,,,cho_chot_dich
+LooseSprites__raccoon_bundle_menu#all,LooseSprites/raccoon_bundle_menu.png,0,0,640,308,,PURCHASE,,,cho_chot_dich
+LooseSprites__yellowLettersLogo#all,LooseSprites/yellowLettersLogo.png,0,0,228,104,,STARDEW VALLEY,,,cho_chot_dich
+Maps__FishingDerbyTiles_international#all,Maps/FishingDerbyTiles_international.png,0,0,128,256,,,,,cho_chot_dich
+Maps__MovieTheaterJoja_TileSheet_international#all,Maps/MovieTheaterJoja_TileSheet_international.png,0,0,256,256,,Joja,,,cho_chot_dich
+Maps__MovieTheaterScreen_TileSheet#all,Maps/MovieTheaterScreen_TileSheet.png,0,0,320,256,,,,,cho_chot_dich
+Maps__busPeople#all,Maps/busPeople.png,0,0,1408,1344,,JoJa,,,cho_chot_dich
+Maps__fall_Shadows#all,Maps/fall_Shadows.png,0,0,304,400,,,,,cho_chot_dich
+Maps__mermaid_house_tiles#all,Maps/mermaid_house_tiles.png,0,0,144,208,,,,,cho_chot_dich
+Maps__paths#all,Maps/paths.png,0,0,64,256,,,,,cho_chot_dich
+Maps__spring_Shadows#all,Maps/spring_Shadows.png,0,0,304,400,,,,,cho_chot_dich
+Maps__stadium_tiles#all,Maps/stadium_tiles.png,0,0,64,304,,TUNNELERS,,,cho_chot_dich
+Maps__summer_Shadows#all,Maps/summer_Shadows.png,0,0,304,400,,,,,cho_chot_dich
+Maps__townInterior_2#all,Maps/townInterior_2.png,0,0,512,656,,,,,cho_chot_dich
+Maps__winter_Shadows#all,Maps/winter_Shadows.png,0,0,304,400,,,,,cho_chot_dich
+Minigames__Amuzio#all,Minigames/Amuzio.png,0,0,240,95,,AMUZIO,,,cho_chot_dich
+Minigames__Darts#all,Minigames/Darts.png,0,0,320,512,,2X | 3X,,,cho_chot_dich
+Minigames__MineCart#all,Minigames/MineCart.png,0,0,512,900,,JUNIMO KART,JUNIMO KART => = Junimo Kart = [Strings/Locations:Saloon_Arcade_Minecart_Menu],,cho_chot_dich
+TileSheets__SecretNotesImages#all,TileSheets/SecretNotesImages.png,0,0,256,256,,,,,cho_chot_dich
+TileSheets__furniture_3#all,TileSheets/furniture_3.png,0,0,208,432,,Pierres,,,cho_chot_dich
+TileSheets__joja_furniture#all,TileSheets/joja_furniture.png,0,0,208,336,,JOJA | Joja,,,cho_chot_dich
+TileSheets__joja_furnitureFront#all,TileSheets/joja_furnitureFront.png,0,0,208,320,,JOJA,,,cho_chot_dich
