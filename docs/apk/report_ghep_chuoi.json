@@ -451,8 +451,8 @@
   "Strings/Characters": {
    "apk_keys": 171,
    "src_keys": 171,
-   "replaced": 164,
-   "unchanged_same_as_en": 7,
+   "replaced": 165,
+   "unchanged_same_as_en": 6,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -499,8 +499,8 @@
   "Strings/Locations": {
    "apk_keys": 392,
    "src_keys": 392,
-   "replaced": 380,
-   "unchanged_same_as_en": 12,
+   "replaced": 381,
+   "unchanged_same_as_en": 11,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -603,8 +603,8 @@
   "Strings/StringsFromCSFiles": {
    "apk_keys": 1673,
    "src_keys": 1673,
-   "replaced": 1572,
-   "unchanged_same_as_en": 101,
+   "replaced": 1580,
+   "unchanged_same_as_en": 93,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -627,8 +627,8 @@
   "Strings/UI": {
    "apk_keys": 889,
    "src_keys": 887,
-   "replaced": 862,
-   "unchanged_same_as_en": 25,
+   "replaced": 869,
+   "unchanged_same_as_en": 18,
    "apk_only_keys_kept_en": [
     "mobile_options_auto_attack",
     "question_auto_attack"
@@ -950,16 +950,16 @@
   "Data/CookingRecipes": {
    "apk_keys": 81,
    "src_keys": 81,
-   "replaced": 81,
-   "unchanged_same_as_en": 0,
+   "replaced": 0,
+   "unchanged_same_as_en": 81,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
   "Data/CraftingRecipes": {
    "apk_keys": 150,
    "src_keys": 150,
-   "replaced": 130,
-   "unchanged_same_as_en": 20,
+   "replaced": 0,
+   "unchanged_same_as_en": 150,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -1006,8 +1006,8 @@
   "Data/Monsters": {
    "apk_keys": 51,
    "src_keys": 51,
-   "replaced": 48,
-   "unchanged_same_as_en": 3,
+   "replaced": 49,
+   "unchanged_same_as_en": 2,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -1070,8 +1070,8 @@
   "Data/Festivals/FestivalDates": {
    "apk_keys": 8,
    "src_keys": 8,
-   "replaced": 7,
-   "unchanged_same_as_en": 1,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -1102,16 +1102,16 @@
   "Data/Festivals/spring24": {
    "apk_keys": 85,
    "src_keys": 85,
-   "replaced": 81,
-   "unchanged_same_as_en": 4,
+   "replaced": 82,
+   "unchanged_same_as_en": 3,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
   "Data/Festivals/summer11": {
    "apk_keys": 105,
    "src_keys": 105,
-   "replaced": 101,
-   "unchanged_same_as_en": 4,
+   "replaced": 102,
+   "unchanged_same_as_en": 3,
    "apk_only_keys_kept_en": [],
    "src_only_keys_dropped": []
   },
@@ -1571,14 +1571,17 @@
  "totals": {
   "apk_keys": 14722,
   "src_keys": 14720,
-  "replaced": 13359,
-  "unchanged_same_as_en": 1361,
+  "replaced": 13169,
+  "unchanged_same_as_en": 1551,
   "apk_only": 2,
   "src_only": 0,
   "files": 189
  },
  "extra_files": [
+  "assets/Content/LooseSprites/font_bold.xnb",
+  "assets/Content/LooseSprites/font_colored.xnb",
   "assets/Content/Fonts/SmallFont.xnb",
+  "assets/Content/Fonts/tinyFont.xnb",
   "assets/Content/Fonts/SpriteFont1.xnb"
  ]
 }
