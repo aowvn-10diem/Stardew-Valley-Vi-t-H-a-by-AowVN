@@ -174,7 +174,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -206,7 +206,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -236,7 +236,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -308,7 +308,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -338,7 +338,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Prehistoric Scapula"
 ]
@@ -500,7 +500,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -510,7 +510,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -560,7 +560,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 4,
+"n": 0,
 "pages": [
 "Console Version History",
 "Version History"
@@ -623,7 +623,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 2,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -633,7 +633,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 2,
+"n": 0,
 "pages": [
 "Grape",
 "Salmonberry"
@@ -654,7 +654,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -704,7 +704,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -735,7 +735,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Wild Bait"
 ]
@@ -765,7 +765,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Cooking"
 ]
@@ -785,10 +785,9 @@
 "vi": "",
 "status": "",
 "kind": "cell",
-"n": 2,
+"n": 1,
 "pages": [
-"Quests",
-"Version History"
+"Quests"
 ]
 },
 "c2987a6ffb": {
@@ -816,7 +815,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -928,7 +927,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1012,7 +1011,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1062,7 +1061,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Fishing"
 ]
@@ -1082,7 +1081,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Void Egg"
 ]
@@ -1133,7 +1132,7 @@
 "vi": "",
 "status": "",
 "kind": "param:version history hotfixes.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1153,7 +1152,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 2,
+"n": 0,
 "pages": [
 "Console Version History"
 ]
@@ -1335,7 +1334,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]

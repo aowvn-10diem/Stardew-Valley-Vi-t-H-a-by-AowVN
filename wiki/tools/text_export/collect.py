@@ -4,6 +4,7 @@ Dung: python3 -I collect.py <raw.xml> <translatable_params.json> <ra.json>"""
 import sys, os, json, bisect, collections, re
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import wikiseg as w
+import prune
 
 def words(s):
     return len(re.findall(r"[^\W\d_][\w'’\-]*", w.PH_RE.sub(" ", s)))
@@ -13,6 +14,7 @@ def main(xml, cfgp, out):
     segs = {}            # id -> record (lan xuat hien dau)
     pages = {}           # title -> {words, ids}
     for order, (title, text) in enumerate(w.iter_pages(xml)):
+        text = prune.prune(title, text)
         gs = sorted(w.extract(text, cfg), key=lambda g: (g.start, -g.end))
         ends = [g.end for g in gs]
         starts = [g.start for g in gs]

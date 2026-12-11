@@ -26,7 +26,6 @@ Xuất ngày 11/12/2026 bởi AowVN, từ bản export wiki gốc ngày 09/12/20
 | `N3_ThoaiSuKien` | Lời thoại nhân vật, lựa chọn trả lời, sự kiện tim. Có gợi ý lấy từ game | {{N3_ThoaiSuKien_DOAN}} | {{N3_ThoaiSuKien_TU}} |
 | `N4_TieuDe` | Tiêu đề mục | {{N4_TieuDe_DOAN}} | {{N4_TieuDe_TU}} |
 | `N5_TheThongTin` | Trường chữ trong hộp thông tin bên phải | {{N5_TheThongTin_DOAN}} | {{N5_TheThongTin_TU}} |
-| `N6_LichSuPhienBan` | Ghi chú thay đổi theo phiên bản. **Ưu tiên thấp nhất** | {{N6_LichSuPhienBan_DOAN}} | {{N6_LichSuPhienBan_TU}} |
 | `N7_NhanGiaoDien` | Nhãn tiêu đề cột/hàng (nhập vào bảng nhãn riêng, ghép khi dựng trang) sinh ra từ mẫu bảng (Image, Name, Sell Price, Mon…Sun…) | {{N7_DOAN}} | |
 | `01_TongQuan_Trang` | {{TRANG}} trang xếp theo độ quan trọng (số từ), kèm mức ưu tiên | | |
 | `ThuatNgu_GameWiki` | {{THUAT_NGU}} thuật ngữ đã dùng trong game (bản Việt đang dùng, bản Notion, trạng thái) | | |
@@ -41,7 +40,6 @@ Trang được xếp hạng theo số từ. Các hàng trong sheet đã sắp th
 | **P1** | 100 trang đầu (dân làng, cây trồng, cá, nhiệm vụ, thư…) | {{P1_TU}} |
 | **P2** | 300 trang tiếp theo | {{P2_TU}} |
 | **P3** | các trang còn lại | {{P3_TU}} |
-| **P4** | Lịch sử phiên bản (trang Version History và các ghi chú thay đổi). Chờ AowVN quyết định có dịch hay giữ tiếng Anh | {{P4_TU}} |
 
 Một chuỗi xuất hiện ở nhiều trang chỉ có **một dòng** (cột `so_trang`, `so_lan` cho biết xuất hiện bao nhiêu nơi). Dịch một lần là áp cho tất cả.
 
@@ -59,7 +57,7 @@ Một chuỗi xuất hiện ở nhiều trang chỉ có **một dòng** (cột `
 | Cột | Ý nghĩa |
 | --- | --- |
 | `id` | Mã duy nhất của chuỗi |
-| `uu_tien` | P1 đến P4 |
+| `uu_tien` | P1 đến P3 |
 | `trang`, `muc` | Trang (và mục) nơi chuỗi **xuất hiện đầu tiên**. Mở trang wiki gốc để xem ngữ cảnh thật |
 | `loai`, `mo_ta_loai` | Kiểu chuỗi: đoạn văn, ô bảng, lời thoại, tiêu đề… |
 | `so_trang`, `so_lan` | Số trang và số lần chuỗi này xuất hiện |
@@ -96,19 +94,18 @@ Dòng nào mất/thừa mã sẽ **bị công cụ nhập từ chối** (không 
 - Tên trang (tiêu đề trang) và tên ảnh **không nằm trong gói này**, đừng bận tâm.
 - Không dịch chữ trong khối mã giữ chỗ. Không thêm emoji, không thêm chú thích của người dịch vào `vi_moi` (đặt vào `ghi_chu_doi_dich`).
 
-### Các câu hỏi AowVN đang chốt (tạm dùng quy ước bên dưới, đánh `CAN_HOI` nếu gặp ca khó)
+### Quy ước đã chốt (AowVN, 11/12/2026). Gặp ca lạ không có trong quy ước thì đánh `CAN_HOI`
 
-| Vấn đề | Tạm dùng |
+| Vấn đề | Quy ước |
 | --- | --- |
-| Cách viết ngày (ví dụ "Spring 15") | Giữ "Spring" → tên mùa theo game ("Xuân 15"); chưa có quy ước khác |
-| Xưng hô với người chơi trong câu hướng dẫn | Dùng "bạn" |
-| Xưng hô trong lời thoại nhân vật (`N3`) | Bám bản game nếu có (`goi_y_tu_game`), thay `anh/chị` bằng "bạn" |
-| Lịch sử phiên bản (P4) | Chưa dịch, chờ quyết định |
+| **Cách viết ngày** | `Spring 15` → **`Mùa Xuân thứ 15`**. Tên mùa theo game: Mùa Xuân, Mùa Hè, Mùa Thu, Mùa Đông. Khoảng ngày: `Spring 15–17` → `Mùa Xuân thứ 15–17` (suy từ quy tắc trên) |
+| **Xưng hô với người chơi** | **`anh/chị`**, giống game (game viết `${anh^chị}$`, trên wiki viết `anh/chị`). Câu hướng dẫn nên bỏ chủ ngữ khi tự nhiên, cần thì dùng `anh/chị` |
+| **Lịch sử phiên bản** | Chỉ dịch **phiên bản mới nhất**, các phiên bản trước đã bị xóa khỏi bản wiki tiếng Việt (nên không có trong gói). Ghi chú lịch sử nhỏ trong từng trang (khung `history`) cũng không đưa vào gói |
 
 ## 7. Lời thoại nhân vật (sheet N3)
 
-- Wiki trích nhiều câu thoại của dân làng (quà tặng, sự kiện tim). **{{GOI_Y_GAME}} dòng** khớp với một câu trong game; bản Việt của game nằm ở cột `goi_y_tu_game` (đã bỏ mã điều khiển của game, `${anh^chị}$` hiện thành "anh/chị").
-- Có gợi ý: **dùng lại** (sửa nhẹ cho khớp mã giữ chỗ nếu cần) và đặt `DA_LAY_TU_GAME`. Như vậy câu thoại trên wiki và trong game giống hệt nhau. Nếu thấy bản game sai, vẫn dịch bản đúng, ghi `ghi_chu_doi_dich` để AowVN sửa game.
+- Wiki trích nhiều câu thoại của dân làng (quà tặng, sự kiện tim). **{{GOI_Y_GAME}} dòng** khớp với một câu trong game; bản Việt của game nằm ở cột `goi_y_tu_game` (đã bỏ mã điều khiển của game, `${anh^chị}$` hiện thành "anh/chị", giữ nguyên như vậy).
+- Có gợi ý: **dùng lại** (sửa nhẹ cho khớp mã giữ chỗ nếu cần; **giữ nguyên "anh/chị"**) và đặt `DA_LAY_TU_GAME`. Như vậy câu thoại trên wiki và trong game giống hệt nhau. Nếu thấy bản game sai, vẫn dịch bản đúng, ghi `ghi_chu_doi_dich` để AowVN sửa game.
 - Không có gợi ý: tự dịch theo giọng nhân vật (xem sheet NhanVat trong bộ text game, nếu AowVN cung cấp). Câu ngắn, tự nhiên, không sáo ngữ dịch máy.
 - Dòng `param:heart event.details` là diễn biến cảnh (kịch bản), `heart event.trigger` là điều kiện (giữ chính xác).
 

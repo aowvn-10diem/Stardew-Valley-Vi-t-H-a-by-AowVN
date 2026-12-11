@@ -138,7 +138,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -170,7 +170,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 3,
+"n": 0,
 "pages": [
 "Elliott",
 "Harvey",
@@ -212,7 +212,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -222,7 +222,7 @@
 "vi": "",
 "status": "",
 "kind": "param:collapse.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -242,7 +242,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Trees"
 ]
@@ -264,7 +264,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -274,7 +274,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -499,7 +499,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -539,7 +539,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Midnight Squid"
 ]
@@ -703,7 +703,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Void Ghost Pendant"
 ]
@@ -757,7 +757,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 3,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -836,12 +836,10 @@
 "src": "Chairs can be placed outside.",
 "vi": "",
 "status": "",
-"kind": "param:history.2",
-"n": 27,
+"kind": "body",
+"n": 1,
 "pages": [
-"Birch Chair",
-"Blue Diner Chair",
-"Blue Stool"
+"Furniture"
 ]
 },
 "64be40012d": {
@@ -959,7 +957,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -979,7 +977,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1083,7 +1081,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -1093,7 +1091,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1113,7 +1111,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1123,7 +1121,7 @@
 "vi": "",
 "status": "",
 "kind": "param:collapse.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1143,7 +1141,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1163,7 +1161,7 @@
 "vi": "",
 "status": "",
 "kind": "param:collapse.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1173,7 +1171,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]

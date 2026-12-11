@@ -86,7 +86,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -208,7 +208,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 2,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -249,7 +249,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -425,7 +425,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -577,7 +577,7 @@
 "vi": "",
 "status": "",
 "kind": "param:collapse.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -832,7 +832,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 3,
+"n": 0,
 "pages": [
 "Duck Egg",
 "Large Egg",
@@ -844,7 +844,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Console Version History"
 ]
@@ -854,7 +854,7 @@
 "vi": "",
 "status": "",
 "kind": "param:version history hotfixes.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -884,7 +884,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Blueberry Tart"
 ]
@@ -934,7 +934,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -975,7 +975,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1037,7 +1037,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1057,7 +1057,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1118,7 +1118,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 2,
+"n": 0,
 "pages": [
 "Miner's Treat",
 "Wood Chipper"
@@ -1129,7 +1129,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1169,7 +1169,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1231,7 +1231,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]
@@ -1241,7 +1241,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Farming"
 ]
@@ -1271,7 +1271,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1331,7 +1331,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 2,
+"n": 0,
 "pages": [
 "Copper Ore",
 "Iron Ore"
@@ -1342,7 +1342,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Greenhouse"
 ]

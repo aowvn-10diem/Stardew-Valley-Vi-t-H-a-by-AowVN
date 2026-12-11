@@ -39,8 +39,6 @@ GROUPS = [  # (ten sheet, ham loc loai, mo ta)
      "Lời thoại nhân vật, lựa chọn trả lời, sự kiện tim. Nhiều dòng trùng thoại trong game (cột goi_y_tu_game)"),
     ("N4_TieuDe", lambda k: k == "heading", "Tiêu đề mục. Ngắn nhưng xuất hiện nhiều trang: dịch cẩn thận, giữ nhất quán"),
     ("N5_TheThongTin", lambda k: k.startswith("param:infobox"), "Trường chữ trong hộp thông tin bên phải (nguồn, địa điểm, giờ…)"),
-    ("N6_LichSuPhienBan", lambda k: k.startswith(("param:history", "param:version history")),
-     "Ghi chú thay đổi theo phiên bản. Ưu tiên thấp nhất, có thể để sau cùng hoặc giữ tiếng Anh (chờ sếp quyết)"),
 ]
 WORK_COLS = ["id", "uu_tien", "trang", "muc", "loai", "mo_ta_loai", "so_trang", "so_lan", "cau_truoc_EN", "en", "cau_sau_EN",
              "ma_giu_cho_nghia", "thuat_ngu_gap", "goi_y_tu_game", "nguon_game", "vi_hien_tai",
@@ -138,7 +136,7 @@ def main(segf, termf, gamedir, htmldir, out):
     other = []
     for s in S:
         k = s["kind"]
-        low = k.startswith(("param:history", "param:version history")) or s["trang"] == "Version History"
+        low = False
         t = min(tier_of(rank[p], low) for p in s["pages"])
         s["uu_tien"] = t
         for name, fn, _ in GROUPS:
@@ -203,7 +201,7 @@ def main(segf, termf, gamedir, htmldir, out):
         for p in s["pages"]:
             cnt[p] += 1
     for t, i in sorted(rank.items(), key=lambda x: x[1]):
-        pages.append({"hang": i + 1, "trang": t, "uu_tien": tier_of(i, t == "Version History"), "so_doan": cnt[t], "so_tu_EN": P[t]["words"]})
+        pages.append({"hang": i + 1, "trang": t, "uu_tien": tier_of(i), "so_doan": cnt[t], "so_tu_EN": P[t]["words"]})
     terms_rows, _seen = [], set()
     for r in csv.DictReader(open(termf, encoding="utf-8-sig")):
         k = (r["en"], r["vi_trong_game"], r["loai"])
@@ -214,7 +212,7 @@ def main(segf, termf, gamedir, htmldir, out):
     # ghi CSV + XLSX
     tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "README_TEMPLATE.md"), encoding="utf-8").read()
     fill = {"TONG_DOAN": len(S), "TONG_TU": sum(v[1] for v in stats.values())}
-    for t in ("P1", "P2", "P3", "P4"):
+    for t in ("P1", "P2", "P3"):
         fill[t + "_TU"] = sum(v[3].get(t, 0) for v in stats.values())
         fill[t + "_DOAN"] = sum(v[2].get(t, 0) for v in stats.values())
     for name, v in stats.items():

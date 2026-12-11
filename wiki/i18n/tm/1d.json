@@ -86,7 +86,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -371,7 +371,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -391,7 +391,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Skull Cavern"
 ]
@@ -411,7 +411,7 @@
 "vi": "",
 "status": "",
 "kind": "param:collapse.content",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -658,7 +658,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -698,7 +698,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -738,7 +738,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -758,7 +758,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Console Version History"
 ]
@@ -1036,7 +1036,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "The Queen of Sauce"
 ]
@@ -1170,7 +1170,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Marriage"
 ]
@@ -1220,11 +1220,9 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 125,
+"n": 2,
 "pages": [
-"Console Version History",
-"Mobile Version History",
-"Version History"
+"Console Version History"
 ]
 },
 "1dedfd048a": {
@@ -1304,7 +1302,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 4,
+"n": 0,
 "pages": [
 "Angler",
 "Crimsonfish",
@@ -1316,7 +1314,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]

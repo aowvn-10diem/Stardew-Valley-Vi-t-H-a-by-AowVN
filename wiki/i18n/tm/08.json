@@ -74,7 +74,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -84,7 +84,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Artifact Spot"
 ]
@@ -144,7 +144,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -194,7 +194,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 3,
+"n": 0,
 "pages": [
 "Bamboo Mat",
 "Burlap Rug",
@@ -216,7 +216,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Red Cottage Rug"
 ]
@@ -278,7 +278,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -288,7 +288,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Oasis"
 ]
@@ -307,12 +307,10 @@
 "src": "Benches can be placed outside.",
 "vi": "",
 "status": "",
-"kind": "param:history.2",
-"n": 6,
+"kind": "body",
+"n": 1,
 "pages": [
-"Birch Bench",
-"Furniture",
-"Mahogany Bench"
+"Furniture"
 ]
 },
 "0857cdf76d": {
@@ -340,7 +338,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -350,7 +348,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -360,7 +358,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Qi Seasoning"
 ]
@@ -492,7 +490,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Harvey's Clinic"
 ]
@@ -542,7 +540,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Cinderclown Shoes"
 ]
@@ -594,7 +592,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -636,7 +634,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -716,7 +714,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -726,7 +724,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -866,7 +864,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -886,7 +884,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Feast of the Winter Star"
 ]
@@ -906,7 +904,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Version History"
 ]
@@ -1016,7 +1014,7 @@
 "vi": "",
 "status": "",
 "kind": "param:history.2",
-"n": 1,
+"n": 0,
 "pages": [
 "Festive Dining Table"
 ]
@@ -1220,7 +1218,7 @@
 "vi": "",
 "status": "",
 "kind": "body",
-"n": 1,
+"n": 0,
 "pages": [
 "Mobile Version History"
 ]

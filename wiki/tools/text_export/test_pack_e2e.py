@@ -4,6 +4,7 @@ Dung: python3 -I test_pack_e2e.py <thu_muc_goi_csv> <raw.xml> <i18n_dir> <params
 import sys, os, csv, glob, json, shutil, tempfile, subprocess, collections
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import wikiseg as w
+import prune
 from roundtrip_test import fake, norm
 
 
@@ -46,6 +47,7 @@ def main(pack, xml, i18n, params):
     pages = bad = 0
     changed = 0
     for title, text in w.iter_pages(xml):
+        text = prune.prune(title, text)
         rep = {}
         new = w.apply(text, tm, cfg, rep)
         pages += 1

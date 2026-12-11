@@ -7,6 +7,7 @@ Ghi <i18n>/stats.json."""
 import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wikiseg as w
+import prune
 
 
 def words(s):
@@ -17,7 +18,7 @@ def cmd_extract(xml, out, cfgp=None):
     cfg = w.load_cfg(cfgp)
     cur = {}
     for title, text in w.iter_pages(xml):
-        for g in w.extract(text, cfg):
+        for g in w.extract(prune.prune(title, text), cfg):
             e = cur.get(g.id)
             if e is None:
                 e = cur[g.id] = {"src": g.src, "kind": g.kind, "n": 0, "pages": []}
